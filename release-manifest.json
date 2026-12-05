@@ -3,7 +3,7 @@
   "files": {
     ".github/workflows/verify.yml": "4d0302a3ab25efdbd62a7167f3fb6b52f6a28589ff2736e1234f09c5e0fb6a79",
     ".gitignore": "7e8a88f564b5ca1cd5f482d1bd294c53e8b7ed42b47f30fd488421797dfc6c28",
-    "MANIFEST.in": "6cf517cb931c49cb821541bcbfb34e4355408d36e14d5dd8a345835b460ea837",
+    "MANIFEST.in": "06ce6818b9e5f8232a22a1f92095541955a84171f347d9b141bc1ddbe42b0304",
     "README.md": "37398bccd215f56a50f5d06b6eacd5576a743f9f2ce4cbdee8e29027b9352b05",
     "Start-CustomerPulse.command": "d370605530f97abdfaf86dc70ca256ff27cad6b57a5a6d20cdc0284e98c8caf8",
     "artifacts/evaluation/errors.json": "73c72b70198752fb2f228dce9ca4cc5fc526dba13c9cb89de112763cfdb679a2",
@@ -99,6 +99,7 @@
     "tools/launch_demo.py": "7e601143fba201279a4a4c18bae7bf13facc3afd68d01bf3315b02850dbcd500",
     "tools/prepare_dataset.py": "7a2c7f5d1ff2227c0cd033fdd9cc1e7e933c72b97a833410f4c18d74994dbfd0",
     "tools/prepare_external.py": "031cc0772c0165652f1c4d9ee5d9e4190d0574afa60135454d627aac021496b5",
-    "tools/prepare_legacy_dataset.py": "884e00c30d105b2730ef969c8392c758e29fed7d1683edb85814c2cef93981c7"
+    "tools/prepare_legacy_dataset.py": "884e00c30d105b2730ef969c8392c758e29fed7d1683edb85814c2cef93981c7",
+    "app.py": "30cc2140d23dcbeb29bf0a89626393cf60b9d867e8e0091bc5942ba47d96ed6e"
   }
 }

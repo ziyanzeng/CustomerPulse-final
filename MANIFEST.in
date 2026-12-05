@@ -1,4 +1,4 @@
-include README.md requirements.txt requirements-lock.txt package.json package-lock.json Start-CustomerPulse.command
+include app.py README.md requirements.txt requirements-lock.txt package.json package-lock.json Start-CustomerPulse.command
 recursive-include customerpulse *.py *.json
 recursive-include config *.json
 recursive-include tools *.py *.html *.css *.js

@@ -1,0 +1,3266 @@
+{
+  "emails": [
+    {
+      "email_id": "CP241",
+      "customer_id": "ORG25",
+      "date": "2026-09-25",
+      "subject": "Aquarium operations: correspondence 1",
+      "body": "Hello from the aquarium operations team.\n\nWe are checking out Atlas as a candidate for daily logs.\nReference: CP-25-01.\nRegards, operations desk"
+    },
+    {
+      "email_id": "CP242",
+      "customer_id": "ORG25",
+      "date": "2026-09-26",
+      "subject": "水族馆运营: correspondence 2",
+      "body": "您好，这里是水族馆运营团队。\n\n采购团队将于下季度购买86个Beacon席位。\nReference: CP-25-02.\n此致，运营团队"
+    },
+    {
+      "email_id": "CP243",
+      "customer_id": "ORG25",
+      "date": "2026-09-27",
+      "subject": "Aquarium operations: correspondence 3",
+      "body": "Hello from the aquarium operations team.\n\nWould someone walk us through the Cedar backup settings?\nReference: CP-25-03.\nRegards, operations desk"
+    },
+    {
+      "email_id": "CP244",
+      "customer_id": "ORG25",
+      "date": "2026-09-28",
+      "subject": "水族馆运营: correspondence 4",
+      "body": "您好，这里是水族馆运营团队。\n\n旧提案中的设备购买计划已被否决。\nReference: CP-25-04.\n此致，运营团队"
+    },
+    {
+      "email_id": "CP245",
+      "customer_id": "ORG25",
+      "date": "2026-09-01",
+      "subject": "Aquarium operations: correspondence 5",
+      "body": "Hello from the aquarium operations team.\n\nWe are checking out Beacon as a candidate for daily logs.\nWould someone walk us through the Beacon backup settings?\nReference: CP-25-05.\nRegards, operations desk"
+    },
+    {
+      "email_id": "CP246",
+      "customer_id": "ORG25",
+      "date": "2026-10-02",
+      "subject": "水族馆运营: correspondence 6",
+      "body": "您好，这里是水族馆运营团队。\n\n我们正在考察Cedar作为日常日志工具的可行性。\n采购团队将于下季度购买98个Cedar席位。\nReference: CP-25-06.\n此致，运营团队"
+    },
+    {
+      "email_id": "CP247",
+      "customer_id": "ORG25",
+      "date": "2026-10-03",
+      "subject": "Aquarium operations: correspondence 7",
+      "body": "Hello from the aquarium operations team.\n\nOur purchasing team will acquire 8 Atlas seats next quarter.\nWould someone walk us through the Atlas backup settings?\nWould someone walk us through the Atlas backup settings?\nReference: CP-25-07.\nRegards, operations desk"
+    },
+    {
+      "email_id": "CP248",
+      "customer_id": "ORG25",
+      "date": "2026-10-04",
+      "subject": "水族馆运营: correspondence 8",
+      "body": "您好，这里是水族馆运营团队。\n\n我们正在考察Beacon作为日常日志工具的可行性。\n采购团队将于下季度购买11个Beacon席位。\n能否介绍Beacon的备份设置？\nReference: CP-25-08.\n此致，运营团队"
+    },
+    {
+      "email_id": "CP249",
+      "customer_id": "ORG25",
+      "date": "2026-10-05",
+      "subject": "Aquarium operations: correspondence 9",
+      "body": "Hello from the aquarium operations team. Update ✅ — 你好\n\nThe old proposal says we planned to buy equipment, but that plan was rejected.\nWould someone walk us through the Cedar backup settings?\nReference: CP-25-09.\nRegards, operations desk"
+    },
+    {
+      "email_id": "CP250",
+      "customer_id": "ORG25",
+      "date": "2026-10-06",
+      "subject": "水族馆运营: correspondence 10",
+      "body": "您好，这里是水族馆运营团队。\n\n只有预算获批才可能采购，目前尚无采购决定，也无需回复。\nReference: CP-25-10.\n此致，运营团队"
+    },
+    {
+      "email_id": "CP251",
+      "customer_id": "ORG26",
+      "date": "2026-09-26",
+      "subject": "服装租赁: correspondence 1",
+      "body": "您好，这里是服装租赁团队。\n\n我们想了解灯塔是否支持服装退还管理。\nReference: CP-26-01.\n此致，运营团队"
+    },
+    {
+      "email_id": "CP252",
+      "customer_id": "ORG26",
+      "date": "2026-09-27",
+      "subject": "Costume rental: correspondence 2",
+      "body": "Hello from the costume rental team.\n\nWe are planning to purchase 93 Cedar licenses in Q4 2027.\nReference: CP-26-02.\nRegards, operations desk"
+    },
+    {
+      "email_id": "CP253",
+      "customer_id": "ORG26",
+      "date": "2026-09-28",
+      "subject": "服装租赁: correspondence 3",
+      "body": "您好，这里是服装租赁团队。\n\n请回复并安排一次Atlas演示。\nReference: CP-26-03.\n此致，运营团队"
+    },
+    {
+      "email_id": "CP254",
+      "customer_id": "ORG26",
+      "date": "2026-09-01",
+      "subject": "Costume rental: correspondence 4",
+      "body": "Hello from the costume rental team.\n\nWe are not interested in renewing the old rental software.\nReference: CP-26-04.\nRegards, operations desk"
+    },
+    {
+      "email_id": "CP255",
+      "customer_id": "ORG26",
+      "date": "2026-09-02",
+      "subject": "服装租赁: correspondence 5",
+      "body": "您好，这里是服装租赁团队。\n\n我们想了解Cedar是否支持服装退还管理。\n请回复并安排一次Cedar演示。\nReference: CP-26-05.\n此致，运营团队"
+    },
+    {
+      "email_id": "CP256",
+      "customer_id": "ORG26",
+      "date": "2026-10-03",
+      "subject": "Costume rental: correspondence 6",
+      "body": "Hello from the costume rental team.\n\nWe would like to see if Atlas can support costume returns.\nWe are planning to purchase 12 Atlas licenses in Q4 2027.\nReference: CP-26-06.\nRegards, operations desk"
+    },
+    {
+      "email_id": "CP257",
+      "customer_id": "ORG26",
+      "date": "2026-10-04",
+      "subject": "服装租赁: correspondence 7",
+      "body": "您好，这里是服装租赁团队。\n\n我们计划在2027年第四季度采购15套灯塔。\n请回复并安排一次灯塔演示。\n请回复并安排一次灯塔演示。\nReference: CP-26-07.\n此致，运营团队"
+    },
+    {
+      "email_id": "CP258",
+      "customer_id": "ORG26",
+      "date": "2026-10-05",
+      "subject": "Costume rental: correspondence 8",
+      "body": "Hello from the costume rental team.\n\nWe would like to see if Cedar can support costume returns.\nWe are planning to purchase 18 Cedar licenses in Q4 2027.\nPlease get back to us about a Cedar demonstration.\nReference: CP-26-08.\nRegards, operations desk"
+    },
+    {
+      "email_id": "CP259",
+      "customer_id": "ORG26",
+      "date": "2026-10-06",
+      "subject": "服装租赁: correspondence 9",
+      "body": "您好，这里是服装租赁团队。 更新 ✅ — Hello\n\n我们对续订旧租赁软件不感兴趣。\n请回复并安排一次Atlas演示。\nReference: CP-26-09.\n此致，运营团队"
+    },
+    {
+      "email_id": "CP260",
+      "customer_id": "ORG26",
+      "date": "2026-10-07",
+      "subject": "Costume rental: correspondence 10",
+      "body": "Hello from the costume rental team.\n\nIf an order were approved, delivery could take two weeks; no purchase has been approved or requested.\nReference: CP-26-10.\nRegards, operations desk"
+    },
+    {
+      "email_id": "CP261",
+      "customer_id": "ORG27",
+      "date": "2026-09-27",
+      "subject": "Orchard packing: correspondence 1",
+      "body": "Hello from the orchard packing team.\n\nWe have an interest in Cedar for coordinating packing shifts.\nReference: CP-27-01.\nRegards, operations desk"
+    },
+    {
+      "email_id": "CP262",
+      "customer_id": "ORG27",
+      "date": "2026-09-28",
+      "subject": "果园包装: correspondence 2",
+      "body": "您好，这里是果园包装团队。\n\n我们准备下个月订购100套Atlas。\nReference: CP-27-02.\n此致，运营团队"
+    },
+    {
+      "email_id": "CP263",
+      "customer_id": "ORG27",
+      "date": "2026-09-01",
+      "subject": "Orchard packing: correspondence 3",
+      "body": "Hello from the orchard packing team.\n\nCan you supply the Beacon installation guide?\nReference: CP-27-03.\nRegards, operations desk"
+    },
+    {
+      "email_id": "CP264",
+      "customer_id": "ORG27",
+      "date": "2026-09-02",
+      "subject": "果园包装: correspondence 4",
+      "body": "您好，这里是果园包装团队。\n\n这份账务更新没有询价请求。\nReference: CP-27-04.\n此致，运营团队"
+    },
+    {
+      "email_id": "CP265",
+      "customer_id": "ORG27",
+      "date": "2026-09-03",
+      "subject": "Orchard packing: correspondence 5",
+      "body": "Hello from the orchard packing team.\n\nWe have an interest in Atlas for coordinating packing shifts.\nCan you supply the Atlas installation guide?\nReference: CP-27-05.\nRegards, operations desk"
+    },
+    {
+      "email_id": "CP266",
+      "customer_id": "ORG27",
+      "date": "2026-10-04",
+      "subject": "果园包装: correspondence 6",
+      "body": "您好，这里是果园包装团队。\n\n我们对用Beacon协调包装班次感兴趣。\n我们准备下个月订购19套Beacon。\nReference: CP-27-06.\n此致，运营团队"
+    },
+    {
+      "email_id": "CP267",
+      "customer_id": "ORG27",
+      "date": "2026-10-05",
+      "subject": "Orchard packing: correspondence 7",
+      "body": "Hello from the orchard packing team.\n\nWe are ready to order 22 Cedar units next month.\nCan you supply the Cedar installation guide?\nCan you supply the Cedar installation guide?\nReference: CP-27-07.\nRegards, operations desk"
+    },
+    {
+      "email_id": "CP268",
+      "customer_id": "ORG27",
+      "date": "2026-10-06",
+      "subject": "果园包装: correspondence 8",
+      "body": "您好，这里是果园包装团队。\n\n我们对用Atlas协调包装班次感兴趣。\n我们准备下个月订购25套Atlas。\n麻烦提供Atlas的安装指南。\nReference: CP-27-08.\n此致，运营团队"
+    },
+    {
+      "email_id": "CP269",
+      "customer_id": "ORG27",
+      "date": "2026-10-07",
+      "subject": "Orchard packing: correspondence 9",
+      "body": "Hello from the orchard packing team. Update ✅ — 你好\n\nThere is no request for a quote in this bookkeeping update.\nCan you supply the Beacon installation guide?\nReference: CP-27-09.\nRegards, operations desk"
+    },
+    {
+      "email_id": "CP270",
+      "customer_id": "ORG27",
+      "date": "2026-10-08",
+      "subject": "果园包装: correspondence 10",
+      "body": "您好，这里是果园包装团队。\n\n只有预算获批才可能采购，目前尚无采购决定，也无需回复。\nReference: CP-27-10.\n此致，运营团队"
+    },
+    {
+      "email_id": "CP271",
+      "customer_id": "ORG28",
+      "date": "2026-09-28",
+      "subject": "公交培训: correspondence 1",
+      "body": "您好，这里是公交培训团队。\n\n讲师正在考虑采用阿特拉斯管理课程记录。\nReference: CP-28-01.\n此致，运营团队"
+    },
+    {
+      "email_id": "CP272",
+      "customer_id": "ORG28",
+      "date": "2026-09-01",
+      "subject": "Transit training: correspondence 2",
+      "body": "Hello from the transit training team.\n\nWe will purchase 14 Beacon seats this quarter.\nReference: CP-28-02.\nRegards, operations desk"
+    },
+    {
+      "email_id": "CP273",
+      "customer_id": "ORG28",
+      "date": "2026-09-02",
+      "subject": "公交培训: correspondence 3",
+      "body": "您好，这里是公交培训团队。\n\n请联系协调员，讨论Cedar。\nReference: CP-28-03.\n此致，运营团队"
+    },
+    {
+      "email_id": "CP274",
+      "customer_id": "ORG28",
+      "date": "2026-09-03",
+      "subject": "Transit training: correspondence 4",
+      "body": "Hello from the transit training team.\n\nThe last message described a completed purchase, not a future plan.\nReference: CP-28-04.\nRegards, operations desk"
+    },
+    {
+      "email_id": "CP275",
+      "customer_id": "ORG28",
+      "date": "2026-09-04",
+      "subject": "公交培训: correspondence 5",
+      "body": "您好，这里是公交培训团队。\n\n讲师正在考虑采用Beacon管理课程记录。\n请联系协调员，讨论Beacon。\nReference: CP-28-05.\n此致，运营团队"
+    },
+    {
+      "email_id": "CP276",
+      "customer_id": "ORG28",
+      "date": "2026-10-05",
+      "subject": "Transit training: correspondence 6",
+      "body": "Hello from the transit training team.\n\nOur instructors are considering using Cedar for course records.\nWe will purchase 26 Cedar seats this quarter.\nReference: CP-28-06.\nRegards, operations desk"
+    },
+    {
+      "email_id": "CP277",
+      "customer_id": "ORG28",
+      "date": "2026-10-06",
+      "subject": "公交培训: correspondence 7",
+      "body": "您好，这里是公交培训团队。\n\n我们将在本季度购买29个阿特拉斯席位。\n请联系协调员，讨论阿特拉斯。\n请联系协调员，讨论阿特拉斯。\nReference: CP-28-07.\n此致，运营团队"
+    },
+    {
+      "email_id": "CP278",
+      "customer_id": "ORG28",
+      "date": "2026-10-07",
+      "subject": "Transit training: correspondence 8",
+      "body": "Hello from the transit training team.\n\nOur instructors are considering using Beacon for course records.\nWe will purchase 32 Beacon seats this quarter.\nPlease contact our coordinator to discuss Beacon.\nReference: CP-28-08.\nRegards, operations desk"
+    },
+    {
+      "email_id": "CP279",
+      "customer_id": "ORG28",
+      "date": "2026-10-08",
+      "subject": "公交培训: correspondence 9",
+      "body": "您好，这里是公交培训团队。 更新 ✅ — Hello\n\n上一封邮件说的是已经完成的采购，并非未来计划。\n请联系协调员，讨论Cedar。\nReference: CP-28-09.\n此致，运营团队"
+    },
+    {
+      "email_id": "CP280",
+      "customer_id": "ORG28",
+      "date": "2026-10-09",
+      "subject": "Transit training: correspondence 10",
+      "body": "Hello from the transit training team.\n\nIf an order were approved, delivery could take two weeks; no purchase has been approved or requested.\nReference: CP-28-10.\nRegards, operations desk"
+    },
+    {
+      "email_id": "CP281",
+      "customer_id": "ORG29",
+      "date": "2026-09-01",
+      "subject": "Textile sampling: correspondence 1",
+      "body": "Hello from the textile sampling team.\n\nWe are studying Beacon to see how it handles sample history.\nReference: CP-29-01.\nRegards, operations desk"
+    },
+    {
+      "email_id": "CP282",
+      "customer_id": "ORG29",
+      "date": "2026-09-02",
+      "subject": "纺织打样: correspondence 2",
+      "body": "您好，这里是纺织打样团队。\n\n我们计划下周购买21套Cedar。\nReference: CP-29-02.\n此致，运营团队"
+    },
+    {
+      "email_id": "CP283",
+      "customer_id": "ORG29",
+      "date": "2026-09-03",
+      "subject": "Textile sampling: correspondence 3",
+      "body": "Hello from the textile sampling team.\n\nCould you follow up on the Atlas trial access request?\nReference: CP-29-03.\nRegards, operations desk"
+    },
+    {
+      "email_id": "CP284",
+      "customer_id": "ORG29",
+      "date": "2026-09-04",
+      "subject": "纺织打样: correspondence 4",
+      "body": "您好，这里是纺织打样团队。\n\n我们不会再订购额外的扫描仪。\nReference: CP-29-04.\n此致，运营团队"
+    },
+    {
+      "email_id": "CP285",
+      "customer_id": "ORG29",
+      "date": "2026-09-05",
+      "subject": "Textile sampling: correspondence 5",
+      "body": "Hello from the textile sampling team.\n\nWe are studying Cedar to see how it handles sample history.\nCould you follow up on the Cedar trial access request?\nReference: CP-29-05.\nRegards, operations desk"
+    },
+    {
+      "email_id": "CP286",
+      "customer_id": "ORG29",
+      "date": "2026-10-06",
+      "subject": "纺织打样: correspondence 6",
+      "body": "您好，这里是纺织打样团队。\n\n我们正在研究Atlas是否适合追踪样品历史。\n我们计划下周购买33套Atlas。\nReference: CP-29-06.\n此致，运营团队"
+    },
+    {
+      "email_id": "CP287",
+      "customer_id": "ORG29",
+      "date": "2026-10-07",
+      "subject": "Textile sampling: correspondence 7",
+      "body": "Hello from the textile sampling team.\n\nWe have made plans to buy 36 Beacon licenses next week.\nCould you follow up on the Beacon trial access request?\nCould you follow up on the Beacon trial access request?\nReference: CP-29-07.\nRegards, operations desk"
+    },
+    {
+      "email_id": "CP288",
+      "customer_id": "ORG29",
+      "date": "2026-10-08",
+      "subject": "纺织打样: correspondence 8",
+      "body": "您好，这里是纺织打样团队。\n\n我们正在研究Cedar是否适合追踪样品历史。\n我们计划下周购买39套Cedar。\n请跟进Cedar的试用权限申请。\nReference: CP-29-08.\n此致，运营团队"
+    },
+    {
+      "email_id": "CP289",
+      "customer_id": "ORG29",
+      "date": "2026-10-09",
+      "subject": "Textile sampling: correspondence 9",
+      "body": "Hello from the textile sampling team. Update ✅ — 你好\n\nWe do not intend to order any additional scanners.\nCould you follow up on the Atlas trial access request?\nReference: CP-29-09.\nRegards, operations desk"
+    },
+    {
+      "email_id": "CP290",
+      "customer_id": "ORG29",
+      "date": "2026-10-10",
+      "subject": "纺织打样: correspondence 10",
+      "body": "您好，这里是纺织打样团队。\n\n只有预算获批才可能采购，目前尚无采购决定，也无需回复。\nReference: CP-29-10.\n此致，运营团队"
+    },
+    {
+      "email_id": "CP291",
+      "customer_id": "ORG30",
+      "date": "2026-09-02",
+      "subject": "社区广播: correspondence 1",
+      "body": "您好，这里是社区广播团队。\n\n我们对用雪松整理节目申请感兴趣。\nReference: CP-30-01.\n此致，运营团队"
+    },
+    {
+      "email_id": "CP292",
+      "customer_id": "ORG30",
+      "date": "2026-09-03",
+      "subject": "Community radio: correspondence 2",
+      "body": "Hello from the community radio team.\n\nWe intend to buy 28 Atlas seats in Q2 2027.\nReference: CP-30-02.\nRegards, operations desk"
+    },
+    {
+      "email_id": "CP293",
+      "customer_id": "ORG30",
+      "date": "2026-09-04",
+      "subject": "社区广播: correspondence 3",
+      "body": "您好，这里是社区广播团队。\n\n请回复并说明Beacon的支持选项。\nReference: CP-30-03.\n此致，运营团队"
+    },
+    {
+      "email_id": "CP294",
+      "customer_id": "ORG30",
+      "date": "2026-09-05",
+      "subject": "Community radio: correspondence 4",
+      "body": "Hello from the community radio team.\n\nWe are not asking for a callback about the old contract.\nReference: CP-30-04.\nRegards, operations desk"
+    },
+    {
+      "email_id": "CP295",
+      "customer_id": "ORG30",
+      "date": "2026-09-06",
+      "subject": "社区广播: correspondence 5",
+      "body": "您好，这里是社区广播团队。\n\n我们对用Atlas整理节目申请感兴趣。\n请回复并说明Atlas的支持选项。\nReference: CP-30-05.\n此致，运营团队"
+    },
+    {
+      "email_id": "CP296",
+      "customer_id": "ORG30",
+      "date": "2026-10-07",
+      "subject": "Community radio: correspondence 6",
+      "body": "Hello from the community radio team.\n\nWe are interested in Beacon for organizing program requests.\nWe intend to buy 40 Beacon seats in Q2 2027.\nReference: CP-30-06.\nRegards, operations desk"
+    },
+    {
+      "email_id": "CP297",
+      "customer_id": "ORG30",
+      "date": "2026-10-08",
+      "subject": "社区广播: correspondence 7",
+      "body": "您好，这里是社区广播团队。\n\n我们打算在2027年第二季度购买43个雪松席位。\n请回复并说明雪松的支持选项。\n请回复并说明雪松的支持选项。\nReference: CP-30-07.\n此致，运营团队"
+    },
+    {
+      "email_id": "CP298",
+      "customer_id": "ORG30",
+      "date": "2026-10-09",
+      "subject": "Community radio: correspondence 8",
+      "body": "Hello from the community radio team.\n\nWe are interested in Atlas for organizing program requests.\nWe intend to buy 46 Atlas seats in Q2 2027.\nWe would appreciate a reply with the Atlas support options.\nReference: CP-30-08.\nRegards, operations desk"
+    },
+    {
+      "email_id": "CP299",
+      "customer_id": "ORG30",
+      "date": "2026-10-10",
+      "subject": "社区广播: correspondence 9",
+      "body": "您好，这里是社区广播团队。 更新 ✅ — Hello\n\n旧合同不需要回电跟进。\n请回复并说明Beacon的支持选项。\nReference: CP-30-09.\n此致，运营团队"
+    },
+    {
+      "email_id": "CP300",
+      "customer_id": "ORG30",
+      "date": "2026-10-11",
+      "subject": "Community radio: correspondence 10",
+      "body": "Hello from the community radio team.\n\nIf an order were approved, delivery could take two weeks; no purchase has been approved or requested.\nReference: CP-30-10.\nRegards, operations desk"
+    }
+  ],
+  "findings": [
+    {
+      "email_id": "CP241",
+      "customer_id": "ORG25",
+      "date": "2026-09-25",
+      "category": "product_interest",
+      "evidence": "We are checking out Atlas as a candidate for daily logs.",
+      "start": 42,
+      "end": 98,
+      "products": [
+        "Atlas"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP242",
+      "customer_id": "ORG25",
+      "date": "2026-09-26",
+      "category": "purchase_plan",
+      "evidence": "采购团队将于下季度购买86个Beacon席位。",
+      "start": 16,
+      "end": 39,
+      "products": [
+        "Beacon"
+      ],
+      "quantity": "86 席位",
+      "timing": "下季度"
+    },
+    {
+      "email_id": "CP243",
+      "customer_id": "ORG25",
+      "date": "2026-09-27",
+      "category": "follow_up",
+      "evidence": "Would someone walk us through the Cedar backup settings?",
+      "start": 42,
+      "end": 98,
+      "products": [
+        "Cedar"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP245",
+      "customer_id": "ORG25",
+      "date": "2026-09-01",
+      "category": "product_interest",
+      "evidence": "We are checking out Beacon as a candidate for daily logs.",
+      "start": 42,
+      "end": 99,
+      "products": [
+        "Beacon"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP245",
+      "customer_id": "ORG25",
+      "date": "2026-09-01",
+      "category": "product_interest",
+      "evidence": "Would someone walk us through the Beacon backup settings?",
+      "start": 100,
+      "end": 157,
+      "products": [
+        "Beacon"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP245",
+      "customer_id": "ORG25",
+      "date": "2026-09-01",
+      "category": "follow_up",
+      "evidence": "Would someone walk us through the Beacon backup settings?",
+      "start": 100,
+      "end": 157,
+      "products": [
+        "Beacon"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP246",
+      "customer_id": "ORG25",
+      "date": "2026-10-02",
+      "category": "product_interest",
+      "evidence": "我们正在考察Cedar作为日常日志工具的可行性。",
+      "start": 16,
+      "end": 40,
+      "products": [
+        "Cedar"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP246",
+      "customer_id": "ORG25",
+      "date": "2026-10-02",
+      "category": "purchase_plan",
+      "evidence": "采购团队将于下季度购买98个Cedar席位。",
+      "start": 41,
+      "end": 63,
+      "products": [
+        "Cedar"
+      ],
+      "quantity": "98 席位",
+      "timing": "下季度"
+    },
+    {
+      "email_id": "CP247",
+      "customer_id": "ORG25",
+      "date": "2026-10-03",
+      "category": "purchase_plan",
+      "evidence": "Our purchasing team will acquire 8 Atlas seats next quarter.",
+      "start": 42,
+      "end": 102,
+      "products": [
+        "Atlas"
+      ],
+      "quantity": "8 seats",
+      "timing": "next quarter"
+    },
+    {
+      "email_id": "CP247",
+      "customer_id": "ORG25",
+      "date": "2026-10-03",
+      "category": "follow_up",
+      "evidence": "Would someone walk us through the Atlas backup settings?",
+      "start": 103,
+      "end": 159,
+      "products": [
+        "Atlas"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP247",
+      "customer_id": "ORG25",
+      "date": "2026-10-03",
+      "category": "follow_up",
+      "evidence": "Would someone walk us through the Atlas backup settings?",
+      "start": 160,
+      "end": 216,
+      "products": [
+        "Atlas"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP248",
+      "customer_id": "ORG25",
+      "date": "2026-10-04",
+      "category": "product_interest",
+      "evidence": "我们正在考察Beacon作为日常日志工具的可行性。",
+      "start": 16,
+      "end": 41,
+      "products": [
+        "Beacon"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP248",
+      "customer_id": "ORG25",
+      "date": "2026-10-04",
+      "category": "purchase_plan",
+      "evidence": "采购团队将于下季度购买11个Beacon席位。",
+      "start": 42,
+      "end": 65,
+      "products": [
+        "Beacon"
+      ],
+      "quantity": "11 席位",
+      "timing": "下季度"
+    },
+    {
+      "email_id": "CP248",
+      "customer_id": "ORG25",
+      "date": "2026-10-04",
+      "category": "follow_up",
+      "evidence": "能否介绍Beacon的备份设置？",
+      "start": 66,
+      "end": 82,
+      "products": [
+        "Beacon"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP249",
+      "customer_id": "ORG25",
+      "date": "2026-10-05",
+      "category": "follow_up",
+      "evidence": "Would someone walk us through the Cedar backup settings?",
+      "start": 135,
+      "end": 191,
+      "products": [
+        "Cedar"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP251",
+      "customer_id": "ORG26",
+      "date": "2026-09-26",
+      "category": "product_interest",
+      "evidence": "我们想了解灯塔是否支持服装退还管理。",
+      "start": 15,
+      "end": 33,
+      "products": [
+        "Beacon"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP252",
+      "customer_id": "ORG26",
+      "date": "2026-09-27",
+      "category": "purchase_plan",
+      "evidence": "We are planning to purchase 93 Cedar licenses in Q4 2027.",
+      "start": 37,
+      "end": 94,
+      "products": [
+        "Cedar"
+      ],
+      "quantity": "93 licenses",
+      "timing": "Q4 2027"
+    },
+    {
+      "email_id": "CP253",
+      "customer_id": "ORG26",
+      "date": "2026-09-28",
+      "category": "follow_up",
+      "evidence": "请回复并安排一次Atlas演示。",
+      "start": 15,
+      "end": 31,
+      "products": [
+        "Atlas"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP255",
+      "customer_id": "ORG26",
+      "date": "2026-09-02",
+      "category": "product_interest",
+      "evidence": "我们想了解Cedar是否支持服装退还管理。",
+      "start": 15,
+      "end": 36,
+      "products": [
+        "Cedar"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP255",
+      "customer_id": "ORG26",
+      "date": "2026-09-02",
+      "category": "follow_up",
+      "evidence": "请回复并安排一次Cedar演示。",
+      "start": 37,
+      "end": 53,
+      "products": [
+        "Cedar"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP256",
+      "customer_id": "ORG26",
+      "date": "2026-10-03",
+      "category": "product_interest",
+      "evidence": "We would like to see if Atlas can support costume returns.",
+      "start": 37,
+      "end": 95,
+      "products": [
+        "Atlas"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP256",
+      "customer_id": "ORG26",
+      "date": "2026-10-03",
+      "category": "purchase_plan",
+      "evidence": "We are planning to purchase 12 Atlas licenses in Q4 2027.",
+      "start": 96,
+      "end": 153,
+      "products": [
+        "Atlas"
+      ],
+      "quantity": "12 licenses",
+      "timing": "Q4 2027"
+    },
+    {
+      "email_id": "CP257",
+      "customer_id": "ORG26",
+      "date": "2026-10-04",
+      "category": "purchase_plan",
+      "evidence": "我们计划在2027年第四季度采购15套灯塔。",
+      "start": 15,
+      "end": 37,
+      "products": [
+        "Beacon"
+      ],
+      "quantity": "15 套",
+      "timing": "2027年第四季度"
+    },
+    {
+      "email_id": "CP257",
+      "customer_id": "ORG26",
+      "date": "2026-10-04",
+      "category": "follow_up",
+      "evidence": "请回复并安排一次灯塔演示。",
+      "start": 38,
+      "end": 51,
+      "products": [
+        "Beacon"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP257",
+      "customer_id": "ORG26",
+      "date": "2026-10-04",
+      "category": "follow_up",
+      "evidence": "请回复并安排一次灯塔演示。",
+      "start": 52,
+      "end": 65,
+      "products": [
+        "Beacon"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP258",
+      "customer_id": "ORG26",
+      "date": "2026-10-05",
+      "category": "product_interest",
+      "evidence": "We would like to see if Cedar can support costume returns.",
+      "start": 37,
+      "end": 95,
+      "products": [
+        "Cedar"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP258",
+      "customer_id": "ORG26",
+      "date": "2026-10-05",
+      "category": "purchase_plan",
+      "evidence": "We are planning to purchase 18 Cedar licenses in Q4 2027.",
+      "start": 96,
+      "end": 153,
+      "products": [
+        "Cedar"
+      ],
+      "quantity": "18 licenses",
+      "timing": "Q4 2027"
+    },
+    {
+      "email_id": "CP258",
+      "customer_id": "ORG26",
+      "date": "2026-10-05",
+      "category": "product_interest",
+      "evidence": "Please get back to us about a Cedar demonstration.",
+      "start": 154,
+      "end": 204,
+      "products": [
+        "Cedar"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP258",
+      "customer_id": "ORG26",
+      "date": "2026-10-05",
+      "category": "follow_up",
+      "evidence": "Please get back to us about a Cedar demonstration.",
+      "start": 154,
+      "end": 204,
+      "products": [
+        "Cedar"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP259",
+      "customer_id": "ORG26",
+      "date": "2026-10-06",
+      "category": "product_interest",
+      "evidence": "请回复并安排一次Atlas演示。",
+      "start": 44,
+      "end": 60,
+      "products": [
+        "Atlas"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP259",
+      "customer_id": "ORG26",
+      "date": "2026-10-06",
+      "category": "follow_up",
+      "evidence": "请回复并安排一次Atlas演示。",
+      "start": 44,
+      "end": 60,
+      "products": [
+        "Atlas"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP261",
+      "customer_id": "ORG27",
+      "date": "2026-09-27",
+      "category": "product_interest",
+      "evidence": "We have an interest in Cedar for coordinating packing shifts.",
+      "start": 38,
+      "end": 99,
+      "products": [
+        "Cedar"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP262",
+      "customer_id": "ORG27",
+      "date": "2026-09-28",
+      "category": "purchase_plan",
+      "evidence": "我们准备下个月订购100套Atlas。",
+      "start": 15,
+      "end": 34,
+      "products": [
+        "Atlas"
+      ],
+      "quantity": "100 套",
+      "timing": "下个月"
+    },
+    {
+      "email_id": "CP263",
+      "customer_id": "ORG27",
+      "date": "2026-09-01",
+      "category": "follow_up",
+      "evidence": "Can you supply the Beacon installation guide?",
+      "start": 38,
+      "end": 83,
+      "products": [
+        "Beacon"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP265",
+      "customer_id": "ORG27",
+      "date": "2026-09-03",
+      "category": "product_interest",
+      "evidence": "We have an interest in Atlas for coordinating packing shifts.",
+      "start": 38,
+      "end": 99,
+      "products": [
+        "Atlas"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP265",
+      "customer_id": "ORG27",
+      "date": "2026-09-03",
+      "category": "follow_up",
+      "evidence": "Can you supply the Atlas installation guide?",
+      "start": 100,
+      "end": 144,
+      "products": [
+        "Atlas"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP266",
+      "customer_id": "ORG27",
+      "date": "2026-10-04",
+      "category": "product_interest",
+      "evidence": "我们对用Beacon协调包装班次感兴趣。",
+      "start": 15,
+      "end": 35,
+      "products": [
+        "Beacon"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP266",
+      "customer_id": "ORG27",
+      "date": "2026-10-04",
+      "category": "purchase_plan",
+      "evidence": "我们准备下个月订购19套Beacon。",
+      "start": 36,
+      "end": 55,
+      "products": [
+        "Beacon"
+      ],
+      "quantity": "19 套",
+      "timing": "下个月"
+    },
+    {
+      "email_id": "CP267",
+      "customer_id": "ORG27",
+      "date": "2026-10-05",
+      "category": "purchase_plan",
+      "evidence": "We are ready to order 22 Cedar units next month.",
+      "start": 38,
+      "end": 86,
+      "products": [
+        "Cedar"
+      ],
+      "quantity": "22 units",
+      "timing": "next month"
+    },
+    {
+      "email_id": "CP267",
+      "customer_id": "ORG27",
+      "date": "2026-10-05",
+      "category": "follow_up",
+      "evidence": "Can you supply the Cedar installation guide?",
+      "start": 87,
+      "end": 131,
+      "products": [
+        "Cedar"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP267",
+      "customer_id": "ORG27",
+      "date": "2026-10-05",
+      "category": "follow_up",
+      "evidence": "Can you supply the Cedar installation guide?",
+      "start": 132,
+      "end": 176,
+      "products": [
+        "Cedar"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP268",
+      "customer_id": "ORG27",
+      "date": "2026-10-06",
+      "category": "product_interest",
+      "evidence": "我们对用Atlas协调包装班次感兴趣。",
+      "start": 15,
+      "end": 34,
+      "products": [
+        "Atlas"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP268",
+      "customer_id": "ORG27",
+      "date": "2026-10-06",
+      "category": "purchase_plan",
+      "evidence": "我们准备下个月订购25套Atlas。",
+      "start": 35,
+      "end": 53,
+      "products": [
+        "Atlas"
+      ],
+      "quantity": "25 套",
+      "timing": "下个月"
+    },
+    {
+      "email_id": "CP268",
+      "customer_id": "ORG27",
+      "date": "2026-10-06",
+      "category": "follow_up",
+      "evidence": "麻烦提供Atlas的安装指南。",
+      "start": 54,
+      "end": 69,
+      "products": [
+        "Atlas"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP269",
+      "customer_id": "ORG27",
+      "date": "2026-10-07",
+      "category": "follow_up",
+      "evidence": "Can you supply the Beacon installation guide?",
+      "start": 112,
+      "end": 157,
+      "products": [
+        "Beacon"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP272",
+      "customer_id": "ORG28",
+      "date": "2026-09-01",
+      "category": "purchase_plan",
+      "evidence": "We will purchase 14 Beacon seats this quarter.",
+      "start": 39,
+      "end": 85,
+      "products": [
+        "Beacon"
+      ],
+      "quantity": "14 seats",
+      "timing": "this quarter"
+    },
+    {
+      "email_id": "CP273",
+      "customer_id": "ORG28",
+      "date": "2026-09-02",
+      "category": "product_interest",
+      "evidence": "请联系协调员，讨论Cedar。",
+      "start": 15,
+      "end": 30,
+      "products": [
+        "Cedar"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP273",
+      "customer_id": "ORG28",
+      "date": "2026-09-02",
+      "category": "follow_up",
+      "evidence": "请联系协调员，讨论Cedar。",
+      "start": 15,
+      "end": 30,
+      "products": [
+        "Cedar"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP275",
+      "customer_id": "ORG28",
+      "date": "2026-09-04",
+      "category": "product_interest",
+      "evidence": "讲师正在考虑采用Beacon管理课程记录。",
+      "start": 15,
+      "end": 36,
+      "products": [
+        "Beacon"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP275",
+      "customer_id": "ORG28",
+      "date": "2026-09-04",
+      "category": "product_interest",
+      "evidence": "请联系协调员，讨论Beacon。",
+      "start": 37,
+      "end": 53,
+      "products": [
+        "Beacon"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP275",
+      "customer_id": "ORG28",
+      "date": "2026-09-04",
+      "category": "follow_up",
+      "evidence": "请联系协调员，讨论Beacon。",
+      "start": 37,
+      "end": 53,
+      "products": [
+        "Beacon"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP276",
+      "customer_id": "ORG28",
+      "date": "2026-10-05",
+      "category": "product_interest",
+      "evidence": "Our instructors are considering using Cedar for course records.",
+      "start": 39,
+      "end": 102,
+      "products": [
+        "Cedar"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP276",
+      "customer_id": "ORG28",
+      "date": "2026-10-05",
+      "category": "purchase_plan",
+      "evidence": "We will purchase 26 Cedar seats this quarter.",
+      "start": 103,
+      "end": 148,
+      "products": [
+        "Cedar"
+      ],
+      "quantity": "26 seats",
+      "timing": "this quarter"
+    },
+    {
+      "email_id": "CP277",
+      "customer_id": "ORG28",
+      "date": "2026-10-06",
+      "category": "purchase_plan",
+      "evidence": "我们将在本季度购买29个阿特拉斯席位。",
+      "start": 15,
+      "end": 34,
+      "products": [
+        "Atlas"
+      ],
+      "quantity": "29 席位",
+      "timing": "本季度"
+    },
+    {
+      "email_id": "CP277",
+      "customer_id": "ORG28",
+      "date": "2026-10-06",
+      "category": "product_interest",
+      "evidence": "请联系协调员，讨论阿特拉斯。",
+      "start": 35,
+      "end": 49,
+      "products": [
+        "Atlas"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP277",
+      "customer_id": "ORG28",
+      "date": "2026-10-06",
+      "category": "follow_up",
+      "evidence": "请联系协调员，讨论阿特拉斯。",
+      "start": 35,
+      "end": 49,
+      "products": [
+        "Atlas"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP277",
+      "customer_id": "ORG28",
+      "date": "2026-10-06",
+      "category": "product_interest",
+      "evidence": "请联系协调员，讨论阿特拉斯。",
+      "start": 50,
+      "end": 64,
+      "products": [
+        "Atlas"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP277",
+      "customer_id": "ORG28",
+      "date": "2026-10-06",
+      "category": "follow_up",
+      "evidence": "请联系协调员，讨论阿特拉斯。",
+      "start": 50,
+      "end": 64,
+      "products": [
+        "Atlas"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP278",
+      "customer_id": "ORG28",
+      "date": "2026-10-07",
+      "category": "product_interest",
+      "evidence": "Our instructors are considering using Beacon for course records.",
+      "start": 39,
+      "end": 103,
+      "products": [
+        "Beacon"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP278",
+      "customer_id": "ORG28",
+      "date": "2026-10-07",
+      "category": "purchase_plan",
+      "evidence": "We will purchase 32 Beacon seats this quarter.",
+      "start": 104,
+      "end": 150,
+      "products": [
+        "Beacon"
+      ],
+      "quantity": "32 seats",
+      "timing": "this quarter"
+    },
+    {
+      "email_id": "CP278",
+      "customer_id": "ORG28",
+      "date": "2026-10-07",
+      "category": "product_interest",
+      "evidence": "Please contact our coordinator to discuss Beacon.",
+      "start": 151,
+      "end": 200,
+      "products": [
+        "Beacon"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP278",
+      "customer_id": "ORG28",
+      "date": "2026-10-07",
+      "category": "follow_up",
+      "evidence": "Please contact our coordinator to discuss Beacon.",
+      "start": 151,
+      "end": 200,
+      "products": [
+        "Beacon"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP279",
+      "customer_id": "ORG28",
+      "date": "2026-10-08",
+      "category": "product_interest",
+      "evidence": "请联系协调员，讨论Cedar。",
+      "start": 52,
+      "end": 67,
+      "products": [
+        "Cedar"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP279",
+      "customer_id": "ORG28",
+      "date": "2026-10-08",
+      "category": "follow_up",
+      "evidence": "请联系协调员，讨论Cedar。",
+      "start": 52,
+      "end": 67,
+      "products": [
+        "Cedar"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP281",
+      "customer_id": "ORG29",
+      "date": "2026-09-01",
+      "category": "product_interest",
+      "evidence": "We are studying Beacon to see how it handles sample history.",
+      "start": 39,
+      "end": 99,
+      "products": [
+        "Beacon"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP282",
+      "customer_id": "ORG29",
+      "date": "2026-09-02",
+      "category": "purchase_plan",
+      "evidence": "我们计划下周购买21套Cedar。",
+      "start": 15,
+      "end": 32,
+      "products": [
+        "Cedar"
+      ],
+      "quantity": "21 套",
+      "timing": "下周"
+    },
+    {
+      "email_id": "CP283",
+      "customer_id": "ORG29",
+      "date": "2026-09-03",
+      "category": "product_interest",
+      "evidence": "Could you follow up on the Atlas trial access request?",
+      "start": 39,
+      "end": 93,
+      "products": [
+        "Atlas"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP283",
+      "customer_id": "ORG29",
+      "date": "2026-09-03",
+      "category": "follow_up",
+      "evidence": "Could you follow up on the Atlas trial access request?",
+      "start": 39,
+      "end": 93,
+      "products": [
+        "Atlas"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP285",
+      "customer_id": "ORG29",
+      "date": "2026-09-05",
+      "category": "product_interest",
+      "evidence": "We are studying Cedar to see how it handles sample history.",
+      "start": 39,
+      "end": 98,
+      "products": [
+        "Cedar"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP285",
+      "customer_id": "ORG29",
+      "date": "2026-09-05",
+      "category": "product_interest",
+      "evidence": "Could you follow up on the Cedar trial access request?",
+      "start": 99,
+      "end": 153,
+      "products": [
+        "Cedar"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP285",
+      "customer_id": "ORG29",
+      "date": "2026-09-05",
+      "category": "follow_up",
+      "evidence": "Could you follow up on the Cedar trial access request?",
+      "start": 99,
+      "end": 153,
+      "products": [
+        "Cedar"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP286",
+      "customer_id": "ORG29",
+      "date": "2026-10-06",
+      "category": "product_interest",
+      "evidence": "我们正在研究Atlas是否适合追踪样品历史。",
+      "start": 15,
+      "end": 37,
+      "products": [
+        "Atlas"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP286",
+      "customer_id": "ORG29",
+      "date": "2026-10-06",
+      "category": "purchase_plan",
+      "evidence": "我们计划下周购买33套Atlas。",
+      "start": 38,
+      "end": 55,
+      "products": [
+        "Atlas"
+      ],
+      "quantity": "33 套",
+      "timing": "下周"
+    },
+    {
+      "email_id": "CP287",
+      "customer_id": "ORG29",
+      "date": "2026-10-07",
+      "category": "purchase_plan",
+      "evidence": "We have made plans to buy 36 Beacon licenses next week.",
+      "start": 39,
+      "end": 94,
+      "products": [
+        "Beacon"
+      ],
+      "quantity": "36 licenses",
+      "timing": "next week"
+    },
+    {
+      "email_id": "CP287",
+      "customer_id": "ORG29",
+      "date": "2026-10-07",
+      "category": "product_interest",
+      "evidence": "Could you follow up on the Beacon trial access request?",
+      "start": 95,
+      "end": 150,
+      "products": [
+        "Beacon"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP287",
+      "customer_id": "ORG29",
+      "date": "2026-10-07",
+      "category": "follow_up",
+      "evidence": "Could you follow up on the Beacon trial access request?",
+      "start": 95,
+      "end": 150,
+      "products": [
+        "Beacon"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP287",
+      "customer_id": "ORG29",
+      "date": "2026-10-07",
+      "category": "product_interest",
+      "evidence": "Could you follow up on the Beacon trial access request?",
+      "start": 151,
+      "end": 206,
+      "products": [
+        "Beacon"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP287",
+      "customer_id": "ORG29",
+      "date": "2026-10-07",
+      "category": "follow_up",
+      "evidence": "Could you follow up on the Beacon trial access request?",
+      "start": 151,
+      "end": 206,
+      "products": [
+        "Beacon"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP288",
+      "customer_id": "ORG29",
+      "date": "2026-10-08",
+      "category": "product_interest",
+      "evidence": "我们正在研究Cedar是否适合追踪样品历史。",
+      "start": 15,
+      "end": 37,
+      "products": [
+        "Cedar"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP288",
+      "customer_id": "ORG29",
+      "date": "2026-10-08",
+      "category": "purchase_plan",
+      "evidence": "我们计划下周购买39套Cedar。",
+      "start": 38,
+      "end": 55,
+      "products": [
+        "Cedar"
+      ],
+      "quantity": "39 套",
+      "timing": "下周"
+    },
+    {
+      "email_id": "CP288",
+      "customer_id": "ORG29",
+      "date": "2026-10-08",
+      "category": "product_interest",
+      "evidence": "请跟进Cedar的试用权限申请。",
+      "start": 56,
+      "end": 72,
+      "products": [
+        "Cedar"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP288",
+      "customer_id": "ORG29",
+      "date": "2026-10-08",
+      "category": "follow_up",
+      "evidence": "请跟进Cedar的试用权限申请。",
+      "start": 56,
+      "end": 72,
+      "products": [
+        "Cedar"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP289",
+      "customer_id": "ORG29",
+      "date": "2026-10-09",
+      "category": "product_interest",
+      "evidence": "Could you follow up on the Atlas trial access request?",
+      "start": 104,
+      "end": 158,
+      "products": [
+        "Atlas"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP289",
+      "customer_id": "ORG29",
+      "date": "2026-10-09",
+      "category": "follow_up",
+      "evidence": "Could you follow up on the Atlas trial access request?",
+      "start": 104,
+      "end": 158,
+      "products": [
+        "Atlas"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP291",
+      "customer_id": "ORG30",
+      "date": "2026-09-02",
+      "category": "product_interest",
+      "evidence": "我们对用雪松整理节目申请感兴趣。",
+      "start": 15,
+      "end": 31,
+      "products": [
+        "Cedar"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP292",
+      "customer_id": "ORG30",
+      "date": "2026-09-03",
+      "category": "purchase_plan",
+      "evidence": "We intend to buy 28 Atlas seats in Q2 2027.",
+      "start": 38,
+      "end": 81,
+      "products": [
+        "Atlas"
+      ],
+      "quantity": "28 seats",
+      "timing": "Q2 2027"
+    },
+    {
+      "email_id": "CP293",
+      "customer_id": "ORG30",
+      "date": "2026-09-04",
+      "category": "follow_up",
+      "evidence": "请回复并说明Beacon的支持选项。",
+      "start": 15,
+      "end": 33,
+      "products": [
+        "Beacon"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP295",
+      "customer_id": "ORG30",
+      "date": "2026-09-06",
+      "category": "product_interest",
+      "evidence": "我们对用Atlas整理节目申请感兴趣。",
+      "start": 15,
+      "end": 34,
+      "products": [
+        "Atlas"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP295",
+      "customer_id": "ORG30",
+      "date": "2026-09-06",
+      "category": "product_interest",
+      "evidence": "请回复并说明Atlas的支持选项。",
+      "start": 35,
+      "end": 52,
+      "products": [
+        "Atlas"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP295",
+      "customer_id": "ORG30",
+      "date": "2026-09-06",
+      "category": "follow_up",
+      "evidence": "请回复并说明Atlas的支持选项。",
+      "start": 35,
+      "end": 52,
+      "products": [
+        "Atlas"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP296",
+      "customer_id": "ORG30",
+      "date": "2026-10-07",
+      "category": "product_interest",
+      "evidence": "We are interested in Beacon for organizing program requests.",
+      "start": 38,
+      "end": 98,
+      "products": [
+        "Beacon"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP296",
+      "customer_id": "ORG30",
+      "date": "2026-10-07",
+      "category": "purchase_plan",
+      "evidence": "We intend to buy 40 Beacon seats in Q2 2027.",
+      "start": 99,
+      "end": 143,
+      "products": [
+        "Beacon"
+      ],
+      "quantity": "40 seats",
+      "timing": "Q2 2027"
+    },
+    {
+      "email_id": "CP297",
+      "customer_id": "ORG30",
+      "date": "2026-10-08",
+      "category": "purchase_plan",
+      "evidence": "我们打算在2027年第二季度购买43个雪松席位。",
+      "start": 15,
+      "end": 39,
+      "products": [
+        "Cedar"
+      ],
+      "quantity": "43 席位",
+      "timing": "2027年第二季度"
+    },
+    {
+      "email_id": "CP297",
+      "customer_id": "ORG30",
+      "date": "2026-10-08",
+      "category": "follow_up",
+      "evidence": "请回复并说明雪松的支持选项。",
+      "start": 40,
+      "end": 54,
+      "products": [
+        "Cedar"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP297",
+      "customer_id": "ORG30",
+      "date": "2026-10-08",
+      "category": "follow_up",
+      "evidence": "请回复并说明雪松的支持选项。",
+      "start": 55,
+      "end": 69,
+      "products": [
+        "Cedar"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP298",
+      "customer_id": "ORG30",
+      "date": "2026-10-09",
+      "category": "product_interest",
+      "evidence": "We are interested in Atlas for organizing program requests.",
+      "start": 38,
+      "end": 97,
+      "products": [
+        "Atlas"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP298",
+      "customer_id": "ORG30",
+      "date": "2026-10-09",
+      "category": "purchase_plan",
+      "evidence": "We intend to buy 46 Atlas seats in Q2 2027.",
+      "start": 98,
+      "end": 141,
+      "products": [
+        "Atlas"
+      ],
+      "quantity": "46 seats",
+      "timing": "Q2 2027"
+    },
+    {
+      "email_id": "CP298",
+      "customer_id": "ORG30",
+      "date": "2026-10-09",
+      "category": "follow_up",
+      "evidence": "We would appreciate a reply with the Atlas support options.",
+      "start": 142,
+      "end": 201,
+      "products": [
+        "Atlas"
+      ],
+      "quantity": null,
+      "timing": null
+    },
+    {
+      "email_id": "CP299",
+      "customer_id": "ORG30",
+      "date": "2026-10-10",
+      "category": "follow_up",
+      "evidence": "请回复并说明Beacon的支持选项。",
+      "start": 40,
+      "end": 58,
+      "products": [
+        "Beacon"
+      ],
+      "quantity": null,
+      "timing": null
+    }
+  ],
+  "summaries": [
+    {
+      "customer_id": "ORG25",
+      "sections": {
+        "product_interest": [
+          {
+            "email_id": "CP241",
+            "customer_id": "ORG25",
+            "date": "2026-09-25",
+            "category": "product_interest",
+            "evidence": "We are checking out Atlas as a candidate for daily logs.",
+            "start": 42,
+            "end": 98,
+            "products": [
+              "Atlas"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP245",
+            "customer_id": "ORG25",
+            "date": "2026-09-01",
+            "category": "product_interest",
+            "evidence": "We are checking out Beacon as a candidate for daily logs.",
+            "start": 42,
+            "end": 99,
+            "products": [
+              "Beacon"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP245",
+            "customer_id": "ORG25",
+            "date": "2026-09-01",
+            "category": "product_interest",
+            "evidence": "Would someone walk us through the Beacon backup settings?",
+            "start": 100,
+            "end": 157,
+            "products": [
+              "Beacon"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP246",
+            "customer_id": "ORG25",
+            "date": "2026-10-02",
+            "category": "product_interest",
+            "evidence": "我们正在考察Cedar作为日常日志工具的可行性。",
+            "start": 16,
+            "end": 40,
+            "products": [
+              "Cedar"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP248",
+            "customer_id": "ORG25",
+            "date": "2026-10-04",
+            "category": "product_interest",
+            "evidence": "我们正在考察Beacon作为日常日志工具的可行性。",
+            "start": 16,
+            "end": 41,
+            "products": [
+              "Beacon"
+            ],
+            "quantity": null,
+            "timing": null
+          }
+        ],
+        "purchase_plan": [
+          {
+            "email_id": "CP242",
+            "customer_id": "ORG25",
+            "date": "2026-09-26",
+            "category": "purchase_plan",
+            "evidence": "采购团队将于下季度购买86个Beacon席位。",
+            "start": 16,
+            "end": 39,
+            "products": [
+              "Beacon"
+            ],
+            "quantity": "86 席位",
+            "timing": "下季度"
+          },
+          {
+            "email_id": "CP246",
+            "customer_id": "ORG25",
+            "date": "2026-10-02",
+            "category": "purchase_plan",
+            "evidence": "采购团队将于下季度购买98个Cedar席位。",
+            "start": 41,
+            "end": 63,
+            "products": [
+              "Cedar"
+            ],
+            "quantity": "98 席位",
+            "timing": "下季度"
+          },
+          {
+            "email_id": "CP247",
+            "customer_id": "ORG25",
+            "date": "2026-10-03",
+            "category": "purchase_plan",
+            "evidence": "Our purchasing team will acquire 8 Atlas seats next quarter.",
+            "start": 42,
+            "end": 102,
+            "products": [
+              "Atlas"
+            ],
+            "quantity": "8 seats",
+            "timing": "next quarter"
+          },
+          {
+            "email_id": "CP248",
+            "customer_id": "ORG25",
+            "date": "2026-10-04",
+            "category": "purchase_plan",
+            "evidence": "采购团队将于下季度购买11个Beacon席位。",
+            "start": 42,
+            "end": 65,
+            "products": [
+              "Beacon"
+            ],
+            "quantity": "11 席位",
+            "timing": "下季度"
+          }
+        ],
+        "follow_up": [
+          {
+            "email_id": "CP243",
+            "customer_id": "ORG25",
+            "date": "2026-09-27",
+            "category": "follow_up",
+            "evidence": "Would someone walk us through the Cedar backup settings?",
+            "start": 42,
+            "end": 98,
+            "products": [
+              "Cedar"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP245",
+            "customer_id": "ORG25",
+            "date": "2026-09-01",
+            "category": "follow_up",
+            "evidence": "Would someone walk us through the Beacon backup settings?",
+            "start": 100,
+            "end": 157,
+            "products": [
+              "Beacon"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP247",
+            "customer_id": "ORG25",
+            "date": "2026-10-03",
+            "category": "follow_up",
+            "evidence": "Would someone walk us through the Atlas backup settings?",
+            "start": 103,
+            "end": 159,
+            "products": [
+              "Atlas"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP247",
+            "customer_id": "ORG25",
+            "date": "2026-10-03",
+            "category": "follow_up",
+            "evidence": "Would someone walk us through the Atlas backup settings?",
+            "start": 160,
+            "end": 216,
+            "products": [
+              "Atlas"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP248",
+            "customer_id": "ORG25",
+            "date": "2026-10-04",
+            "category": "follow_up",
+            "evidence": "能否介绍Beacon的备份设置？",
+            "start": 66,
+            "end": 82,
+            "products": [
+              "Beacon"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP249",
+            "customer_id": "ORG25",
+            "date": "2026-10-05",
+            "category": "follow_up",
+            "evidence": "Would someone walk us through the Cedar backup settings?",
+            "start": 135,
+            "end": 191,
+            "products": [
+              "Cedar"
+            ],
+            "quantity": null,
+            "timing": null
+          }
+        ]
+      }
+    },
+    {
+      "customer_id": "ORG26",
+      "sections": {
+        "product_interest": [
+          {
+            "email_id": "CP251",
+            "customer_id": "ORG26",
+            "date": "2026-09-26",
+            "category": "product_interest",
+            "evidence": "我们想了解灯塔是否支持服装退还管理。",
+            "start": 15,
+            "end": 33,
+            "products": [
+              "Beacon"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP255",
+            "customer_id": "ORG26",
+            "date": "2026-09-02",
+            "category": "product_interest",
+            "evidence": "我们想了解Cedar是否支持服装退还管理。",
+            "start": 15,
+            "end": 36,
+            "products": [
+              "Cedar"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP256",
+            "customer_id": "ORG26",
+            "date": "2026-10-03",
+            "category": "product_interest",
+            "evidence": "We would like to see if Atlas can support costume returns.",
+            "start": 37,
+            "end": 95,
+            "products": [
+              "Atlas"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP258",
+            "customer_id": "ORG26",
+            "date": "2026-10-05",
+            "category": "product_interest",
+            "evidence": "We would like to see if Cedar can support costume returns.",
+            "start": 37,
+            "end": 95,
+            "products": [
+              "Cedar"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP258",
+            "customer_id": "ORG26",
+            "date": "2026-10-05",
+            "category": "product_interest",
+            "evidence": "Please get back to us about a Cedar demonstration.",
+            "start": 154,
+            "end": 204,
+            "products": [
+              "Cedar"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP259",
+            "customer_id": "ORG26",
+            "date": "2026-10-06",
+            "category": "product_interest",
+            "evidence": "请回复并安排一次Atlas演示。",
+            "start": 44,
+            "end": 60,
+            "products": [
+              "Atlas"
+            ],
+            "quantity": null,
+            "timing": null
+          }
+        ],
+        "purchase_plan": [
+          {
+            "email_id": "CP252",
+            "customer_id": "ORG26",
+            "date": "2026-09-27",
+            "category": "purchase_plan",
+            "evidence": "We are planning to purchase 93 Cedar licenses in Q4 2027.",
+            "start": 37,
+            "end": 94,
+            "products": [
+              "Cedar"
+            ],
+            "quantity": "93 licenses",
+            "timing": "Q4 2027"
+          },
+          {
+            "email_id": "CP256",
+            "customer_id": "ORG26",
+            "date": "2026-10-03",
+            "category": "purchase_plan",
+            "evidence": "We are planning to purchase 12 Atlas licenses in Q4 2027.",
+            "start": 96,
+            "end": 153,
+            "products": [
+              "Atlas"
+            ],
+            "quantity": "12 licenses",
+            "timing": "Q4 2027"
+          },
+          {
+            "email_id": "CP257",
+            "customer_id": "ORG26",
+            "date": "2026-10-04",
+            "category": "purchase_plan",
+            "evidence": "我们计划在2027年第四季度采购15套灯塔。",
+            "start": 15,
+            "end": 37,
+            "products": [
+              "Beacon"
+            ],
+            "quantity": "15 套",
+            "timing": "2027年第四季度"
+          },
+          {
+            "email_id": "CP258",
+            "customer_id": "ORG26",
+            "date": "2026-10-05",
+            "category": "purchase_plan",
+            "evidence": "We are planning to purchase 18 Cedar licenses in Q4 2027.",
+            "start": 96,
+            "end": 153,
+            "products": [
+              "Cedar"
+            ],
+            "quantity": "18 licenses",
+            "timing": "Q4 2027"
+          }
+        ],
+        "follow_up": [
+          {
+            "email_id": "CP253",
+            "customer_id": "ORG26",
+            "date": "2026-09-28",
+            "category": "follow_up",
+            "evidence": "请回复并安排一次Atlas演示。",
+            "start": 15,
+            "end": 31,
+            "products": [
+              "Atlas"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP255",
+            "customer_id": "ORG26",
+            "date": "2026-09-02",
+            "category": "follow_up",
+            "evidence": "请回复并安排一次Cedar演示。",
+            "start": 37,
+            "end": 53,
+            "products": [
+              "Cedar"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP257",
+            "customer_id": "ORG26",
+            "date": "2026-10-04",
+            "category": "follow_up",
+            "evidence": "请回复并安排一次灯塔演示。",
+            "start": 38,
+            "end": 51,
+            "products": [
+              "Beacon"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP257",
+            "customer_id": "ORG26",
+            "date": "2026-10-04",
+            "category": "follow_up",
+            "evidence": "请回复并安排一次灯塔演示。",
+            "start": 52,
+            "end": 65,
+            "products": [
+              "Beacon"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP258",
+            "customer_id": "ORG26",
+            "date": "2026-10-05",
+            "category": "follow_up",
+            "evidence": "Please get back to us about a Cedar demonstration.",
+            "start": 154,
+            "end": 204,
+            "products": [
+              "Cedar"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP259",
+            "customer_id": "ORG26",
+            "date": "2026-10-06",
+            "category": "follow_up",
+            "evidence": "请回复并安排一次Atlas演示。",
+            "start": 44,
+            "end": 60,
+            "products": [
+              "Atlas"
+            ],
+            "quantity": null,
+            "timing": null
+          }
+        ]
+      }
+    },
+    {
+      "customer_id": "ORG27",
+      "sections": {
+        "product_interest": [
+          {
+            "email_id": "CP261",
+            "customer_id": "ORG27",
+            "date": "2026-09-27",
+            "category": "product_interest",
+            "evidence": "We have an interest in Cedar for coordinating packing shifts.",
+            "start": 38,
+            "end": 99,
+            "products": [
+              "Cedar"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP265",
+            "customer_id": "ORG27",
+            "date": "2026-09-03",
+            "category": "product_interest",
+            "evidence": "We have an interest in Atlas for coordinating packing shifts.",
+            "start": 38,
+            "end": 99,
+            "products": [
+              "Atlas"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP266",
+            "customer_id": "ORG27",
+            "date": "2026-10-04",
+            "category": "product_interest",
+            "evidence": "我们对用Beacon协调包装班次感兴趣。",
+            "start": 15,
+            "end": 35,
+            "products": [
+              "Beacon"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP268",
+            "customer_id": "ORG27",
+            "date": "2026-10-06",
+            "category": "product_interest",
+            "evidence": "我们对用Atlas协调包装班次感兴趣。",
+            "start": 15,
+            "end": 34,
+            "products": [
+              "Atlas"
+            ],
+            "quantity": null,
+            "timing": null
+          }
+        ],
+        "purchase_plan": [
+          {
+            "email_id": "CP262",
+            "customer_id": "ORG27",
+            "date": "2026-09-28",
+            "category": "purchase_plan",
+            "evidence": "我们准备下个月订购100套Atlas。",
+            "start": 15,
+            "end": 34,
+            "products": [
+              "Atlas"
+            ],
+            "quantity": "100 套",
+            "timing": "下个月"
+          },
+          {
+            "email_id": "CP266",
+            "customer_id": "ORG27",
+            "date": "2026-10-04",
+            "category": "purchase_plan",
+            "evidence": "我们准备下个月订购19套Beacon。",
+            "start": 36,
+            "end": 55,
+            "products": [
+              "Beacon"
+            ],
+            "quantity": "19 套",
+            "timing": "下个月"
+          },
+          {
+            "email_id": "CP267",
+            "customer_id": "ORG27",
+            "date": "2026-10-05",
+            "category": "purchase_plan",
+            "evidence": "We are ready to order 22 Cedar units next month.",
+            "start": 38,
+            "end": 86,
+            "products": [
+              "Cedar"
+            ],
+            "quantity": "22 units",
+            "timing": "next month"
+          },
+          {
+            "email_id": "CP268",
+            "customer_id": "ORG27",
+            "date": "2026-10-06",
+            "category": "purchase_plan",
+            "evidence": "我们准备下个月订购25套Atlas。",
+            "start": 35,
+            "end": 53,
+            "products": [
+              "Atlas"
+            ],
+            "quantity": "25 套",
+            "timing": "下个月"
+          }
+        ],
+        "follow_up": [
+          {
+            "email_id": "CP263",
+            "customer_id": "ORG27",
+            "date": "2026-09-01",
+            "category": "follow_up",
+            "evidence": "Can you supply the Beacon installation guide?",
+            "start": 38,
+            "end": 83,
+            "products": [
+              "Beacon"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP265",
+            "customer_id": "ORG27",
+            "date": "2026-09-03",
+            "category": "follow_up",
+            "evidence": "Can you supply the Atlas installation guide?",
+            "start": 100,
+            "end": 144,
+            "products": [
+              "Atlas"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP267",
+            "customer_id": "ORG27",
+            "date": "2026-10-05",
+            "category": "follow_up",
+            "evidence": "Can you supply the Cedar installation guide?",
+            "start": 87,
+            "end": 131,
+            "products": [
+              "Cedar"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP267",
+            "customer_id": "ORG27",
+            "date": "2026-10-05",
+            "category": "follow_up",
+            "evidence": "Can you supply the Cedar installation guide?",
+            "start": 132,
+            "end": 176,
+            "products": [
+              "Cedar"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP268",
+            "customer_id": "ORG27",
+            "date": "2026-10-06",
+            "category": "follow_up",
+            "evidence": "麻烦提供Atlas的安装指南。",
+            "start": 54,
+            "end": 69,
+            "products": [
+              "Atlas"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP269",
+            "customer_id": "ORG27",
+            "date": "2026-10-07",
+            "category": "follow_up",
+            "evidence": "Can you supply the Beacon installation guide?",
+            "start": 112,
+            "end": 157,
+            "products": [
+              "Beacon"
+            ],
+            "quantity": null,
+            "timing": null
+          }
+        ]
+      }
+    },
+    {
+      "customer_id": "ORG28",
+      "sections": {
+        "product_interest": [
+          {
+            "email_id": "CP273",
+            "customer_id": "ORG28",
+            "date": "2026-09-02",
+            "category": "product_interest",
+            "evidence": "请联系协调员，讨论Cedar。",
+            "start": 15,
+            "end": 30,
+            "products": [
+              "Cedar"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP275",
+            "customer_id": "ORG28",
+            "date": "2026-09-04",
+            "category": "product_interest",
+            "evidence": "讲师正在考虑采用Beacon管理课程记录。",
+            "start": 15,
+            "end": 36,
+            "products": [
+              "Beacon"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP275",
+            "customer_id": "ORG28",
+            "date": "2026-09-04",
+            "category": "product_interest",
+            "evidence": "请联系协调员，讨论Beacon。",
+            "start": 37,
+            "end": 53,
+            "products": [
+              "Beacon"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP276",
+            "customer_id": "ORG28",
+            "date": "2026-10-05",
+            "category": "product_interest",
+            "evidence": "Our instructors are considering using Cedar for course records.",
+            "start": 39,
+            "end": 102,
+            "products": [
+              "Cedar"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP277",
+            "customer_id": "ORG28",
+            "date": "2026-10-06",
+            "category": "product_interest",
+            "evidence": "请联系协调员，讨论阿特拉斯。",
+            "start": 35,
+            "end": 49,
+            "products": [
+              "Atlas"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP277",
+            "customer_id": "ORG28",
+            "date": "2026-10-06",
+            "category": "product_interest",
+            "evidence": "请联系协调员，讨论阿特拉斯。",
+            "start": 50,
+            "end": 64,
+            "products": [
+              "Atlas"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP278",
+            "customer_id": "ORG28",
+            "date": "2026-10-07",
+            "category": "product_interest",
+            "evidence": "Our instructors are considering using Beacon for course records.",
+            "start": 39,
+            "end": 103,
+            "products": [
+              "Beacon"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP278",
+            "customer_id": "ORG28",
+            "date": "2026-10-07",
+            "category": "product_interest",
+            "evidence": "Please contact our coordinator to discuss Beacon.",
+            "start": 151,
+            "end": 200,
+            "products": [
+              "Beacon"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP279",
+            "customer_id": "ORG28",
+            "date": "2026-10-08",
+            "category": "product_interest",
+            "evidence": "请联系协调员，讨论Cedar。",
+            "start": 52,
+            "end": 67,
+            "products": [
+              "Cedar"
+            ],
+            "quantity": null,
+            "timing": null
+          }
+        ],
+        "purchase_plan": [
+          {
+            "email_id": "CP272",
+            "customer_id": "ORG28",
+            "date": "2026-09-01",
+            "category": "purchase_plan",
+            "evidence": "We will purchase 14 Beacon seats this quarter.",
+            "start": 39,
+            "end": 85,
+            "products": [
+              "Beacon"
+            ],
+            "quantity": "14 seats",
+            "timing": "this quarter"
+          },
+          {
+            "email_id": "CP276",
+            "customer_id": "ORG28",
+            "date": "2026-10-05",
+            "category": "purchase_plan",
+            "evidence": "We will purchase 26 Cedar seats this quarter.",
+            "start": 103,
+            "end": 148,
+            "products": [
+              "Cedar"
+            ],
+            "quantity": "26 seats",
+            "timing": "this quarter"
+          },
+          {
+            "email_id": "CP277",
+            "customer_id": "ORG28",
+            "date": "2026-10-06",
+            "category": "purchase_plan",
+            "evidence": "我们将在本季度购买29个阿特拉斯席位。",
+            "start": 15,
+            "end": 34,
+            "products": [
+              "Atlas"
+            ],
+            "quantity": "29 席位",
+            "timing": "本季度"
+          },
+          {
+            "email_id": "CP278",
+            "customer_id": "ORG28",
+            "date": "2026-10-07",
+            "category": "purchase_plan",
+            "evidence": "We will purchase 32 Beacon seats this quarter.",
+            "start": 104,
+            "end": 150,
+            "products": [
+              "Beacon"
+            ],
+            "quantity": "32 seats",
+            "timing": "this quarter"
+          }
+        ],
+        "follow_up": [
+          {
+            "email_id": "CP273",
+            "customer_id": "ORG28",
+            "date": "2026-09-02",
+            "category": "follow_up",
+            "evidence": "请联系协调员，讨论Cedar。",
+            "start": 15,
+            "end": 30,
+            "products": [
+              "Cedar"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP275",
+            "customer_id": "ORG28",
+            "date": "2026-09-04",
+            "category": "follow_up",
+            "evidence": "请联系协调员，讨论Beacon。",
+            "start": 37,
+            "end": 53,
+            "products": [
+              "Beacon"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP277",
+            "customer_id": "ORG28",
+            "date": "2026-10-06",
+            "category": "follow_up",
+            "evidence": "请联系协调员，讨论阿特拉斯。",
+            "start": 35,
+            "end": 49,
+            "products": [
+              "Atlas"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP277",
+            "customer_id": "ORG28",
+            "date": "2026-10-06",
+            "category": "follow_up",
+            "evidence": "请联系协调员，讨论阿特拉斯。",
+            "start": 50,
+            "end": 64,
+            "products": [
+              "Atlas"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP278",
+            "customer_id": "ORG28",
+            "date": "2026-10-07",
+            "category": "follow_up",
+            "evidence": "Please contact our coordinator to discuss Beacon.",
+            "start": 151,
+            "end": 200,
+            "products": [
+              "Beacon"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP279",
+            "customer_id": "ORG28",
+            "date": "2026-10-08",
+            "category": "follow_up",
+            "evidence": "请联系协调员，讨论Cedar。",
+            "start": 52,
+            "end": 67,
+            "products": [
+              "Cedar"
+            ],
+            "quantity": null,
+            "timing": null
+          }
+        ]
+      }
+    },
+    {
+      "customer_id": "ORG29",
+      "sections": {
+        "product_interest": [
+          {
+            "email_id": "CP281",
+            "customer_id": "ORG29",
+            "date": "2026-09-01",
+            "category": "product_interest",
+            "evidence": "We are studying Beacon to see how it handles sample history.",
+            "start": 39,
+            "end": 99,
+            "products": [
+              "Beacon"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP283",
+            "customer_id": "ORG29",
+            "date": "2026-09-03",
+            "category": "product_interest",
+            "evidence": "Could you follow up on the Atlas trial access request?",
+            "start": 39,
+            "end": 93,
+            "products": [
+              "Atlas"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP285",
+            "customer_id": "ORG29",
+            "date": "2026-09-05",
+            "category": "product_interest",
+            "evidence": "We are studying Cedar to see how it handles sample history.",
+            "start": 39,
+            "end": 98,
+            "products": [
+              "Cedar"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP285",
+            "customer_id": "ORG29",
+            "date": "2026-09-05",
+            "category": "product_interest",
+            "evidence": "Could you follow up on the Cedar trial access request?",
+            "start": 99,
+            "end": 153,
+            "products": [
+              "Cedar"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP286",
+            "customer_id": "ORG29",
+            "date": "2026-10-06",
+            "category": "product_interest",
+            "evidence": "我们正在研究Atlas是否适合追踪样品历史。",
+            "start": 15,
+            "end": 37,
+            "products": [
+              "Atlas"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP287",
+            "customer_id": "ORG29",
+            "date": "2026-10-07",
+            "category": "product_interest",
+            "evidence": "Could you follow up on the Beacon trial access request?",
+            "start": 95,
+            "end": 150,
+            "products": [
+              "Beacon"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP287",
+            "customer_id": "ORG29",
+            "date": "2026-10-07",
+            "category": "product_interest",
+            "evidence": "Could you follow up on the Beacon trial access request?",
+            "start": 151,
+            "end": 206,
+            "products": [
+              "Beacon"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP288",
+            "customer_id": "ORG29",
+            "date": "2026-10-08",
+            "category": "product_interest",
+            "evidence": "我们正在研究Cedar是否适合追踪样品历史。",
+            "start": 15,
+            "end": 37,
+            "products": [
+              "Cedar"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP288",
+            "customer_id": "ORG29",
+            "date": "2026-10-08",
+            "category": "product_interest",
+            "evidence": "请跟进Cedar的试用权限申请。",
+            "start": 56,
+            "end": 72,
+            "products": [
+              "Cedar"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP289",
+            "customer_id": "ORG29",
+            "date": "2026-10-09",
+            "category": "product_interest",
+            "evidence": "Could you follow up on the Atlas trial access request?",
+            "start": 104,
+            "end": 158,
+            "products": [
+              "Atlas"
+            ],
+            "quantity": null,
+            "timing": null
+          }
+        ],
+        "purchase_plan": [
+          {
+            "email_id": "CP282",
+            "customer_id": "ORG29",
+            "date": "2026-09-02",
+            "category": "purchase_plan",
+            "evidence": "我们计划下周购买21套Cedar。",
+            "start": 15,
+            "end": 32,
+            "products": [
+              "Cedar"
+            ],
+            "quantity": "21 套",
+            "timing": "下周"
+          },
+          {
+            "email_id": "CP286",
+            "customer_id": "ORG29",
+            "date": "2026-10-06",
+            "category": "purchase_plan",
+            "evidence": "我们计划下周购买33套Atlas。",
+            "start": 38,
+            "end": 55,
+            "products": [
+              "Atlas"
+            ],
+            "quantity": "33 套",
+            "timing": "下周"
+          },
+          {
+            "email_id": "CP287",
+            "customer_id": "ORG29",
+            "date": "2026-10-07",
+            "category": "purchase_plan",
+            "evidence": "We have made plans to buy 36 Beacon licenses next week.",
+            "start": 39,
+            "end": 94,
+            "products": [
+              "Beacon"
+            ],
+            "quantity": "36 licenses",
+            "timing": "next week"
+          },
+          {
+            "email_id": "CP288",
+            "customer_id": "ORG29",
+            "date": "2026-10-08",
+            "category": "purchase_plan",
+            "evidence": "我们计划下周购买39套Cedar。",
+            "start": 38,
+            "end": 55,
+            "products": [
+              "Cedar"
+            ],
+            "quantity": "39 套",
+            "timing": "下周"
+          }
+        ],
+        "follow_up": [
+          {
+            "email_id": "CP283",
+            "customer_id": "ORG29",
+            "date": "2026-09-03",
+            "category": "follow_up",
+            "evidence": "Could you follow up on the Atlas trial access request?",
+            "start": 39,
+            "end": 93,
+            "products": [
+              "Atlas"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP285",
+            "customer_id": "ORG29",
+            "date": "2026-09-05",
+            "category": "follow_up",
+            "evidence": "Could you follow up on the Cedar trial access request?",
+            "start": 99,
+            "end": 153,
+            "products": [
+              "Cedar"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP287",
+            "customer_id": "ORG29",
+            "date": "2026-10-07",
+            "category": "follow_up",
+            "evidence": "Could you follow up on the Beacon trial access request?",
+            "start": 95,
+            "end": 150,
+            "products": [
+              "Beacon"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP287",
+            "customer_id": "ORG29",
+            "date": "2026-10-07",
+            "category": "follow_up",
+            "evidence": "Could you follow up on the Beacon trial access request?",
+            "start": 151,
+            "end": 206,
+            "products": [
+              "Beacon"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP288",
+            "customer_id": "ORG29",
+            "date": "2026-10-08",
+            "category": "follow_up",
+            "evidence": "请跟进Cedar的试用权限申请。",
+            "start": 56,
+            "end": 72,
+            "products": [
+              "Cedar"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP289",
+            "customer_id": "ORG29",
+            "date": "2026-10-09",
+            "category": "follow_up",
+            "evidence": "Could you follow up on the Atlas trial access request?",
+            "start": 104,
+            "end": 158,
+            "products": [
+              "Atlas"
+            ],
+            "quantity": null,
+            "timing": null
+          }
+        ]
+      }
+    },
+    {
+      "customer_id": "ORG30",
+      "sections": {
+        "product_interest": [
+          {
+            "email_id": "CP291",
+            "customer_id": "ORG30",
+            "date": "2026-09-02",
+            "category": "product_interest",
+            "evidence": "我们对用雪松整理节目申请感兴趣。",
+            "start": 15,
+            "end": 31,
+            "products": [
+              "Cedar"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP295",
+            "customer_id": "ORG30",
+            "date": "2026-09-06",
+            "category": "product_interest",
+            "evidence": "我们对用Atlas整理节目申请感兴趣。",
+            "start": 15,
+            "end": 34,
+            "products": [
+              "Atlas"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP295",
+            "customer_id": "ORG30",
+            "date": "2026-09-06",
+            "category": "product_interest",
+            "evidence": "请回复并说明Atlas的支持选项。",
+            "start": 35,
+            "end": 52,
+            "products": [
+              "Atlas"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP296",
+            "customer_id": "ORG30",
+            "date": "2026-10-07",
+            "category": "product_interest",
+            "evidence": "We are interested in Beacon for organizing program requests.",
+            "start": 38,
+            "end": 98,
+            "products": [
+              "Beacon"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP298",
+            "customer_id": "ORG30",
+            "date": "2026-10-09",
+            "category": "product_interest",
+            "evidence": "We are interested in Atlas for organizing program requests.",
+            "start": 38,
+            "end": 97,
+            "products": [
+              "Atlas"
+            ],
+            "quantity": null,
+            "timing": null
+          }
+        ],
+        "purchase_plan": [
+          {
+            "email_id": "CP292",
+            "customer_id": "ORG30",
+            "date": "2026-09-03",
+            "category": "purchase_plan",
+            "evidence": "We intend to buy 28 Atlas seats in Q2 2027.",
+            "start": 38,
+            "end": 81,
+            "products": [
+              "Atlas"
+            ],
+            "quantity": "28 seats",
+            "timing": "Q2 2027"
+          },
+          {
+            "email_id": "CP296",
+            "customer_id": "ORG30",
+            "date": "2026-10-07",
+            "category": "purchase_plan",
+            "evidence": "We intend to buy 40 Beacon seats in Q2 2027.",
+            "start": 99,
+            "end": 143,
+            "products": [
+              "Beacon"
+            ],
+            "quantity": "40 seats",
+            "timing": "Q2 2027"
+          },
+          {
+            "email_id": "CP297",
+            "customer_id": "ORG30",
+            "date": "2026-10-08",
+            "category": "purchase_plan",
+            "evidence": "我们打算在2027年第二季度购买43个雪松席位。",
+            "start": 15,
+            "end": 39,
+            "products": [
+              "Cedar"
+            ],
+            "quantity": "43 席位",
+            "timing": "2027年第二季度"
+          },
+          {
+            "email_id": "CP298",
+            "customer_id": "ORG30",
+            "date": "2026-10-09",
+            "category": "purchase_plan",
+            "evidence": "We intend to buy 46 Atlas seats in Q2 2027.",
+            "start": 98,
+            "end": 141,
+            "products": [
+              "Atlas"
+            ],
+            "quantity": "46 seats",
+            "timing": "Q2 2027"
+          }
+        ],
+        "follow_up": [
+          {
+            "email_id": "CP293",
+            "customer_id": "ORG30",
+            "date": "2026-09-04",
+            "category": "follow_up",
+            "evidence": "请回复并说明Beacon的支持选项。",
+            "start": 15,
+            "end": 33,
+            "products": [
+              "Beacon"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP295",
+            "customer_id": "ORG30",
+            "date": "2026-09-06",
+            "category": "follow_up",
+            "evidence": "请回复并说明Atlas的支持选项。",
+            "start": 35,
+            "end": 52,
+            "products": [
+              "Atlas"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP297",
+            "customer_id": "ORG30",
+            "date": "2026-10-08",
+            "category": "follow_up",
+            "evidence": "请回复并说明雪松的支持选项。",
+            "start": 40,
+            "end": 54,
+            "products": [
+              "Cedar"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP297",
+            "customer_id": "ORG30",
+            "date": "2026-10-08",
+            "category": "follow_up",
+            "evidence": "请回复并说明雪松的支持选项。",
+            "start": 55,
+            "end": 69,
+            "products": [
+              "Cedar"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP298",
+            "customer_id": "ORG30",
+            "date": "2026-10-09",
+            "category": "follow_up",
+            "evidence": "We would appreciate a reply with the Atlas support options.",
+            "start": 142,
+            "end": 201,
+            "products": [
+              "Atlas"
+            ],
+            "quantity": null,
+            "timing": null
+          },
+          {
+            "email_id": "CP299",
+            "customer_id": "ORG30",
+            "date": "2026-10-10",
+            "category": "follow_up",
+            "evidence": "请回复并说明Beacon的支持选项。",
+            "start": 40,
+            "end": 58,
+            "products": [
+              "Beacon"
+            ],
+            "quantity": null,
+            "timing": null
+          }
+        ]
+      }
+    }
+  ]
+}

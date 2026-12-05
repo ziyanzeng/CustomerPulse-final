@@ -1,0 +1,934 @@
+{
+  "llm": [
+    {
+      "email_id": "CP181",
+      "category": "product_interest",
+      "start": 39,
+      "end": 94,
+      "text": "We have begun reviewing Atlas as a possible stock tool.",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP182",
+      "category": "purchase_plan",
+      "start": 15,
+      "end": 41,
+      "text": "订单已获授权，我们准备下个月购买44套Beacon。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP183",
+      "category": "follow_up",
+      "start": 39,
+      "end": 93,
+      "text": "Would you provide a written Cedar quotation by Friday?",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP183",
+      "category": "product_interest",
+      "start": 39,
+      "end": 93,
+      "text": "Would you provide a written Cedar quotation by Friday?",
+      "gold": false,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP185",
+      "category": "follow_up",
+      "start": 96,
+      "end": 151,
+      "text": "Would you provide a written Beacon quotation by Friday?",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP185",
+      "category": "product_interest",
+      "start": 39,
+      "end": 95,
+      "text": "We have begun reviewing Beacon as a possible stock tool.",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP185",
+      "category": "product_interest",
+      "start": 96,
+      "end": 151,
+      "text": "Would you provide a written Beacon quotation by Friday?",
+      "gold": false,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP186",
+      "category": "product_interest",
+      "start": 15,
+      "end": 35,
+      "text": "我们开始研究Cedar是否适合库存管理。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP186",
+      "category": "purchase_plan",
+      "start": 36,
+      "end": 61,
+      "text": "订单已获授权，我们准备下个月购买56套Cedar。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP187",
+      "category": "follow_up",
+      "start": 101,
+      "end": 155,
+      "text": "Would you provide a written Atlas quotation by Friday?",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP187",
+      "category": "follow_up",
+      "start": 156,
+      "end": 210,
+      "text": "Would you provide a written Atlas quotation by Friday?",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP187",
+      "category": "purchase_plan",
+      "start": 39,
+      "end": 100,
+      "text": "We have authorized an order for 59 Atlas licenses next month.",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP188",
+      "category": "follow_up",
+      "start": 64,
+      "end": 83,
+      "text": "请在周五前提供Beacon的书面报价。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP188",
+      "category": "product_interest",
+      "start": 15,
+      "end": 36,
+      "text": "我们开始研究Beacon是否适合库存管理。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP188",
+      "category": "purchase_plan",
+      "start": 37,
+      "end": 63,
+      "text": "订单已获授权，我们准备下个月购买62套Beacon。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP189",
+      "category": "follow_up",
+      "start": 110,
+      "end": 164,
+      "text": "Would you provide a written Cedar quotation by Friday?",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP191",
+      "category": "product_interest",
+      "start": 15,
+      "end": 32,
+      "text": "协调员希望了解更多关于灯塔的信息。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP192",
+      "category": "purchase_plan",
+      "start": 38,
+      "end": 85,
+      "text": "We intend to acquire 51 Cedar seats in Q1 2027.",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP193",
+      "category": "follow_up",
+      "start": 15,
+      "end": 36,
+      "text": "请联系我方，介绍Atlas的数据导入流程。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP193",
+      "category": "product_interest",
+      "start": 15,
+      "end": 36,
+      "text": "请联系我方，介绍Atlas的数据导入流程。",
+      "gold": false,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP195",
+      "category": "follow_up",
+      "start": 36,
+      "end": 57,
+      "text": "请联系我方，介绍Cedar的数据导入流程。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP195",
+      "category": "product_interest",
+      "start": 15,
+      "end": 35,
+      "text": "协调员希望了解更多关于Cedar的信息。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP195",
+      "category": "product_interest",
+      "start": 36,
+      "end": 57,
+      "text": "请联系我方，介绍Cedar的数据导入流程。",
+      "gold": false,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP196",
+      "category": "product_interest",
+      "start": 38,
+      "end": 98,
+      "text": "The coordinators would welcome more information about Atlas.",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP196",
+      "category": "purchase_plan",
+      "start": 99,
+      "end": 146,
+      "text": "We intend to acquire 63 Atlas seats in Q1 2027.",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP197",
+      "category": "follow_up",
+      "start": 40,
+      "end": 58,
+      "text": "请联系我方，介绍灯塔的数据导入流程。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP197",
+      "category": "follow_up",
+      "start": 59,
+      "end": 77,
+      "text": "请联系我方，介绍灯塔的数据导入流程。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP197",
+      "category": "product_interest",
+      "start": 40,
+      "end": 58,
+      "text": "请联系我方，介绍灯塔的数据导入流程。",
+      "gold": false,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP197",
+      "category": "product_interest",
+      "start": 59,
+      "end": 77,
+      "text": "请联系我方，介绍灯塔的数据导入流程。",
+      "gold": false,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP197",
+      "category": "purchase_plan",
+      "start": 15,
+      "end": 39,
+      "text": "我们打算在2027年第一季度采购66个灯塔席位。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP198",
+      "category": "follow_up",
+      "start": 147,
+      "end": 198,
+      "text": "Kindly get in touch about the Cedar import process.",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP198",
+      "category": "product_interest",
+      "start": 38,
+      "end": 98,
+      "text": "The coordinators would welcome more information about Cedar.",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP198",
+      "category": "product_interest",
+      "start": 147,
+      "end": 198,
+      "text": "Kindly get in touch about the Cedar import process.",
+      "gold": false,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP198",
+      "category": "purchase_plan",
+      "start": 99,
+      "end": 146,
+      "text": "We intend to acquire 69 Cedar seats in Q1 2027.",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP199",
+      "category": "follow_up",
+      "start": 42,
+      "end": 63,
+      "text": "请联系我方，介绍Atlas的数据导入流程。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP199",
+      "category": "product_interest",
+      "start": 42,
+      "end": 63,
+      "text": "请联系我方，介绍Atlas的数据导入流程。",
+      "gold": false,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP201",
+      "category": "product_interest",
+      "start": 40,
+      "end": 97,
+      "text": "We are comparing Cedar with our existing service tracker.",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP202",
+      "category": "purchase_plan",
+      "start": 16,
+      "end": 36,
+      "text": "我们将于下季度下单购买58套Atlas。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP203",
+      "category": "follow_up",
+      "start": 40,
+      "end": 99,
+      "text": "Let us know when a Beacon specialist is free for a meeting.",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP205",
+      "category": "follow_up",
+      "start": 98,
+      "end": 156,
+      "text": "Let us know when a Atlas specialist is free for a meeting.",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP205",
+      "category": "product_interest",
+      "start": 40,
+      "end": 97,
+      "text": "We are comparing Atlas with our existing service tracker.",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP205",
+      "category": "product_interest",
+      "start": 98,
+      "end": 156,
+      "text": "Let us know when a Atlas specialist is free for a meeting.",
+      "gold": false,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP206",
+      "category": "product_interest",
+      "start": 16,
+      "end": 38,
+      "text": "我们正在比较Beacon与现有服务跟踪工具。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP206",
+      "category": "purchase_plan",
+      "start": 39,
+      "end": 60,
+      "text": "我们将于下季度下单购买70套Beacon。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP207",
+      "category": "follow_up",
+      "start": 107,
+      "end": 165,
+      "text": "Let us know when a Cedar specialist is free for a meeting.",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP207",
+      "category": "follow_up",
+      "start": 166,
+      "end": 224,
+      "text": "Let us know when a Cedar specialist is free for a meeting.",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP207",
+      "category": "purchase_plan",
+      "start": 40,
+      "end": 106,
+      "text": "We will place a purchase order for 73 Cedar licenses next quarter.",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP208",
+      "category": "follow_up",
+      "start": 59,
+      "end": 77,
+      "text": "请回复Atlas专家可以开会的时间。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP208",
+      "category": "product_interest",
+      "start": 16,
+      "end": 37,
+      "text": "我们正在比较Atlas与现有服务跟踪工具。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP208",
+      "category": "purchase_plan",
+      "start": 38,
+      "end": 58,
+      "text": "我们将于下季度下单购买76套Atlas。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP209",
+      "category": "follow_up",
+      "start": 108,
+      "end": 167,
+      "text": "Let us know when a Beacon specialist is free for a meeting.",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP211",
+      "category": "product_interest",
+      "start": 15,
+      "end": 33,
+      "text": "我们想了解阿特拉斯是否适合退货柜台。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP212",
+      "category": "purchase_plan",
+      "start": 39,
+      "end": 85,
+      "text": "We plan to purchase 65 Beacon units next week.",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP213",
+      "category": "follow_up",
+      "start": 15,
+      "end": 32,
+      "text": "烦请回复Cedar的服务等级条款。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP215",
+      "category": "follow_up",
+      "start": 36,
+      "end": 54,
+      "text": "烦请回复Beacon的服务等级条款。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP215",
+      "category": "product_interest",
+      "start": 15,
+      "end": 35,
+      "text": "我们想了解Beacon是否适合退货柜台。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP216",
+      "category": "product_interest",
+      "start": 39,
+      "end": 96,
+      "text": "We want to find out whether Cedar suits the returns desk.",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP216",
+      "category": "purchase_plan",
+      "start": 97,
+      "end": 142,
+      "text": "We plan to purchase 77 Cedar units next week.",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP217",
+      "category": "follow_up",
+      "start": 32,
+      "end": 48,
+      "text": "烦请回复阿特拉斯的服务等级条款。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP217",
+      "category": "follow_up",
+      "start": 49,
+      "end": 65,
+      "text": "烦请回复阿特拉斯的服务等级条款。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP217",
+      "category": "purchase_plan",
+      "start": 15,
+      "end": 31,
+      "text": "我们计划下周采购80套阿特拉斯。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP218",
+      "category": "follow_up",
+      "start": 145,
+      "end": 194,
+      "text": "Please reply with the Beacon service-level terms.",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP218",
+      "category": "product_interest",
+      "start": 39,
+      "end": 97,
+      "text": "We want to find out whether Beacon suits the returns desk.",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP218",
+      "category": "purchase_plan",
+      "start": 98,
+      "end": 144,
+      "text": "We plan to purchase 83 Beacon units next week.",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP219",
+      "category": "follow_up",
+      "start": 49,
+      "end": 66,
+      "text": "烦请回复Cedar的服务等级条款。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP221",
+      "category": "product_interest",
+      "start": 41,
+      "end": 102,
+      "text": "We are taking a serious look at Beacon for workshop bookings.",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP222",
+      "category": "purchase_plan",
+      "start": 16,
+      "end": 38,
+      "text": "合作社已经同意本月购买72个Cedar席位。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP223",
+      "category": "follow_up",
+      "start": 41,
+      "end": 81,
+      "text": "Could you arrange a Atlas training call?",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP225",
+      "category": "follow_up",
+      "start": 102,
+      "end": 142,
+      "text": "Could you arrange a Cedar training call?",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP225",
+      "category": "product_interest",
+      "start": 41,
+      "end": 101,
+      "text": "We are taking a serious look at Cedar for workshop bookings.",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP226",
+      "category": "product_interest",
+      "start": 16,
+      "end": 39,
+      "text": "我们正在认真考虑采用Atlas来安排工坊预订。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP226",
+      "category": "purchase_plan",
+      "start": 40,
+      "end": 62,
+      "text": "合作社已经同意本月购买84个Atlas席位。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP227",
+      "category": "follow_up",
+      "start": 102,
+      "end": 143,
+      "text": "Could you arrange a Beacon training call?",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP227",
+      "category": "follow_up",
+      "start": 144,
+      "end": 185,
+      "text": "Could you arrange a Beacon training call?",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP227",
+      "category": "purchase_plan",
+      "start": 41,
+      "end": 101,
+      "text": "The collective has agreed to buy 87 Beacon seats this month.",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP228",
+      "category": "follow_up",
+      "start": 63,
+      "end": 78,
+      "text": "能否安排Cedar的培训电话？",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP228",
+      "category": "product_interest",
+      "start": 16,
+      "end": 39,
+      "text": "我们正在认真考虑采用Cedar来安排工坊预订。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP228",
+      "category": "purchase_plan",
+      "start": 40,
+      "end": 62,
+      "text": "合作社已经同意本月购买90个Cedar席位。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP229",
+      "category": "follow_up",
+      "start": 100,
+      "end": 140,
+      "text": "Could you arrange a Atlas training call?",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP231",
+      "category": "product_interest",
+      "start": 16,
+      "end": 33,
+      "text": "我们希望了解雪松如何管理任务分配。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP232",
+      "category": "purchase_plan",
+      "start": 40,
+      "end": 88,
+      "text": "We intend to order 79 Atlas licenses in Q3 2027.",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP233",
+      "category": "follow_up",
+      "start": 16,
+      "end": 33,
+      "text": "请发送Beacon的账号配置说明。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP235",
+      "category": "follow_up",
+      "start": 37,
+      "end": 53,
+      "text": "请发送Atlas的账号配置说明。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP235",
+      "category": "product_interest",
+      "start": 16,
+      "end": 36,
+      "text": "我们希望了解Atlas如何管理任务分配。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP236",
+      "category": "product_interest",
+      "start": 40,
+      "end": 101,
+      "text": "We are interested in learning how Beacon manages assignments.",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP236",
+      "category": "purchase_plan",
+      "start": 102,
+      "end": 151,
+      "text": "We intend to order 91 Beacon licenses in Q3 2027.",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP237",
+      "category": "follow_up",
+      "start": 39,
+      "end": 52,
+      "text": "请发送雪松的账号配置说明。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP237",
+      "category": "follow_up",
+      "start": 53,
+      "end": 66,
+      "text": "请发送雪松的账号配置说明。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP237",
+      "category": "purchase_plan",
+      "start": 16,
+      "end": 38,
+      "text": "我们打算在2027年第三季度订购94套雪松。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP238",
+      "category": "follow_up",
+      "start": 150,
+      "end": 207,
+      "text": "We need you to send the Atlas account setup instructions.",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP238",
+      "category": "product_interest",
+      "start": 40,
+      "end": 100,
+      "text": "We are interested in learning how Atlas manages assignments.",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP238",
+      "category": "purchase_plan",
+      "start": 101,
+      "end": 149,
+      "text": "We intend to order 97 Atlas licenses in Q3 2027.",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    },
+    {
+      "email_id": "CP239",
+      "category": "follow_up",
+      "start": 43,
+      "end": 60,
+      "text": "请发送Beacon的账号配置说明。",
+      "gold": true,
+      "predicted": true,
+      "support_review": null
+    }
+  ]
+}

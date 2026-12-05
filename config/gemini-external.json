@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "method": "llm",
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "api_key_env": "GEMINI_API_KEY",
+    "batch_size": 20,
+    "timeout_seconds": 60
+  }
+}

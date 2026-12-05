@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-05",
+  "python_tests": 48,
+  "javascript_tests": 8,
+  "checks": {
+    "core_wheel_outside_repository": "passed; no optional dependencies",
+    "classifier_wheel_outside_repository": "passed; SDK/CLI outputs agree for all 300 emails",
+    "packaged_rules": "passed",
+    "dependency_check": "passed",
+    "gui_rules_and_tfidf": "passed in Chrome",
+    "gui_gemini": "passed live API with 5-email export verified",
+    "annotations": "300 complete records; corpus and offsets validated",
+    "native_chrome_import": "not verified: extension file access disabled",
+    "chrome_direct_file": "not verified: automation protocol restriction",
+    "file_url_dom_roundtrip": "passed in JavaScript suite",
+    "qwen": "adapter contract test only"
+  },
+  "commands": [
+    "python -m unittest discover -s tests -v",
+    "npm test",
+    "python -m build --no-isolation"
+  ],
+  "limitations": [
+    "No independent annotation adjudication",
+    "No live EIS/CIM mapping or deployment",
+    "No live Qwen server validation"
+  ]
+}

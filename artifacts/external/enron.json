@@ -1,0 +1,1125 @@
+{
+  "provenance": {
+    "source": "https://github.com/Charlie9/enron_intent_dataset_verified",
+    "upstream": "https://www.loc.gov/item/2018487913/",
+    "distributor": "https://www.cs.cmu.edu/~enron/",
+    "revision": "766ea1bdd9d54875eff4b3ed229fc39ae4dc3c39",
+    "license": "MIT (subset repository)",
+    "seed": 410,
+    "sample_size": 60,
+    "source_sha256": {
+      "intent_pos": "89aa7e540e3c0dd858ffc1697dd656b0ab0fb11d0fee0d808ecf6730096daf45",
+      "intent_neg": "12918292940900c6b8b802dcb32062ee5d83242750c0dad6f8231de6bf87aacb",
+      "LICENSE": "afb11426e09da40a1ae4f8fa17ddcc6b6a52d14df04c29bc5bcd06eb8730624d",
+      "README.md": "224fc7ac65fa9f542f32ec74e757b188ec2a7e09ff57efdd23b69a48f623358a"
+    },
+    "selection": [
+      {
+        "email_id": "EN-intent_neg-0080",
+        "source_file": "intent_neg",
+        "source_line": 80
+      },
+      {
+        "email_id": "EN-intent_neg-0110",
+        "source_file": "intent_neg",
+        "source_line": 110
+      },
+      {
+        "email_id": "EN-intent_neg-0177",
+        "source_file": "intent_neg",
+        "source_line": 177
+      },
+      {
+        "email_id": "EN-intent_neg-0295",
+        "source_file": "intent_neg",
+        "source_line": 295
+      },
+      {
+        "email_id": "EN-intent_neg-0348",
+        "source_file": "intent_neg",
+        "source_line": 348
+      },
+      {
+        "email_id": "EN-intent_neg-0367",
+        "source_file": "intent_neg",
+        "source_line": 367
+      },
+      {
+        "email_id": "EN-intent_neg-0465",
+        "source_file": "intent_neg",
+        "source_line": 465
+      },
+      {
+        "email_id": "EN-intent_neg-0578",
+        "source_file": "intent_neg",
+        "source_line": 578
+      },
+      {
+        "email_id": "EN-intent_neg-0629",
+        "source_file": "intent_neg",
+        "source_line": 629
+      },
+      {
+        "email_id": "EN-intent_neg-0635",
+        "source_file": "intent_neg",
+        "source_line": 635
+      },
+      {
+        "email_id": "EN-intent_neg-0756",
+        "source_file": "intent_neg",
+        "source_line": 756
+      },
+      {
+        "email_id": "EN-intent_neg-0774",
+        "source_file": "intent_neg",
+        "source_line": 774
+      },
+      {
+        "email_id": "EN-intent_neg-0790",
+        "source_file": "intent_neg",
+        "source_line": 790
+      },
+      {
+        "email_id": "EN-intent_neg-0875",
+        "source_file": "intent_neg",
+        "source_line": 875
+      },
+      {
+        "email_id": "EN-intent_neg-0981",
+        "source_file": "intent_neg",
+        "source_line": 981
+      },
+      {
+        "email_id": "EN-intent_neg-1124",
+        "source_file": "intent_neg",
+        "source_line": 1124
+      },
+      {
+        "email_id": "EN-intent_neg-1219",
+        "source_file": "intent_neg",
+        "source_line": 1219
+      },
+      {
+        "email_id": "EN-intent_neg-1233",
+        "source_file": "intent_neg",
+        "source_line": 1233
+      },
+      {
+        "email_id": "EN-intent_neg-1315",
+        "source_file": "intent_neg",
+        "source_line": 1315
+      },
+      {
+        "email_id": "EN-intent_neg-1365",
+        "source_file": "intent_neg",
+        "source_line": 1365
+      },
+      {
+        "email_id": "EN-intent_neg-1440",
+        "source_file": "intent_neg",
+        "source_line": 1440
+      },
+      {
+        "email_id": "EN-intent_neg-1480",
+        "source_file": "intent_neg",
+        "source_line": 1480
+      },
+      {
+        "email_id": "EN-intent_neg-1552",
+        "source_file": "intent_neg",
+        "source_line": 1552
+      },
+      {
+        "email_id": "EN-intent_neg-1616",
+        "source_file": "intent_neg",
+        "source_line": 1616
+      },
+      {
+        "email_id": "EN-intent_neg-1852",
+        "source_file": "intent_neg",
+        "source_line": 1852
+      },
+      {
+        "email_id": "EN-intent_neg-1905",
+        "source_file": "intent_neg",
+        "source_line": 1905
+      },
+      {
+        "email_id": "EN-intent_neg-1962",
+        "source_file": "intent_neg",
+        "source_line": 1962
+      },
+      {
+        "email_id": "EN-intent_neg-2108",
+        "source_file": "intent_neg",
+        "source_line": 2108
+      },
+      {
+        "email_id": "EN-intent_neg-2162",
+        "source_file": "intent_neg",
+        "source_line": 2162
+      },
+      {
+        "email_id": "EN-intent_neg-2225",
+        "source_file": "intent_neg",
+        "source_line": 2225
+      },
+      {
+        "email_id": "EN-intent_pos-0003",
+        "source_file": "intent_pos",
+        "source_line": 3
+      },
+      {
+        "email_id": "EN-intent_pos-0025",
+        "source_file": "intent_pos",
+        "source_line": 25
+      },
+      {
+        "email_id": "EN-intent_pos-0058",
+        "source_file": "intent_pos",
+        "source_line": 58
+      },
+      {
+        "email_id": "EN-intent_pos-0104",
+        "source_file": "intent_pos",
+        "source_line": 104
+      },
+      {
+        "email_id": "EN-intent_pos-0124",
+        "source_file": "intent_pos",
+        "source_line": 124
+      },
+      {
+        "email_id": "EN-intent_pos-0220",
+        "source_file": "intent_pos",
+        "source_line": 220
+      },
+      {
+        "email_id": "EN-intent_pos-0247",
+        "source_file": "intent_pos",
+        "source_line": 247
+      },
+      {
+        "email_id": "EN-intent_pos-0260",
+        "source_file": "intent_pos",
+        "source_line": 260
+      },
+      {
+        "email_id": "EN-intent_pos-0268",
+        "source_file": "intent_pos",
+        "source_line": 268
+      },
+      {
+        "email_id": "EN-intent_pos-0273",
+        "source_file": "intent_pos",
+        "source_line": 273
+      },
+      {
+        "email_id": "EN-intent_pos-0314",
+        "source_file": "intent_pos",
+        "source_line": 314
+      },
+      {
+        "email_id": "EN-intent_pos-0325",
+        "source_file": "intent_pos",
+        "source_line": 325
+      },
+      {
+        "email_id": "EN-intent_pos-0383",
+        "source_file": "intent_pos",
+        "source_line": 383
+      },
+      {
+        "email_id": "EN-intent_pos-0497",
+        "source_file": "intent_pos",
+        "source_line": 497
+      },
+      {
+        "email_id": "EN-intent_pos-0525",
+        "source_file": "intent_pos",
+        "source_line": 525
+      },
+      {
+        "email_id": "EN-intent_pos-0560",
+        "source_file": "intent_pos",
+        "source_line": 560
+      },
+      {
+        "email_id": "EN-intent_pos-0569",
+        "source_file": "intent_pos",
+        "source_line": 569
+      },
+      {
+        "email_id": "EN-intent_pos-0688",
+        "source_file": "intent_pos",
+        "source_line": 688
+      },
+      {
+        "email_id": "EN-intent_pos-0700",
+        "source_file": "intent_pos",
+        "source_line": 700
+      },
+      {
+        "email_id": "EN-intent_pos-0730",
+        "source_file": "intent_pos",
+        "source_line": 730
+      },
+      {
+        "email_id": "EN-intent_pos-0750",
+        "source_file": "intent_pos",
+        "source_line": 750
+      },
+      {
+        "email_id": "EN-intent_pos-0765",
+        "source_file": "intent_pos",
+        "source_line": 765
+      },
+      {
+        "email_id": "EN-intent_pos-0904",
+        "source_file": "intent_pos",
+        "source_line": 904
+      },
+      {
+        "email_id": "EN-intent_pos-0912",
+        "source_file": "intent_pos",
+        "source_line": 912
+      },
+      {
+        "email_id": "EN-intent_pos-0916",
+        "source_file": "intent_pos",
+        "source_line": 916
+      },
+      {
+        "email_id": "EN-intent_pos-1104",
+        "source_file": "intent_pos",
+        "source_line": 1104
+      },
+      {
+        "email_id": "EN-intent_pos-1127",
+        "source_file": "intent_pos",
+        "source_line": 1127
+      },
+      {
+        "email_id": "EN-intent_pos-1178",
+        "source_file": "intent_pos",
+        "source_line": 1178
+      },
+      {
+        "email_id": "EN-intent_pos-1184",
+        "source_file": "intent_pos",
+        "source_line": 1184
+      },
+      {
+        "email_id": "EN-intent_pos-1237",
+        "source_file": "intent_pos",
+        "source_line": 1237
+      }
+    ],
+    "changes": "Business-keyword and contact/sensitive-term filtering, then 30 lines per source class. Body text trimmed; artificial IDs, subject and placeholder date. No sender identity retained.",
+    "purpose": "Transfer diagnostic: source action/response intent versus predicted follow_up. Definitions differ; not a three-category benchmark or a representative Enron sample.",
+    "label_definition": "Upstream binary intent includes future meeting suggestions and response-worthy questions; product_interest and purchase_plan are unannotated.",
+    "sample_sha256": "3b1f1c96433f16138a07a5dc4dd888246abe1ebc9633fb184536dfedfbc62757"
+  },
+  "methods": {
+    "rules": {
+      "email_count": 60,
+      "positive_email_counts": {
+        "product_interest": 0,
+        "purchase_plan": 0,
+        "follow_up": 0
+      },
+      "evidence_integrity": true,
+      "findings": [],
+      "action_intent_proxy": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 30,
+        "tn": 30,
+        "precision": 0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "errors": [
+        {
+          "email_id": "EN-intent_pos-0003",
+          "body": "A meeting is being scheduled so we can discuss these matters further.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0025",
+          "body": "Also, please let Lisa Bills know where we will be meeting, as she is planning on coming late to the meeting.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0058",
+          "body": "Any other follow-info from last Tuesday'Wednesday's meeting that I should be aware of?",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0104",
+          "body": "But given the nature and length of the meeting, this probably doesn't make sense - please let me know what you think.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0124",
+          "body": "Can I please extend the 45 million var and the contracts in the power book until the Board meeting on October 11th.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0220",
+          "body": "Danny and Phil: Please follow-up with Vince if you have an interest in meeting with Peter.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0247",
+          "body": "Do you know if we are meeting on Monday?",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0260",
+          "body": "Does she have any interest in meeting one-on-one or is she just looking for a public hanging?",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0268",
+          "body": "EPMI is available to discuss this proposal at your convenience and we will be available on Tuesday, February 20, 2001 to discuss the amounts payable described above.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0273",
+          "body": "Executive Committee Weekly Meeting Date: Monday, January 29 Time: 11:00 a.m.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0314",
+          "body": "Guys, lets set up a meeting between the three of us on Monday ASAP to discuss.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0325",
+          "body": "Hey what time were you meeting us up at Jock's and Jill's tomorrow?",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0383",
+          "body": "I just wanted to know whether you still had time for a quick meeting.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0497",
+          "body": "I'm looking forward to your discussion regarding the reregulation threat at the next meeting.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0525",
+          "body": "If that date doesn't work, would you please include my assistant, Twanda Sweet, on the distribution, given that I will be out at the law conference for the rest of the day and tomorrow?",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0560",
+          "body": "If you'd like to attend, should we call you from the conference room?",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0569",
+          "body": "If your schedule were to free up suddenly, just give me a call and I can see if I could change mine to have lunch sooner.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0688",
+          "body": "Let's talk about it at the meeting.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0700",
+          "body": "Look forward to meeting on Wednesday.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0730",
+          "body": "No- I'm meeting w/ Bradford at 11 to discuss.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0750",
+          "body": "Or, can we schedule more than one in a day?",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0765",
+          "body": "Please add Carey Metz to our bidweek index survey spreadsheet.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0904",
+          "body": "Please set the meeting up with Alan, Dan and me.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0912",
+          "body": "Please update your 2001 budget to incorporate this new iniative.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0916",
+          "body": "Please, call-in or attend when the meeting is set.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-1104",
+          "body": "We shall try to arrange a video conference with Houston when Howard is back.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-1127",
+          "body": "We would probably need the ESA 2001 budget (income, expense, cashflow and capital) for the trading/marketing/EES business and the asset/regulated business in seperate formats.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-1178",
+          "body": "When you get to the Enron Building, please ask for me or my assistant, Twanda Sweet, and one of us will take you to the conference room.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-1184",
+          "body": "While it is fresh on my mind -- it would be great if you could capture the following information before our meeting:",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-1237",
+          "body": "You going to brief me tonite on tomorrow's meeting?",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        }
+      ]
+    },
+    "tfidf": {
+      "email_count": 60,
+      "positive_email_counts": {
+        "product_interest": 14,
+        "purchase_plan": 3,
+        "follow_up": 18
+      },
+      "evidence_integrity": true,
+      "findings": [
+        {
+          "email_id": "EN-intent_neg-0177",
+          "customer_id": "EN-intent_neg-0177",
+          "date": "2000-01-01",
+          "category": "follow_up",
+          "evidence": "Attached is a clean version and a redlined version of the above-referenced document which incorporates the changes that we discussed with the exception of the end of Section 4.",
+          "start": 0,
+          "end": 176,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "EN-intent_neg-0367",
+          "customer_id": "EN-intent_neg-0367",
+          "date": "2000-01-01",
+          "category": "product_interest",
+          "evidence": "Enjoy drinking your wine (had the syrah recently) and very much look forward to meeting you.",
+          "start": 0,
+          "end": 92,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "EN-intent_neg-0578",
+          "customer_id": "EN-intent_neg-0578",
+          "date": "2000-01-01",
+          "category": "purchase_plan",
+          "evidence": "I assume this will be covered in Canada's budget.",
+          "start": 0,
+          "end": 49,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "EN-intent_neg-0790",
+          "customer_id": "EN-intent_neg-0790",
+          "date": "2000-01-01",
+          "category": "product_interest",
+          "evidence": "I would like for him to be on the list for this meeting as well.",
+          "start": 0,
+          "end": 64,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "EN-intent_neg-0875",
+          "customer_id": "EN-intent_neg-0875",
+          "date": "2000-01-01",
+          "category": "product_interest",
+          "evidence": "IT contract; Received gas at the wellhead and redelivered to the pooling points on Transco .",
+          "start": 0,
+          "end": 92,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "EN-intent_neg-0981",
+          "customer_id": "EN-intent_neg-0981",
+          "date": "2000-01-01",
+          "category": "follow_up",
+          "evidence": "If you have any questions at all, or would like to discuss your presentation in more detail, please do not hesitate to give me a call or drop me an email.",
+          "start": 0,
+          "end": 154,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "EN-intent_neg-1124",
+          "customer_id": "EN-intent_neg-1124",
+          "date": "2000-01-01",
+          "category": "follow_up",
+          "evidence": "If you'd like to have a conversation that doesn't include the whole gang on the conference call about the Brattle Group stuff, give me a call and we can have a calmer, more detailed discussion without all the noise.",
+          "start": 0,
+          "end": 215,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "EN-intent_neg-1233",
+          "customer_id": "EN-intent_neg-1233",
+          "date": "2000-01-01",
+          "category": "follow_up",
+          "evidence": "Jim has mentioned a meeting next week with all of us to talk about strategy, etc.",
+          "start": 0,
+          "end": 81,
+          "products": [],
+          "quantity": null,
+          "timing": "next week"
+        },
+        {
+          "email_id": "EN-intent_neg-1233",
+          "customer_id": "EN-intent_neg-1233",
+          "date": "2000-01-01",
+          "category": "purchase_plan",
+          "evidence": "over the next many months.",
+          "start": 82,
+          "end": 108,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "EN-intent_neg-1440",
+          "customer_id": "EN-intent_neg-1440",
+          "date": "2000-01-01",
+          "category": "product_interest",
+          "evidence": "Our subcommitte is meeting tomorrow to try to close the deal on a proposed solution.",
+          "start": 0,
+          "end": 84,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "EN-intent_neg-1480",
+          "customer_id": "EN-intent_neg-1480",
+          "date": "2000-01-01",
+          "category": "product_interest",
+          "evidence": "Please be advised that the suspension date contained in H-7 can and probably will be changed before the orders are considered at the CPUC meeting on Sept.",
+          "start": 0,
+          "end": 154,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "EN-intent_neg-1552",
+          "customer_id": "EN-intent_neg-1552",
+          "date": "2000-01-01",
+          "category": "follow_up",
+          "evidence": "Please let me know when you can spare 15 minutes of your valueable time to have a chance to meet with you and help you in scoping of a project which can increase your productivity multifold.",
+          "start": 0,
+          "end": 190,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "EN-intent_neg-1616",
+          "customer_id": "EN-intent_neg-1616",
+          "date": "2000-01-01",
+          "category": "follow_up",
+          "evidence": "Presents sure to please every personality&mdash;and every budget.",
+          "start": 0,
+          "end": 65,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "EN-intent_neg-1852",
+          "customer_id": "EN-intent_neg-1852",
+          "date": "2000-01-01",
+          "category": "product_interest",
+          "evidence": "The meeting was convened at the request of Doug Arnell, but Jeff Shankman thinks that there is no need for formal meetings: we can ask them for the information directly on as needed basis.",
+          "start": 0,
+          "end": 188,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "EN-intent_neg-1905",
+          "customer_id": "EN-intent_neg-1905",
+          "date": "2000-01-01",
+          "category": "follow_up",
+          "evidence": "There's a meeting with a cast of characters to discuss the Westinhouse warranty issues.",
+          "start": 0,
+          "end": 87,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "EN-intent_neg-2225",
+          "customer_id": "EN-intent_neg-2225",
+          "date": "2000-01-01",
+          "category": "purchase_plan",
+          "evidence": "We will also be discussing suggested promotions during this meeting as well.",
+          "start": 0,
+          "end": 76,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "EN-intent_pos-0003",
+          "customer_id": "EN-intent_pos-0003",
+          "date": "2000-01-01",
+          "category": "product_interest",
+          "evidence": "A meeting is being scheduled so we can discuss these matters further.",
+          "start": 0,
+          "end": 69,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "EN-intent_pos-0104",
+          "customer_id": "EN-intent_pos-0104",
+          "date": "2000-01-01",
+          "category": "follow_up",
+          "evidence": "But given the nature and length of the meeting, this probably doesn't make sense - please let me know what you think.",
+          "start": 0,
+          "end": 117,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "EN-intent_pos-0220",
+          "customer_id": "EN-intent_pos-0220",
+          "date": "2000-01-01",
+          "category": "follow_up",
+          "evidence": "Danny and Phil: Please follow-up with Vince if you have an interest in meeting with Peter.",
+          "start": 0,
+          "end": 90,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "EN-intent_pos-0247",
+          "customer_id": "EN-intent_pos-0247",
+          "date": "2000-01-01",
+          "category": "product_interest",
+          "evidence": "Do you know if we are meeting on Monday?",
+          "start": 0,
+          "end": 40,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "EN-intent_pos-0260",
+          "customer_id": "EN-intent_pos-0260",
+          "date": "2000-01-01",
+          "category": "product_interest",
+          "evidence": "Does she have any interest in meeting one-on-one or is she just looking for a public hanging?",
+          "start": 0,
+          "end": 93,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "EN-intent_pos-0314",
+          "customer_id": "EN-intent_pos-0314",
+          "date": "2000-01-01",
+          "category": "follow_up",
+          "evidence": "Guys, lets set up a meeting between the three of us on Monday ASAP to discuss.",
+          "start": 0,
+          "end": 78,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "EN-intent_pos-0325",
+          "customer_id": "EN-intent_pos-0325",
+          "date": "2000-01-01",
+          "category": "follow_up",
+          "evidence": "Hey what time were you meeting us up at Jock's and Jill's tomorrow?",
+          "start": 0,
+          "end": 67,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "EN-intent_pos-0383",
+          "customer_id": "EN-intent_pos-0383",
+          "date": "2000-01-01",
+          "category": "product_interest",
+          "evidence": "I just wanted to know whether you still had time for a quick meeting.",
+          "start": 0,
+          "end": 69,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "EN-intent_pos-0497",
+          "customer_id": "EN-intent_pos-0497",
+          "date": "2000-01-01",
+          "category": "product_interest",
+          "evidence": "I'm looking forward to your discussion regarding the reregulation threat at the next meeting.",
+          "start": 0,
+          "end": 93,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "EN-intent_pos-0525",
+          "customer_id": "EN-intent_pos-0525",
+          "date": "2000-01-01",
+          "category": "follow_up",
+          "evidence": "If that date doesn't work, would you please include my assistant, Twanda Sweet, on the distribution, given that I will be out at the law conference for the rest of the day and tomorrow?",
+          "start": 0,
+          "end": 185,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "EN-intent_pos-0569",
+          "customer_id": "EN-intent_pos-0569",
+          "date": "2000-01-01",
+          "category": "follow_up",
+          "evidence": "If your schedule were to free up suddenly, just give me a call and I can see if I could change mine to have lunch sooner.",
+          "start": 0,
+          "end": 121,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "EN-intent_pos-0700",
+          "customer_id": "EN-intent_pos-0700",
+          "date": "2000-01-01",
+          "category": "product_interest",
+          "evidence": "Look forward to meeting on Wednesday.",
+          "start": 0,
+          "end": 37,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "EN-intent_pos-0765",
+          "customer_id": "EN-intent_pos-0765",
+          "date": "2000-01-01",
+          "category": "follow_up",
+          "evidence": "Please add Carey Metz to our bidweek index survey spreadsheet.",
+          "start": 0,
+          "end": 62,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "EN-intent_pos-0904",
+          "customer_id": "EN-intent_pos-0904",
+          "date": "2000-01-01",
+          "category": "follow_up",
+          "evidence": "Please set the meeting up with Alan, Dan and me.",
+          "start": 0,
+          "end": 48,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "EN-intent_pos-0916",
+          "customer_id": "EN-intent_pos-0916",
+          "date": "2000-01-01",
+          "category": "follow_up",
+          "evidence": "Please, call-in or attend when the meeting is set.",
+          "start": 0,
+          "end": 50,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "EN-intent_pos-1127",
+          "customer_id": "EN-intent_pos-1127",
+          "date": "2000-01-01",
+          "category": "product_interest",
+          "evidence": "We would probably need the ESA 2001 budget (income, expense, cashflow and capital) for the trading/marketing/EES business and the asset/regulated business in seperate formats.",
+          "start": 0,
+          "end": 175,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "EN-intent_pos-1178",
+          "customer_id": "EN-intent_pos-1178",
+          "date": "2000-01-01",
+          "category": "follow_up",
+          "evidence": "When you get to the Enron Building, please ask for me or my assistant, Twanda Sweet, and one of us will take you to the conference room.",
+          "start": 0,
+          "end": 136,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "EN-intent_pos-1184",
+          "customer_id": "EN-intent_pos-1184",
+          "date": "2000-01-01",
+          "category": "product_interest",
+          "evidence": "While it is fresh on my mind -- it would be great if you could capture the following information before our meeting:",
+          "start": 0,
+          "end": 116,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "EN-intent_pos-1237",
+          "customer_id": "EN-intent_pos-1237",
+          "date": "2000-01-01",
+          "category": "follow_up",
+          "evidence": "You going to brief me tonite on tomorrow's meeting?",
+          "start": 0,
+          "end": 51,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        }
+      ],
+      "action_intent_proxy": {
+        "tp": 11,
+        "fp": 7,
+        "fn": 19,
+        "tn": 23,
+        "precision": 0.6111111111111112,
+        "recall": 0.36666666666666664,
+        "f1": 0.4583333333333333
+      },
+      "errors": [
+        {
+          "email_id": "EN-intent_neg-0177",
+          "body": "Attached is a clean version and a redlined version of the above-referenced document which incorporates the changes that we discussed with the exception of the end of Section 4.2, Section 4.5 and Section 4.6.",
+          "source_action_intent": false,
+          "predicted_follow_up": true
+        },
+        {
+          "email_id": "EN-intent_neg-0981",
+          "body": "If you have any questions at all, or would like to discuss your presentation in more detail, please do not hesitate to give me a call or drop me an email.",
+          "source_action_intent": false,
+          "predicted_follow_up": true
+        },
+        {
+          "email_id": "EN-intent_neg-1124",
+          "body": "If you'd like to have a conversation that doesn't include the whole gang on the conference call about the Brattle Group stuff, give me a call and we can have a calmer, more detailed discussion without all the noise.",
+          "source_action_intent": false,
+          "predicted_follow_up": true
+        },
+        {
+          "email_id": "EN-intent_neg-1233",
+          "body": "Jim has mentioned a meeting next week with all of us to talk about strategy, etc. over the next many months.",
+          "source_action_intent": false,
+          "predicted_follow_up": true
+        },
+        {
+          "email_id": "EN-intent_neg-1552",
+          "body": "Please let me know when you can spare 15 minutes of your valueable time to have a chance to meet with you and help you in scoping of a project which can increase your productivity multifold.",
+          "source_action_intent": false,
+          "predicted_follow_up": true
+        },
+        {
+          "email_id": "EN-intent_neg-1616",
+          "body": "Presents sure to please every personality&mdash;and every budget.",
+          "source_action_intent": false,
+          "predicted_follow_up": true
+        },
+        {
+          "email_id": "EN-intent_neg-1905",
+          "body": "There's a meeting with a cast of characters to discuss the Westinhouse warranty issues.",
+          "source_action_intent": false,
+          "predicted_follow_up": true
+        },
+        {
+          "email_id": "EN-intent_pos-0003",
+          "body": "A meeting is being scheduled so we can discuss these matters further.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0025",
+          "body": "Also, please let Lisa Bills know where we will be meeting, as she is planning on coming late to the meeting.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0058",
+          "body": "Any other follow-info from last Tuesday'Wednesday's meeting that I should be aware of?",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0124",
+          "body": "Can I please extend the 45 million var and the contracts in the power book until the Board meeting on October 11th.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0247",
+          "body": "Do you know if we are meeting on Monday?",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0260",
+          "body": "Does she have any interest in meeting one-on-one or is she just looking for a public hanging?",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0268",
+          "body": "EPMI is available to discuss this proposal at your convenience and we will be available on Tuesday, February 20, 2001 to discuss the amounts payable described above.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0273",
+          "body": "Executive Committee Weekly Meeting Date: Monday, January 29 Time: 11:00 a.m.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0383",
+          "body": "I just wanted to know whether you still had time for a quick meeting.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0497",
+          "body": "I'm looking forward to your discussion regarding the reregulation threat at the next meeting.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0560",
+          "body": "If you'd like to attend, should we call you from the conference room?",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0688",
+          "body": "Let's talk about it at the meeting.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0700",
+          "body": "Look forward to meeting on Wednesday.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0730",
+          "body": "No- I'm meeting w/ Bradford at 11 to discuss.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0750",
+          "body": "Or, can we schedule more than one in a day?",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-0912",
+          "body": "Please update your 2001 budget to incorporate this new iniative.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-1104",
+          "body": "We shall try to arrange a video conference with Houston when Howard is back.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-1127",
+          "body": "We would probably need the ESA 2001 budget (income, expense, cashflow and capital) for the trading/marketing/EES business and the asset/regulated business in seperate formats.",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        },
+        {
+          "email_id": "EN-intent_pos-1184",
+          "body": "While it is fresh on my mind -- it would be great if you could capture the following information before our meeting:",
+          "source_action_intent": true,
+          "predicted_follow_up": false
+        }
+      ]
+    }
+  },
+  "limitations": "Source action-intent labels are only a proxy for follow_up; product_interest and purchase_plan are unannotated. Business-filtered balanced excerpt sample, not representative enterprise email."
+}

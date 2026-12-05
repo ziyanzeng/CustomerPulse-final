@@ -1,0 +1,95 @@
+{
+  "frozen_at": "2026-12-05T22:55:45.873574+00:00",
+  "configuration": {
+    "schema_version": 1,
+    "method": "llm",
+    "rules": {
+      "products": {
+        "Atlas": [
+          "Atlas",
+          "阿特拉斯"
+        ],
+        "Beacon": [
+          "Beacon",
+          "灯塔"
+        ],
+        "Cedar": [
+          "Cedar",
+          "雪松"
+        ]
+      },
+      "categories": {
+        "product_interest": {
+          "patterns": [
+            "\\binterested in\\b",
+            "\\bevaluat(?:e|ing)\\b",
+            "\\blearn more about\\b",
+            "\\b(?:considering|exploring|looking into)\\b",
+            "(?:感兴趣|正在评估|在评估|希望了解|想了解|考虑采用|正在比较|考察|研究.*是否适合)"
+          ],
+          "negations": [
+            "\\bnot interested\\b",
+            "\\bnot evaluating\\b",
+            "\\bno interest\\b",
+            "\\b(?:not|no longer) (?:considering|exploring|looking into)\\b",
+            "\\b(?:was|were) interested\\b",
+            "\\b(?:aren.t|isn.t) interested\\b",
+            "(?:不感兴趣|没有兴趣|不再考虑|并不考虑|不考虑|没有在评估|不在评估|不是在评估|不打算了解|曾经.*感兴趣|去年.*评估)"
+          ]
+        },
+        "purchase_plan": {
+          "patterns": [
+            "\\bplan(?:ning)? to (?:buy|purchase|order)\\b",
+            "\\bintend to (?:buy|purchase|order)\\b",
+            "\\bwill (?:buy|purchase|order)\\b",
+            "\\b(?:decided|committed) to (?:buy|purchase|order|procure)\\b",
+            "(?:计划|打算|决定|准备|将|会|已批准|已经批准|预算.*包括)(?:.{0,12})(?:采购|购买|订购|下单)",
+            "(?:采购|购买|订购).{0,12}(?:计划|决定)"
+          ],
+          "negations": [
+            "\\b(?:do not|don.t|no longer) plan\\b",
+            "\\bnot planning\\b",
+            "\\bwill not\\b",
+            "\\b(?:not|no longer) intend\\b",
+            "\\b(?:cancelled|canceled|withdrawn|rejected|historical|last year|previously|used to)\\b",
+            "\\bif\\b",
+            "\\b(?:planned|intended) to\\b",
+            "(?:不计划|不打算|不再|不会|没有计划|并无|尚无|尚未|未批准|没有.*决定|没有.*计划|已取消|已经取消|已撤销|被否决|去年|过去|曾经|如果|只有.{0,20}才)"
+          ]
+        },
+        "follow_up": {
+          "patterns": [
+            "\\bplease (?:send|call|schedule|share|follow up)\\b",
+            "\\bcould you (?:send|call|schedule|share)\\b",
+            "\\brequest(?:ing)? (?:a |an )?(?:demo|quote|callback)\\b",
+            "\\b(?:please|could you|would you|can you) (?:arrange|provide|reply|contact|get back|email)\\b",
+            "(?:请|麻烦|烦请|能否|可以请|希望您|需要您).{0,18}(?:发送|发来|提供|回复|联系|安排|回电|致电|跟进|分享|演示|报价|说明|介绍)"
+          ],
+          "negations": [
+            "\\b(?:do not|don.t) (?:send|call|schedule|share|follow up)\\b",
+            "\\bno (?:demo|quote|callback)\\b",
+            "\\b(?:no|not) (?:response|reply|follow.up) (?:is )?(?:needed|necessary|required)\\b",
+            "\\b(?:cancelled|canceled|resolved|withdrawn|already received)\\b",
+            "(?:无需|不需要|不用|不要|不必|请勿).{0,12}(?:回复|联系|跟进|发送|发来|提供|回电|安排|致电|报价|演示)",
+            "(?:请求|要求).{0,12}(?:已撤销|已取消|已解决|已完成)"
+          ]
+        }
+      }
+    },
+    "product_aliases": null,
+    "threshold": null,
+    "llm": {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "api_key_env": "GEMINI_API_KEY",
+      "batch_size": 5,
+      "timeout_seconds": 60
+    }
+  },
+  "prompt_sha256": "cfc7892267d56d318085595901d75eb4dab42e60cc1919082ce4a0f608b5da5f",
+  "dataset": {
+    "dataset_id": "customerpulse-bilingual-300",
+    "version": "2.0.0",
+    "fingerprint": "49aade57db66026e11ab74dc4febd299430bb4abe2d93d87920e3f89d150547d"
+  }
+}

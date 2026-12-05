@@ -1,0 +1,225 @@
+{
+  "dataset": {
+    "dataset_id": "customerpulse-bilingual-300",
+    "version": "2.0.0",
+    "fingerprint": "49aade57db66026e11ab74dc4febd299430bb4abe2d93d87920e3f89d150547d"
+  },
+  "split": "test",
+  "email_count": 60,
+  "methods": {
+    "llm": {
+      "per_category": {
+        "product_interest": {
+          "precision": 0.7666666666666667,
+          "recall": 0.9583333333333334,
+          "f1": 0.8518518518518519,
+          "tp": 23,
+          "fp": 7,
+          "fn": 1
+        },
+        "purchase_plan": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 24,
+          "fp": 0,
+          "fn": 0
+        },
+        "follow_up": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 30,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "macro_f1": 0.9506172839506174,
+      "micro_precision": 0.9166666666666666,
+      "micro_recall": 0.9871794871794872,
+      "micro_f1": 0.9506172839506173,
+      "email_count": 60,
+      "evidence": {
+        "per_category": {
+          "product_interest": {
+            "precision": 0.5897435897435898,
+            "recall": 0.9583333333333334,
+            "f1": 0.7301587301587301,
+            "tp": 23,
+            "fp": 16,
+            "fn": 1
+          },
+          "purchase_plan": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 24,
+            "fp": 0,
+            "fn": 0
+          },
+          "follow_up": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 36,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        "macro_f1": 0.9100529100529101,
+        "micro_precision": 0.8383838383838383,
+        "micro_recall": 0.9880952380952381,
+        "micro_f1": 0.907103825136612,
+        "sentence_count": 288,
+        "exact_source_integrity": true,
+        "predicted_spans_supported_by_gold": 83,
+        "predicted_span_count": 99
+      }
+    }
+  },
+  "by_language": {
+    "en": {
+      "llm": {
+        "per_category": {
+          "product_interest": {
+            "precision": 0.8,
+            "recall": 1.0,
+            "f1": 0.888888888888889,
+            "tp": 12,
+            "fp": 3,
+            "fn": 0
+          },
+          "purchase_plan": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 12,
+            "fp": 0,
+            "fn": 0
+          },
+          "follow_up": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 15,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        "macro_f1": 0.9629629629629629,
+        "micro_precision": 0.9285714285714286,
+        "micro_recall": 1.0,
+        "micro_f1": 0.9629629629629629,
+        "email_count": 30,
+        "evidence": {
+          "per_category": {
+            "product_interest": {
+              "precision": 0.6,
+              "recall": 1.0,
+              "f1": 0.7499999999999999,
+              "tp": 12,
+              "fp": 8,
+              "fn": 0
+            },
+            "purchase_plan": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "tp": 12,
+              "fp": 0,
+              "fn": 0
+            },
+            "follow_up": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "tp": 18,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "macro_f1": 0.9166666666666666,
+          "micro_precision": 0.84,
+          "micro_recall": 1.0,
+          "micro_f1": 0.9130434782608695,
+          "sentence_count": 144,
+          "exact_source_integrity": true,
+          "predicted_spans_supported_by_gold": 42,
+          "predicted_span_count": 50
+        }
+      }
+    },
+    "zh": {
+      "llm": {
+        "per_category": {
+          "product_interest": {
+            "precision": 0.7333333333333333,
+            "recall": 0.9166666666666666,
+            "f1": 0.8148148148148148,
+            "tp": 11,
+            "fp": 4,
+            "fn": 1
+          },
+          "purchase_plan": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 12,
+            "fp": 0,
+            "fn": 0
+          },
+          "follow_up": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 15,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        "macro_f1": 0.9382716049382717,
+        "micro_precision": 0.9047619047619048,
+        "micro_recall": 0.9743589743589743,
+        "micro_f1": 0.9382716049382716,
+        "email_count": 30,
+        "evidence": {
+          "per_category": {
+            "product_interest": {
+              "precision": 0.5789473684210527,
+              "recall": 0.9166666666666666,
+              "f1": 0.7096774193548387,
+              "tp": 11,
+              "fp": 8,
+              "fn": 1
+            },
+            "purchase_plan": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "tp": 12,
+              "fp": 0,
+              "fn": 0
+            },
+            "follow_up": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "tp": 18,
+              "fp": 0,
+              "fn": 0
+            }
+          },
+          "macro_f1": 0.903225806451613,
+          "micro_precision": 0.8367346938775511,
+          "micro_recall": 0.9761904761904762,
+          "micro_f1": 0.9010989010989011,
+          "sentence_count": 144,
+          "exact_source_integrity": true,
+          "predicted_spans_supported_by_gold": 41,
+          "predicted_span_count": 49
+        }
+      }
+    }
+  },
+  "limitations": "Synthetic reference annotations without independent adjudication. Remote outputs may vary despite temperature zero."
+}

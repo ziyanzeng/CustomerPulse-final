@@ -1,0 +1,484 @@
+{
+  "llm": [
+    {
+      "email_id": "CP259",
+      "expected": [
+        "follow_up"
+      ],
+      "predicted": [
+        "follow_up",
+        "product_interest"
+      ],
+      "subject": "服装租赁: correspondence 9",
+      "body": "您好，这里是服装租赁团队。 更新 ✅ — Hello\n\n我们对续订旧租赁软件不感兴趣。\n请回复并安排一次Atlas演示。\nReference: CP-26-09.\n此致，运营团队",
+      "gold_evidence": [
+        {
+          "category": "follow_up",
+          "text": "请回复并安排一次Atlas演示。",
+          "start": 44,
+          "end": 60
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP259",
+          "customer_id": "ORG26",
+          "date": "2026-10-06",
+          "category": "product_interest",
+          "evidence": "请回复并安排一次Atlas演示。",
+          "start": 44,
+          "end": 60,
+          "products": [
+            "Atlas"
+          ],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "CP259",
+          "customer_id": "ORG26",
+          "date": "2026-10-06",
+          "category": "follow_up",
+          "evidence": "请回复并安排一次Atlas演示。",
+          "start": 44,
+          "end": 60,
+          "products": [
+            "Atlas"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP271",
+      "expected": [
+        "product_interest"
+      ],
+      "predicted": [],
+      "subject": "公交培训: correspondence 1",
+      "body": "您好，这里是公交培训团队。\n\n讲师正在考虑采用阿特拉斯管理课程记录。\nReference: CP-28-01.\n此致，运营团队",
+      "gold_evidence": [
+        {
+          "category": "product_interest",
+          "text": "讲师正在考虑采用阿特拉斯管理课程记录。",
+          "start": 15,
+          "end": 34
+        }
+      ],
+      "predicted_evidence": []
+    },
+    {
+      "email_id": "CP273",
+      "expected": [
+        "follow_up"
+      ],
+      "predicted": [
+        "follow_up",
+        "product_interest"
+      ],
+      "subject": "公交培训: correspondence 3",
+      "body": "您好，这里是公交培训团队。\n\n请联系协调员，讨论Cedar。\nReference: CP-28-03.\n此致，运营团队",
+      "gold_evidence": [
+        {
+          "category": "follow_up",
+          "text": "请联系协调员，讨论Cedar。",
+          "start": 15,
+          "end": 30
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP273",
+          "customer_id": "ORG28",
+          "date": "2026-09-02",
+          "category": "product_interest",
+          "evidence": "请联系协调员，讨论Cedar。",
+          "start": 15,
+          "end": 30,
+          "products": [
+            "Cedar"
+          ],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "CP273",
+          "customer_id": "ORG28",
+          "date": "2026-09-02",
+          "category": "follow_up",
+          "evidence": "请联系协调员，讨论Cedar。",
+          "start": 15,
+          "end": 30,
+          "products": [
+            "Cedar"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP277",
+      "expected": [
+        "follow_up",
+        "purchase_plan"
+      ],
+      "predicted": [
+        "follow_up",
+        "product_interest",
+        "purchase_plan"
+      ],
+      "subject": "公交培训: correspondence 7",
+      "body": "您好，这里是公交培训团队。\n\n我们将在本季度购买29个阿特拉斯席位。\n请联系协调员，讨论阿特拉斯。\n请联系协调员，讨论阿特拉斯。\nReference: CP-28-07.\n此致，运营团队",
+      "gold_evidence": [
+        {
+          "category": "purchase_plan",
+          "text": "我们将在本季度购买29个阿特拉斯席位。",
+          "start": 15,
+          "end": 34
+        },
+        {
+          "category": "follow_up",
+          "text": "请联系协调员，讨论阿特拉斯。",
+          "start": 35,
+          "end": 49
+        },
+        {
+          "category": "follow_up",
+          "text": "请联系协调员，讨论阿特拉斯。",
+          "start": 50,
+          "end": 64
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP277",
+          "customer_id": "ORG28",
+          "date": "2026-10-06",
+          "category": "purchase_plan",
+          "evidence": "我们将在本季度购买29个阿特拉斯席位。",
+          "start": 15,
+          "end": 34,
+          "products": [
+            "Atlas"
+          ],
+          "quantity": "29 席位",
+          "timing": "本季度"
+        },
+        {
+          "email_id": "CP277",
+          "customer_id": "ORG28",
+          "date": "2026-10-06",
+          "category": "product_interest",
+          "evidence": "请联系协调员，讨论阿特拉斯。",
+          "start": 35,
+          "end": 49,
+          "products": [
+            "Atlas"
+          ],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "CP277",
+          "customer_id": "ORG28",
+          "date": "2026-10-06",
+          "category": "follow_up",
+          "evidence": "请联系协调员，讨论阿特拉斯。",
+          "start": 35,
+          "end": 49,
+          "products": [
+            "Atlas"
+          ],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "CP277",
+          "customer_id": "ORG28",
+          "date": "2026-10-06",
+          "category": "product_interest",
+          "evidence": "请联系协调员，讨论阿特拉斯。",
+          "start": 50,
+          "end": 64,
+          "products": [
+            "Atlas"
+          ],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "CP277",
+          "customer_id": "ORG28",
+          "date": "2026-10-06",
+          "category": "follow_up",
+          "evidence": "请联系协调员，讨论阿特拉斯。",
+          "start": 50,
+          "end": 64,
+          "products": [
+            "Atlas"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP279",
+      "expected": [
+        "follow_up"
+      ],
+      "predicted": [
+        "follow_up",
+        "product_interest"
+      ],
+      "subject": "公交培训: correspondence 9",
+      "body": "您好，这里是公交培训团队。 更新 ✅ — Hello\n\n上一封邮件说的是已经完成的采购，并非未来计划。\n请联系协调员，讨论Cedar。\nReference: CP-28-09.\n此致，运营团队",
+      "gold_evidence": [
+        {
+          "category": "follow_up",
+          "text": "请联系协调员，讨论Cedar。",
+          "start": 52,
+          "end": 67
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP279",
+          "customer_id": "ORG28",
+          "date": "2026-10-08",
+          "category": "product_interest",
+          "evidence": "请联系协调员，讨论Cedar。",
+          "start": 52,
+          "end": 67,
+          "products": [
+            "Cedar"
+          ],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "CP279",
+          "customer_id": "ORG28",
+          "date": "2026-10-08",
+          "category": "follow_up",
+          "evidence": "请联系协调员，讨论Cedar。",
+          "start": 52,
+          "end": 67,
+          "products": [
+            "Cedar"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP283",
+      "expected": [
+        "follow_up"
+      ],
+      "predicted": [
+        "follow_up",
+        "product_interest"
+      ],
+      "subject": "Textile sampling: correspondence 3",
+      "body": "Hello from the textile sampling team.\n\nCould you follow up on the Atlas trial access request?\nReference: CP-29-03.\nRegards, operations desk",
+      "gold_evidence": [
+        {
+          "category": "follow_up",
+          "text": "Could you follow up on the Atlas trial access request?",
+          "start": 39,
+          "end": 93
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP283",
+          "customer_id": "ORG29",
+          "date": "2026-09-03",
+          "category": "product_interest",
+          "evidence": "Could you follow up on the Atlas trial access request?",
+          "start": 39,
+          "end": 93,
+          "products": [
+            "Atlas"
+          ],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "CP283",
+          "customer_id": "ORG29",
+          "date": "2026-09-03",
+          "category": "follow_up",
+          "evidence": "Could you follow up on the Atlas trial access request?",
+          "start": 39,
+          "end": 93,
+          "products": [
+            "Atlas"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP287",
+      "expected": [
+        "follow_up",
+        "purchase_plan"
+      ],
+      "predicted": [
+        "follow_up",
+        "product_interest",
+        "purchase_plan"
+      ],
+      "subject": "Textile sampling: correspondence 7",
+      "body": "Hello from the textile sampling team.\n\nWe have made plans to buy 36 Beacon licenses next week.\nCould you follow up on the Beacon trial access request?\nCould you follow up on the Beacon trial access request?\nReference: CP-29-07.\nRegards, operations desk",
+      "gold_evidence": [
+        {
+          "category": "purchase_plan",
+          "text": "We have made plans to buy 36 Beacon licenses next week.",
+          "start": 39,
+          "end": 94
+        },
+        {
+          "category": "follow_up",
+          "text": "Could you follow up on the Beacon trial access request?",
+          "start": 95,
+          "end": 150
+        },
+        {
+          "category": "follow_up",
+          "text": "Could you follow up on the Beacon trial access request?",
+          "start": 151,
+          "end": 206
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP287",
+          "customer_id": "ORG29",
+          "date": "2026-10-07",
+          "category": "purchase_plan",
+          "evidence": "We have made plans to buy 36 Beacon licenses next week.",
+          "start": 39,
+          "end": 94,
+          "products": [
+            "Beacon"
+          ],
+          "quantity": "36 licenses",
+          "timing": "next week"
+        },
+        {
+          "email_id": "CP287",
+          "customer_id": "ORG29",
+          "date": "2026-10-07",
+          "category": "product_interest",
+          "evidence": "Could you follow up on the Beacon trial access request?",
+          "start": 95,
+          "end": 150,
+          "products": [
+            "Beacon"
+          ],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "CP287",
+          "customer_id": "ORG29",
+          "date": "2026-10-07",
+          "category": "follow_up",
+          "evidence": "Could you follow up on the Beacon trial access request?",
+          "start": 95,
+          "end": 150,
+          "products": [
+            "Beacon"
+          ],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "CP287",
+          "customer_id": "ORG29",
+          "date": "2026-10-07",
+          "category": "product_interest",
+          "evidence": "Could you follow up on the Beacon trial access request?",
+          "start": 151,
+          "end": 206,
+          "products": [
+            "Beacon"
+          ],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "CP287",
+          "customer_id": "ORG29",
+          "date": "2026-10-07",
+          "category": "follow_up",
+          "evidence": "Could you follow up on the Beacon trial access request?",
+          "start": 151,
+          "end": 206,
+          "products": [
+            "Beacon"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP289",
+      "expected": [
+        "follow_up"
+      ],
+      "predicted": [
+        "follow_up",
+        "product_interest"
+      ],
+      "subject": "Textile sampling: correspondence 9",
+      "body": "Hello from the textile sampling team. Update ✅ — 你好\n\nWe do not intend to order any additional scanners.\nCould you follow up on the Atlas trial access request?\nReference: CP-29-09.\nRegards, operations desk",
+      "gold_evidence": [
+        {
+          "category": "follow_up",
+          "text": "Could you follow up on the Atlas trial access request?",
+          "start": 104,
+          "end": 158
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP289",
+          "customer_id": "ORG29",
+          "date": "2026-10-09",
+          "category": "product_interest",
+          "evidence": "Could you follow up on the Atlas trial access request?",
+          "start": 104,
+          "end": 158,
+          "products": [
+            "Atlas"
+          ],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "CP289",
+          "customer_id": "ORG29",
+          "date": "2026-10-09",
+          "category": "follow_up",
+          "evidence": "Could you follow up on the Atlas trial access request?",
+          "start": 104,
+          "end": 158,
+          "products": [
+            "Atlas"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1818 @@
+{
+  "dataset_id": "customerpulse-bilingual-300",
+  "version": "2.0.0",
+  "fingerprint": "49aade57db66026e11ab74dc4febd299430bb4abe2d93d87920e3f89d150547d",
+  "description": "Fictional English and Chinese business correspondence; no real customer data.",
+  "split_policy": "30 customer/scenario families; 18 train, 6 validation, 6 test. Five messages per language per family. Related variants never cross splits.",
+  "split_counts": {
+    "train": 180,
+    "validation": 60,
+    "test": 60
+  },
+  "languages": [
+    "en",
+    "zh"
+  ],
+  "entries": [
+    {
+      "email_id": "CP001",
+      "split": "train",
+      "scenario_family": "F01",
+      "language": "en"
+    },
+    {
+      "email_id": "CP002",
+      "split": "train",
+      "scenario_family": "F01",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP003",
+      "split": "train",
+      "scenario_family": "F01",
+      "language": "en"
+    },
+    {
+      "email_id": "CP004",
+      "split": "train",
+      "scenario_family": "F01",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP005",
+      "split": "train",
+      "scenario_family": "F01",
+      "language": "en"
+    },
+    {
+      "email_id": "CP006",
+      "split": "train",
+      "scenario_family": "F01",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP007",
+      "split": "train",
+      "scenario_family": "F01",
+      "language": "en"
+    },
+    {
+      "email_id": "CP008",
+      "split": "train",
+      "scenario_family": "F01",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP009",
+      "split": "train",
+      "scenario_family": "F01",
+      "language": "en"
+    },
+    {
+      "email_id": "CP010",
+      "split": "train",
+      "scenario_family": "F01",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP011",
+      "split": "train",
+      "scenario_family": "F02",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP012",
+      "split": "train",
+      "scenario_family": "F02",
+      "language": "en"
+    },
+    {
+      "email_id": "CP013",
+      "split": "train",
+      "scenario_family": "F02",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP014",
+      "split": "train",
+      "scenario_family": "F02",
+      "language": "en"
+    },
+    {
+      "email_id": "CP015",
+      "split": "train",
+      "scenario_family": "F02",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP016",
+      "split": "train",
+      "scenario_family": "F02",
+      "language": "en"
+    },
+    {
+      "email_id": "CP017",
+      "split": "train",
+      "scenario_family": "F02",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP018",
+      "split": "train",
+      "scenario_family": "F02",
+      "language": "en"
+    },
+    {
+      "email_id": "CP019",
+      "split": "train",
+      "scenario_family": "F02",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP020",
+      "split": "train",
+      "scenario_family": "F02",
+      "language": "en"
+    },
+    {
+      "email_id": "CP021",
+      "split": "train",
+      "scenario_family": "F03",
+      "language": "en"
+    },
+    {
+      "email_id": "CP022",
+      "split": "train",
+      "scenario_family": "F03",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP023",
+      "split": "train",
+      "scenario_family": "F03",
+      "language": "en"
+    },
+    {
+      "email_id": "CP024",
+      "split": "train",
+      "scenario_family": "F03",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP025",
+      "split": "train",
+      "scenario_family": "F03",
+      "language": "en"
+    },
+    {
+      "email_id": "CP026",
+      "split": "train",
+      "scenario_family": "F03",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP027",
+      "split": "train",
+      "scenario_family": "F03",
+      "language": "en"
+    },
+    {
+      "email_id": "CP028",
+      "split": "train",
+      "scenario_family": "F03",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP029",
+      "split": "train",
+      "scenario_family": "F03",
+      "language": "en"
+    },
+    {
+      "email_id": "CP030",
+      "split": "train",
+      "scenario_family": "F03",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP031",
+      "split": "train",
+      "scenario_family": "F04",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP032",
+      "split": "train",
+      "scenario_family": "F04",
+      "language": "en"
+    },
+    {
+      "email_id": "CP033",
+      "split": "train",
+      "scenario_family": "F04",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP034",
+      "split": "train",
+      "scenario_family": "F04",
+      "language": "en"
+    },
+    {
+      "email_id": "CP035",
+      "split": "train",
+      "scenario_family": "F04",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP036",
+      "split": "train",
+      "scenario_family": "F04",
+      "language": "en"
+    },
+    {
+      "email_id": "CP037",
+      "split": "train",
+      "scenario_family": "F04",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP038",
+      "split": "train",
+      "scenario_family": "F04",
+      "language": "en"
+    },
+    {
+      "email_id": "CP039",
+      "split": "train",
+      "scenario_family": "F04",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP040",
+      "split": "train",
+      "scenario_family": "F04",
+      "language": "en"
+    },
+    {
+      "email_id": "CP041",
+      "split": "train",
+      "scenario_family": "F05",
+      "language": "en"
+    },
+    {
+      "email_id": "CP042",
+      "split": "train",
+      "scenario_family": "F05",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP043",
+      "split": "train",
+      "scenario_family": "F05",
+      "language": "en"
+    },
+    {
+      "email_id": "CP044",
+      "split": "train",
+      "scenario_family": "F05",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP045",
+      "split": "train",
+      "scenario_family": "F05",
+      "language": "en"
+    },
+    {
+      "email_id": "CP046",
+      "split": "train",
+      "scenario_family": "F05",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP047",
+      "split": "train",
+      "scenario_family": "F05",
+      "language": "en"
+    },
+    {
+      "email_id": "CP048",
+      "split": "train",
+      "scenario_family": "F05",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP049",
+      "split": "train",
+      "scenario_family": "F05",
+      "language": "en"
+    },
+    {
+      "email_id": "CP050",
+      "split": "train",
+      "scenario_family": "F05",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP051",
+      "split": "train",
+      "scenario_family": "F06",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP052",
+      "split": "train",
+      "scenario_family": "F06",
+      "language": "en"
+    },
+    {
+      "email_id": "CP053",
+      "split": "train",
+      "scenario_family": "F06",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP054",
+      "split": "train",
+      "scenario_family": "F06",
+      "language": "en"
+    },
+    {
+      "email_id": "CP055",
+      "split": "train",
+      "scenario_family": "F06",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP056",
+      "split": "train",
+      "scenario_family": "F06",
+      "language": "en"
+    },
+    {
+      "email_id": "CP057",
+      "split": "train",
+      "scenario_family": "F06",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP058",
+      "split": "train",
+      "scenario_family": "F06",
+      "language": "en"
+    },
+    {
+      "email_id": "CP059",
+      "split": "train",
+      "scenario_family": "F06",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP060",
+      "split": "train",
+      "scenario_family": "F06",
+      "language": "en"
+    },
+    {
+      "email_id": "CP061",
+      "split": "train",
+      "scenario_family": "F07",
+      "language": "en"
+    },
+    {
+      "email_id": "CP062",
+      "split": "train",
+      "scenario_family": "F07",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP063",
+      "split": "train",
+      "scenario_family": "F07",
+      "language": "en"
+    },
+    {
+      "email_id": "CP064",
+      "split": "train",
+      "scenario_family": "F07",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP065",
+      "split": "train",
+      "scenario_family": "F07",
+      "language": "en"
+    },
+    {
+      "email_id": "CP066",
+      "split": "train",
+      "scenario_family": "F07",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP067",
+      "split": "train",
+      "scenario_family": "F07",
+      "language": "en"
+    },
+    {
+      "email_id": "CP068",
+      "split": "train",
+      "scenario_family": "F07",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP069",
+      "split": "train",
+      "scenario_family": "F07",
+      "language": "en"
+    },
+    {
+      "email_id": "CP070",
+      "split": "train",
+      "scenario_family": "F07",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP071",
+      "split": "train",
+      "scenario_family": "F08",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP072",
+      "split": "train",
+      "scenario_family": "F08",
+      "language": "en"
+    },
+    {
+      "email_id": "CP073",
+      "split": "train",
+      "scenario_family": "F08",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP074",
+      "split": "train",
+      "scenario_family": "F08",
+      "language": "en"
+    },
+    {
+      "email_id": "CP075",
+      "split": "train",
+      "scenario_family": "F08",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP076",
+      "split": "train",
+      "scenario_family": "F08",
+      "language": "en"
+    },
+    {
+      "email_id": "CP077",
+      "split": "train",
+      "scenario_family": "F08",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP078",
+      "split": "train",
+      "scenario_family": "F08",
+      "language": "en"
+    },
+    {
+      "email_id": "CP079",
+      "split": "train",
+      "scenario_family": "F08",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP080",
+      "split": "train",
+      "scenario_family": "F08",
+      "language": "en"
+    },
+    {
+      "email_id": "CP081",
+      "split": "train",
+      "scenario_family": "F09",
+      "language": "en"
+    },
+    {
+      "email_id": "CP082",
+      "split": "train",
+      "scenario_family": "F09",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP083",
+      "split": "train",
+      "scenario_family": "F09",
+      "language": "en"
+    },
+    {
+      "email_id": "CP084",
+      "split": "train",
+      "scenario_family": "F09",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP085",
+      "split": "train",
+      "scenario_family": "F09",
+      "language": "en"
+    },
+    {
+      "email_id": "CP086",
+      "split": "train",
+      "scenario_family": "F09",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP087",
+      "split": "train",
+      "scenario_family": "F09",
+      "language": "en"
+    },
+    {
+      "email_id": "CP088",
+      "split": "train",
+      "scenario_family": "F09",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP089",
+      "split": "train",
+      "scenario_family": "F09",
+      "language": "en"
+    },
+    {
+      "email_id": "CP090",
+      "split": "train",
+      "scenario_family": "F09",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP091",
+      "split": "train",
+      "scenario_family": "F10",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP092",
+      "split": "train",
+      "scenario_family": "F10",
+      "language": "en"
+    },
+    {
+      "email_id": "CP093",
+      "split": "train",
+      "scenario_family": "F10",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP094",
+      "split": "train",
+      "scenario_family": "F10",
+      "language": "en"
+    },
+    {
+      "email_id": "CP095",
+      "split": "train",
+      "scenario_family": "F10",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP096",
+      "split": "train",
+      "scenario_family": "F10",
+      "language": "en"
+    },
+    {
+      "email_id": "CP097",
+      "split": "train",
+      "scenario_family": "F10",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP098",
+      "split": "train",
+      "scenario_family": "F10",
+      "language": "en"
+    },
+    {
+      "email_id": "CP099",
+      "split": "train",
+      "scenario_family": "F10",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP100",
+      "split": "train",
+      "scenario_family": "F10",
+      "language": "en"
+    },
+    {
+      "email_id": "CP101",
+      "split": "train",
+      "scenario_family": "F11",
+      "language": "en"
+    },
+    {
+      "email_id": "CP102",
+      "split": "train",
+      "scenario_family": "F11",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP103",
+      "split": "train",
+      "scenario_family": "F11",
+      "language": "en"
+    },
+    {
+      "email_id": "CP104",
+      "split": "train",
+      "scenario_family": "F11",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP105",
+      "split": "train",
+      "scenario_family": "F11",
+      "language": "en"
+    },
+    {
+      "email_id": "CP106",
+      "split": "train",
+      "scenario_family": "F11",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP107",
+      "split": "train",
+      "scenario_family": "F11",
+      "language": "en"
+    },
+    {
+      "email_id": "CP108",
+      "split": "train",
+      "scenario_family": "F11",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP109",
+      "split": "train",
+      "scenario_family": "F11",
+      "language": "en"
+    },
+    {
+      "email_id": "CP110",
+      "split": "train",
+      "scenario_family": "F11",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP111",
+      "split": "train",
+      "scenario_family": "F12",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP112",
+      "split": "train",
+      "scenario_family": "F12",
+      "language": "en"
+    },
+    {
+      "email_id": "CP113",
+      "split": "train",
+      "scenario_family": "F12",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP114",
+      "split": "train",
+      "scenario_family": "F12",
+      "language": "en"
+    },
+    {
+      "email_id": "CP115",
+      "split": "train",
+      "scenario_family": "F12",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP116",
+      "split": "train",
+      "scenario_family": "F12",
+      "language": "en"
+    },
+    {
+      "email_id": "CP117",
+      "split": "train",
+      "scenario_family": "F12",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP118",
+      "split": "train",
+      "scenario_family": "F12",
+      "language": "en"
+    },
+    {
+      "email_id": "CP119",
+      "split": "train",
+      "scenario_family": "F12",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP120",
+      "split": "train",
+      "scenario_family": "F12",
+      "language": "en"
+    },
+    {
+      "email_id": "CP121",
+      "split": "train",
+      "scenario_family": "F13",
+      "language": "en"
+    },
+    {
+      "email_id": "CP122",
+      "split": "train",
+      "scenario_family": "F13",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP123",
+      "split": "train",
+      "scenario_family": "F13",
+      "language": "en"
+    },
+    {
+      "email_id": "CP124",
+      "split": "train",
+      "scenario_family": "F13",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP125",
+      "split": "train",
+      "scenario_family": "F13",
+      "language": "en"
+    },
+    {
+      "email_id": "CP126",
+      "split": "train",
+      "scenario_family": "F13",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP127",
+      "split": "train",
+      "scenario_family": "F13",
+      "language": "en"
+    },
+    {
+      "email_id": "CP128",
+      "split": "train",
+      "scenario_family": "F13",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP129",
+      "split": "train",
+      "scenario_family": "F13",
+      "language": "en"
+    },
+    {
+      "email_id": "CP130",
+      "split": "train",
+      "scenario_family": "F13",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP131",
+      "split": "train",
+      "scenario_family": "F14",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP132",
+      "split": "train",
+      "scenario_family": "F14",
+      "language": "en"
+    },
+    {
+      "email_id": "CP133",
+      "split": "train",
+      "scenario_family": "F14",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP134",
+      "split": "train",
+      "scenario_family": "F14",
+      "language": "en"
+    },
+    {
+      "email_id": "CP135",
+      "split": "train",
+      "scenario_family": "F14",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP136",
+      "split": "train",
+      "scenario_family": "F14",
+      "language": "en"
+    },
+    {
+      "email_id": "CP137",
+      "split": "train",
+      "scenario_family": "F14",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP138",
+      "split": "train",
+      "scenario_family": "F14",
+      "language": "en"
+    },
+    {
+      "email_id": "CP139",
+      "split": "train",
+      "scenario_family": "F14",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP140",
+      "split": "train",
+      "scenario_family": "F14",
+      "language": "en"
+    },
+    {
+      "email_id": "CP141",
+      "split": "train",
+      "scenario_family": "F15",
+      "language": "en"
+    },
+    {
+      "email_id": "CP142",
+      "split": "train",
+      "scenario_family": "F15",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP143",
+      "split": "train",
+      "scenario_family": "F15",
+      "language": "en"
+    },
+    {
+      "email_id": "CP144",
+      "split": "train",
+      "scenario_family": "F15",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP145",
+      "split": "train",
+      "scenario_family": "F15",
+      "language": "en"
+    },
+    {
+      "email_id": "CP146",
+      "split": "train",
+      "scenario_family": "F15",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP147",
+      "split": "train",
+      "scenario_family": "F15",
+      "language": "en"
+    },
+    {
+      "email_id": "CP148",
+      "split": "train",
+      "scenario_family": "F15",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP149",
+      "split": "train",
+      "scenario_family": "F15",
+      "language": "en"
+    },
+    {
+      "email_id": "CP150",
+      "split": "train",
+      "scenario_family": "F15",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP151",
+      "split": "train",
+      "scenario_family": "F16",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP152",
+      "split": "train",
+      "scenario_family": "F16",
+      "language": "en"
+    },
+    {
+      "email_id": "CP153",
+      "split": "train",
+      "scenario_family": "F16",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP154",
+      "split": "train",
+      "scenario_family": "F16",
+      "language": "en"
+    },
+    {
+      "email_id": "CP155",
+      "split": "train",
+      "scenario_family": "F16",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP156",
+      "split": "train",
+      "scenario_family": "F16",
+      "language": "en"
+    },
+    {
+      "email_id": "CP157",
+      "split": "train",
+      "scenario_family": "F16",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP158",
+      "split": "train",
+      "scenario_family": "F16",
+      "language": "en"
+    },
+    {
+      "email_id": "CP159",
+      "split": "train",
+      "scenario_family": "F16",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP160",
+      "split": "train",
+      "scenario_family": "F16",
+      "language": "en"
+    },
+    {
+      "email_id": "CP161",
+      "split": "train",
+      "scenario_family": "F17",
+      "language": "en"
+    },
+    {
+      "email_id": "CP162",
+      "split": "train",
+      "scenario_family": "F17",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP163",
+      "split": "train",
+      "scenario_family": "F17",
+      "language": "en"
+    },
+    {
+      "email_id": "CP164",
+      "split": "train",
+      "scenario_family": "F17",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP165",
+      "split": "train",
+      "scenario_family": "F17",
+      "language": "en"
+    },
+    {
+      "email_id": "CP166",
+      "split": "train",
+      "scenario_family": "F17",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP167",
+      "split": "train",
+      "scenario_family": "F17",
+      "language": "en"
+    },
+    {
+      "email_id": "CP168",
+      "split": "train",
+      "scenario_family": "F17",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP169",
+      "split": "train",
+      "scenario_family": "F17",
+      "language": "en"
+    },
+    {
+      "email_id": "CP170",
+      "split": "train",
+      "scenario_family": "F17",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP171",
+      "split": "train",
+      "scenario_family": "F18",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP172",
+      "split": "train",
+      "scenario_family": "F18",
+      "language": "en"
+    },
+    {
+      "email_id": "CP173",
+      "split": "train",
+      "scenario_family": "F18",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP174",
+      "split": "train",
+      "scenario_family": "F18",
+      "language": "en"
+    },
+    {
+      "email_id": "CP175",
+      "split": "train",
+      "scenario_family": "F18",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP176",
+      "split": "train",
+      "scenario_family": "F18",
+      "language": "en"
+    },
+    {
+      "email_id": "CP177",
+      "split": "train",
+      "scenario_family": "F18",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP178",
+      "split": "train",
+      "scenario_family": "F18",
+      "language": "en"
+    },
+    {
+      "email_id": "CP179",
+      "split": "train",
+      "scenario_family": "F18",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP180",
+      "split": "train",
+      "scenario_family": "F18",
+      "language": "en"
+    },
+    {
+      "email_id": "CP181",
+      "split": "validation",
+      "scenario_family": "F19",
+      "language": "en"
+    },
+    {
+      "email_id": "CP182",
+      "split": "validation",
+      "scenario_family": "F19",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP183",
+      "split": "validation",
+      "scenario_family": "F19",
+      "language": "en"
+    },
+    {
+      "email_id": "CP184",
+      "split": "validation",
+      "scenario_family": "F19",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP185",
+      "split": "validation",
+      "scenario_family": "F19",
+      "language": "en"
+    },
+    {
+      "email_id": "CP186",
+      "split": "validation",
+      "scenario_family": "F19",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP187",
+      "split": "validation",
+      "scenario_family": "F19",
+      "language": "en"
+    },
+    {
+      "email_id": "CP188",
+      "split": "validation",
+      "scenario_family": "F19",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP189",
+      "split": "validation",
+      "scenario_family": "F19",
+      "language": "en"
+    },
+    {
+      "email_id": "CP190",
+      "split": "validation",
+      "scenario_family": "F19",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP191",
+      "split": "validation",
+      "scenario_family": "F20",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP192",
+      "split": "validation",
+      "scenario_family": "F20",
+      "language": "en"
+    },
+    {
+      "email_id": "CP193",
+      "split": "validation",
+      "scenario_family": "F20",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP194",
+      "split": "validation",
+      "scenario_family": "F20",
+      "language": "en"
+    },
+    {
+      "email_id": "CP195",
+      "split": "validation",
+      "scenario_family": "F20",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP196",
+      "split": "validation",
+      "scenario_family": "F20",
+      "language": "en"
+    },
+    {
+      "email_id": "CP197",
+      "split": "validation",
+      "scenario_family": "F20",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP198",
+      "split": "validation",
+      "scenario_family": "F20",
+      "language": "en"
+    },
+    {
+      "email_id": "CP199",
+      "split": "validation",
+      "scenario_family": "F20",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP200",
+      "split": "validation",
+      "scenario_family": "F20",
+      "language": "en"
+    },
+    {
+      "email_id": "CP201",
+      "split": "validation",
+      "scenario_family": "F21",
+      "language": "en"
+    },
+    {
+      "email_id": "CP202",
+      "split": "validation",
+      "scenario_family": "F21",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP203",
+      "split": "validation",
+      "scenario_family": "F21",
+      "language": "en"
+    },
+    {
+      "email_id": "CP204",
+      "split": "validation",
+      "scenario_family": "F21",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP205",
+      "split": "validation",
+      "scenario_family": "F21",
+      "language": "en"
+    },
+    {
+      "email_id": "CP206",
+      "split": "validation",
+      "scenario_family": "F21",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP207",
+      "split": "validation",
+      "scenario_family": "F21",
+      "language": "en"
+    },
+    {
+      "email_id": "CP208",
+      "split": "validation",
+      "scenario_family": "F21",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP209",
+      "split": "validation",
+      "scenario_family": "F21",
+      "language": "en"
+    },
+    {
+      "email_id": "CP210",
+      "split": "validation",
+      "scenario_family": "F21",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP211",
+      "split": "validation",
+      "scenario_family": "F22",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP212",
+      "split": "validation",
+      "scenario_family": "F22",
+      "language": "en"
+    },
+    {
+      "email_id": "CP213",
+      "split": "validation",
+      "scenario_family": "F22",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP214",
+      "split": "validation",
+      "scenario_family": "F22",
+      "language": "en"
+    },
+    {
+      "email_id": "CP215",
+      "split": "validation",
+      "scenario_family": "F22",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP216",
+      "split": "validation",
+      "scenario_family": "F22",
+      "language": "en"
+    },
+    {
+      "email_id": "CP217",
+      "split": "validation",
+      "scenario_family": "F22",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP218",
+      "split": "validation",
+      "scenario_family": "F22",
+      "language": "en"
+    },
+    {
+      "email_id": "CP219",
+      "split": "validation",
+      "scenario_family": "F22",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP220",
+      "split": "validation",
+      "scenario_family": "F22",
+      "language": "en"
+    },
+    {
+      "email_id": "CP221",
+      "split": "validation",
+      "scenario_family": "F23",
+      "language": "en"
+    },
+    {
+      "email_id": "CP222",
+      "split": "validation",
+      "scenario_family": "F23",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP223",
+      "split": "validation",
+      "scenario_family": "F23",
+      "language": "en"
+    },
+    {
+      "email_id": "CP224",
+      "split": "validation",
+      "scenario_family": "F23",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP225",
+      "split": "validation",
+      "scenario_family": "F23",
+      "language": "en"
+    },
+    {
+      "email_id": "CP226",
+      "split": "validation",
+      "scenario_family": "F23",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP227",
+      "split": "validation",
+      "scenario_family": "F23",
+      "language": "en"
+    },
+    {
+      "email_id": "CP228",
+      "split": "validation",
+      "scenario_family": "F23",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP229",
+      "split": "validation",
+      "scenario_family": "F23",
+      "language": "en"
+    },
+    {
+      "email_id": "CP230",
+      "split": "validation",
+      "scenario_family": "F23",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP231",
+      "split": "validation",
+      "scenario_family": "F24",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP232",
+      "split": "validation",
+      "scenario_family": "F24",
+      "language": "en"
+    },
+    {
+      "email_id": "CP233",
+      "split": "validation",
+      "scenario_family": "F24",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP234",
+      "split": "validation",
+      "scenario_family": "F24",
+      "language": "en"
+    },
+    {
+      "email_id": "CP235",
+      "split": "validation",
+      "scenario_family": "F24",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP236",
+      "split": "validation",
+      "scenario_family": "F24",
+      "language": "en"
+    },
+    {
+      "email_id": "CP237",
+      "split": "validation",
+      "scenario_family": "F24",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP238",
+      "split": "validation",
+      "scenario_family": "F24",
+      "language": "en"
+    },
+    {
+      "email_id": "CP239",
+      "split": "validation",
+      "scenario_family": "F24",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP240",
+      "split": "validation",
+      "scenario_family": "F24",
+      "language": "en"
+    },
+    {
+      "email_id": "CP241",
+      "split": "test",
+      "scenario_family": "F25",
+      "language": "en"
+    },
+    {
+      "email_id": "CP242",
+      "split": "test",
+      "scenario_family": "F25",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP243",
+      "split": "test",
+      "scenario_family": "F25",
+      "language": "en"
+    },
+    {
+      "email_id": "CP244",
+      "split": "test",
+      "scenario_family": "F25",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP245",
+      "split": "test",
+      "scenario_family": "F25",
+      "language": "en"
+    },
+    {
+      "email_id": "CP246",
+      "split": "test",
+      "scenario_family": "F25",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP247",
+      "split": "test",
+      "scenario_family": "F25",
+      "language": "en"
+    },
+    {
+      "email_id": "CP248",
+      "split": "test",
+      "scenario_family": "F25",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP249",
+      "split": "test",
+      "scenario_family": "F25",
+      "language": "en"
+    },
+    {
+      "email_id": "CP250",
+      "split": "test",
+      "scenario_family": "F25",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP251",
+      "split": "test",
+      "scenario_family": "F26",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP252",
+      "split": "test",
+      "scenario_family": "F26",
+      "language": "en"
+    },
+    {
+      "email_id": "CP253",
+      "split": "test",
+      "scenario_family": "F26",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP254",
+      "split": "test",
+      "scenario_family": "F26",
+      "language": "en"
+    },
+    {
+      "email_id": "CP255",
+      "split": "test",
+      "scenario_family": "F26",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP256",
+      "split": "test",
+      "scenario_family": "F26",
+      "language": "en"
+    },
+    {
+      "email_id": "CP257",
+      "split": "test",
+      "scenario_family": "F26",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP258",
+      "split": "test",
+      "scenario_family": "F26",
+      "language": "en"
+    },
+    {
+      "email_id": "CP259",
+      "split": "test",
+      "scenario_family": "F26",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP260",
+      "split": "test",
+      "scenario_family": "F26",
+      "language": "en"
+    },
+    {
+      "email_id": "CP261",
+      "split": "test",
+      "scenario_family": "F27",
+      "language": "en"
+    },
+    {
+      "email_id": "CP262",
+      "split": "test",
+      "scenario_family": "F27",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP263",
+      "split": "test",
+      "scenario_family": "F27",
+      "language": "en"
+    },
+    {
+      "email_id": "CP264",
+      "split": "test",
+      "scenario_family": "F27",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP265",
+      "split": "test",
+      "scenario_family": "F27",
+      "language": "en"
+    },
+    {
+      "email_id": "CP266",
+      "split": "test",
+      "scenario_family": "F27",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP267",
+      "split": "test",
+      "scenario_family": "F27",
+      "language": "en"
+    },
+    {
+      "email_id": "CP268",
+      "split": "test",
+      "scenario_family": "F27",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP269",
+      "split": "test",
+      "scenario_family": "F27",
+      "language": "en"
+    },
+    {
+      "email_id": "CP270",
+      "split": "test",
+      "scenario_family": "F27",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP271",
+      "split": "test",
+      "scenario_family": "F28",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP272",
+      "split": "test",
+      "scenario_family": "F28",
+      "language": "en"
+    },
+    {
+      "email_id": "CP273",
+      "split": "test",
+      "scenario_family": "F28",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP274",
+      "split": "test",
+      "scenario_family": "F28",
+      "language": "en"
+    },
+    {
+      "email_id": "CP275",
+      "split": "test",
+      "scenario_family": "F28",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP276",
+      "split": "test",
+      "scenario_family": "F28",
+      "language": "en"
+    },
+    {
+      "email_id": "CP277",
+      "split": "test",
+      "scenario_family": "F28",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP278",
+      "split": "test",
+      "scenario_family": "F28",
+      "language": "en"
+    },
+    {
+      "email_id": "CP279",
+      "split": "test",
+      "scenario_family": "F28",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP280",
+      "split": "test",
+      "scenario_family": "F28",
+      "language": "en"
+    },
+    {
+      "email_id": "CP281",
+      "split": "test",
+      "scenario_family": "F29",
+      "language": "en"
+    },
+    {
+      "email_id": "CP282",
+      "split": "test",
+      "scenario_family": "F29",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP283",
+      "split": "test",
+      "scenario_family": "F29",
+      "language": "en"
+    },
+    {
+      "email_id": "CP284",
+      "split": "test",
+      "scenario_family": "F29",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP285",
+      "split": "test",
+      "scenario_family": "F29",
+      "language": "en"
+    },
+    {
+      "email_id": "CP286",
+      "split": "test",
+      "scenario_family": "F29",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP287",
+      "split": "test",
+      "scenario_family": "F29",
+      "language": "en"
+    },
+    {
+      "email_id": "CP288",
+      "split": "test",
+      "scenario_family": "F29",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP289",
+      "split": "test",
+      "scenario_family": "F29",
+      "language": "en"
+    },
+    {
+      "email_id": "CP290",
+      "split": "test",
+      "scenario_family": "F29",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP291",
+      "split": "test",
+      "scenario_family": "F30",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP292",
+      "split": "test",
+      "scenario_family": "F30",
+      "language": "en"
+    },
+    {
+      "email_id": "CP293",
+      "split": "test",
+      "scenario_family": "F30",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP294",
+      "split": "test",
+      "scenario_family": "F30",
+      "language": "en"
+    },
+    {
+      "email_id": "CP295",
+      "split": "test",
+      "scenario_family": "F30",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP296",
+      "split": "test",
+      "scenario_family": "F30",
+      "language": "en"
+    },
+    {
+      "email_id": "CP297",
+      "split": "test",
+      "scenario_family": "F30",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP298",
+      "split": "test",
+      "scenario_family": "F30",
+      "language": "en"
+    },
+    {
+      "email_id": "CP299",
+      "split": "test",
+      "scenario_family": "F30",
+      "language": "zh"
+    },
+    {
+      "email_id": "CP300",
+      "split": "test",
+      "scenario_family": "F30",
+      "language": "en"
+    }
+  ]
+}

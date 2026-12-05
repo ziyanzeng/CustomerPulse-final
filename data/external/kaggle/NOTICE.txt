@@ -1,0 +1,3 @@
+Derived sample from Realistic Email Categorization Dataset (Synthetic), Fenil Sonani, version 1.
+Source: https://www.kaggle.com/datasets/fenilsonani/email-data-for-email-classification
+The dataset publisher declares Apache License 2.0. Only content and timestamp were retained; local identifiers and subject were assigned. See provenance.json for sampling and checksums.

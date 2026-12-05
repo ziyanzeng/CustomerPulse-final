@@ -1,0 +1,26 @@
+[
+  {
+    "customer_id": "C001",
+    "name": "Aster Labs"
+  },
+  {
+    "customer_id": "C002",
+    "name": "Birch Studio"
+  },
+  {
+    "customer_id": "C003",
+    "name": "Copper Works"
+  },
+  {
+    "customer_id": "C004",
+    "name": "Delta Supply"
+  },
+  {
+    "customer_id": "C005",
+    "name": "Elm Services"
+  },
+  {
+    "customer_id": "C006",
+    "name": "Fable Systems"
+  }
+]

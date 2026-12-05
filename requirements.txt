@@ -1,0 +1,2 @@
+# Complete demonstration environment pinned from the verified Python 3.12 run.
+-r requirements-lock.txt

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "customerpulse"
+version = "1.0.0"
+description = "Evidence-grounded English and Chinese customer needs analysis"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+llm = ["google-genai>=2.34,<3", "langgraph>=1.2,<2"]
+ml = ["scikit-learn>=1.5,<2", "joblib>=1.4,<2"]
+ui = ["streamlit>=1.40,<2"]
+dev = ["build>=1.2,<2"]
+
+[project.scripts]
+customerpulse = "customerpulse.cli:main"
+
+[tool.setuptools]
+packages = ["customerpulse"]
+
+[tool.setuptools.package-data]
+customerpulse = ["resources/*.json"]

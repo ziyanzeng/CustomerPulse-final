@@ -1,0 +1,260 @@
+{
+  "llm": [
+    {
+      "email_id": "CP183",
+      "expected": [
+        "follow_up"
+      ],
+      "predicted": [
+        "follow_up",
+        "product_interest"
+      ],
+      "subject": "Sports equipment: correspondence 3",
+      "body": "Hello from the sports equipment team.\n\nWould you provide a written Cedar quotation by Friday?\nReference: CP-19-03.\nRegards, operations desk",
+      "gold_evidence": [
+        {
+          "category": "follow_up",
+          "text": "Would you provide a written Cedar quotation by Friday?",
+          "start": 39,
+          "end": 93
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP183",
+          "customer_id": "ORG19",
+          "date": "2026-09-21",
+          "category": "product_interest",
+          "evidence": "Would you provide a written Cedar quotation by Friday?",
+          "start": 39,
+          "end": 93,
+          "products": [
+            "Cedar"
+          ],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "CP183",
+          "customer_id": "ORG19",
+          "date": "2026-09-21",
+          "category": "follow_up",
+          "evidence": "Would you provide a written Cedar quotation by Friday?",
+          "start": 39,
+          "end": 93,
+          "products": [
+            "Cedar"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP193",
+      "expected": [
+        "follow_up"
+      ],
+      "predicted": [
+        "follow_up",
+        "product_interest"
+      ],
+      "subject": "语言中心: correspondence 3",
+      "body": "您好，这里是语言中心团队。\n\n请联系我方，介绍Atlas的数据导入流程。\nReference: CP-20-03.\n此致，运营团队",
+      "gold_evidence": [
+        {
+          "category": "follow_up",
+          "text": "请联系我方，介绍Atlas的数据导入流程。",
+          "start": 15,
+          "end": 36
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP193",
+          "customer_id": "ORG20",
+          "date": "2026-09-22",
+          "category": "product_interest",
+          "evidence": "请联系我方，介绍Atlas的数据导入流程。",
+          "start": 15,
+          "end": 36,
+          "products": [
+            "Atlas"
+          ],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "CP193",
+          "customer_id": "ORG20",
+          "date": "2026-09-22",
+          "category": "follow_up",
+          "evidence": "请联系我方，介绍Atlas的数据导入流程。",
+          "start": 15,
+          "end": 36,
+          "products": [
+            "Atlas"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP197",
+      "expected": [
+        "follow_up",
+        "purchase_plan"
+      ],
+      "predicted": [
+        "follow_up",
+        "product_interest",
+        "purchase_plan"
+      ],
+      "subject": "语言中心: correspondence 7",
+      "body": "您好，这里是语言中心团队。\n\n我们打算在2027年第一季度采购66个灯塔席位。\n请联系我方，介绍灯塔的数据导入流程。\n请联系我方，介绍灯塔的数据导入流程。\nReference: CP-20-07.\n此致，运营团队",
+      "gold_evidence": [
+        {
+          "category": "purchase_plan",
+          "text": "我们打算在2027年第一季度采购66个灯塔席位。",
+          "start": 15,
+          "end": 39
+        },
+        {
+          "category": "follow_up",
+          "text": "请联系我方，介绍灯塔的数据导入流程。",
+          "start": 40,
+          "end": 58
+        },
+        {
+          "category": "follow_up",
+          "text": "请联系我方，介绍灯塔的数据导入流程。",
+          "start": 59,
+          "end": 77
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP197",
+          "customer_id": "ORG20",
+          "date": "2026-10-26",
+          "category": "purchase_plan",
+          "evidence": "我们打算在2027年第一季度采购66个灯塔席位。",
+          "start": 15,
+          "end": 39,
+          "products": [
+            "Beacon"
+          ],
+          "quantity": "66 席位",
+          "timing": "2027年第一季度"
+        },
+        {
+          "email_id": "CP197",
+          "customer_id": "ORG20",
+          "date": "2026-10-26",
+          "category": "product_interest",
+          "evidence": "请联系我方，介绍灯塔的数据导入流程。",
+          "start": 40,
+          "end": 58,
+          "products": [
+            "Beacon"
+          ],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "CP197",
+          "customer_id": "ORG20",
+          "date": "2026-10-26",
+          "category": "follow_up",
+          "evidence": "请联系我方，介绍灯塔的数据导入流程。",
+          "start": 40,
+          "end": 58,
+          "products": [
+            "Beacon"
+          ],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "CP197",
+          "customer_id": "ORG20",
+          "date": "2026-10-26",
+          "category": "product_interest",
+          "evidence": "请联系我方，介绍灯塔的数据导入流程。",
+          "start": 59,
+          "end": 77,
+          "products": [
+            "Beacon"
+          ],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "CP197",
+          "customer_id": "ORG20",
+          "date": "2026-10-26",
+          "category": "follow_up",
+          "evidence": "请联系我方，介绍灯塔的数据导入流程。",
+          "start": 59,
+          "end": 77,
+          "products": [
+            "Beacon"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP199",
+      "expected": [
+        "follow_up"
+      ],
+      "predicted": [
+        "follow_up",
+        "product_interest"
+      ],
+      "subject": "语言中心: correspondence 9",
+      "body": "您好，这里是语言中心团队。 更新 ✅ — Hello\n\n上个月的演示邀请已经过期。\n请联系我方，介绍Atlas的数据导入流程。\nReference: CP-20-09.\n此致，运营团队",
+      "gold_evidence": [
+        {
+          "category": "follow_up",
+          "text": "请联系我方，介绍Atlas的数据导入流程。",
+          "start": 42,
+          "end": 63
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP199",
+          "customer_id": "ORG20",
+          "date": "2026-10-28",
+          "category": "product_interest",
+          "evidence": "请联系我方，介绍Atlas的数据导入流程。",
+          "start": 42,
+          "end": 63,
+          "products": [
+            "Atlas"
+          ],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "CP199",
+          "customer_id": "ORG20",
+          "date": "2026-10-28",
+          "category": "follow_up",
+          "evidence": "请联系我方，介绍Atlas的数据导入流程。",
+          "start": 42,
+          "end": 63,
+          "products": [
+            "Atlas"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    }
+  ]
+}

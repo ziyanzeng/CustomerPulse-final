@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>CustomerPulse · Annotation Studio</title>
+<style>/*__CSS__*/</style>
+<style>#notice{position:sticky;top:0;z-index:10}</style>
+</head>
+<body>
+<header><div><span class="eyebrow">CUSTOMERPULSE / ANNOTATION STUDIO</span><h1>Read the message. Keep the evidence.</h1><p>300 synthetic emails · English and Chinese · Local, offline annotation</p></div><div class="header-actions"><button id="import-btn">Import JSON</button><button class="primary" id="export-btn">Export JSON backup ↗</button><input id="import-file" type="file" accept=".json,application/json" hidden></div></header>
+<section class="statusbar"><strong id="progress-label"></strong><progress id="progress" max="300" value="0"></progress><span id="save-status" role="status"></span></section>
+<div id="notice" role="alert" hidden></div>
+<main>
+<aside class="mail-list"><div class="list-controls"><label for="search">Find email ID</label><input id="search" type="search" placeholder="For example CP001" autocomplete="off"><label for="filter">Annotation status</label><select id="filter"><option value="all">All emails</option><option value="unfinished">Unfinished</option><option value="complete">Complete</option><option value="review">Needs review</option></select></div><div id="email-list" aria-label="Email list"></div></aside>
+<article class="reader"><div class="reader-meta"><span id="email-id" class="eyebrow"></span><span id="record-status" class="pill"></span></div><h2 id="subject"></h2><p id="metadata" class="muted"></p><div class="reading-hint">Select an evidence category on the right, then click a sentence. Click again to remove it for that category.</div><div id="body" aria-label="Original email body"></div><div class="reader-footer"><button id="prev">← Previous</button><span id="position"></span><button id="next">Next →</button></div></article>
+<aside class="annotation-panel"><h2>What does this email express?</h2><p class="muted">Multiple labels are allowed. Every positive label needs supporting evidence.</p><div id="labels"></div><label class="none-choice"><input id="no-need" type="checkbox">No demand <small>None of the three needs is expressed</small></label><label for="active-category">Evidence category</label><select id="active-category"><option value="product_interest">Product interest</option><option value="purchase_plan">Purchase plan</option><option value="follow_up">Follow-up request</option></select><h3>Selected evidence <span id="evidence-count">0</span></h3><div id="evidence"></div><label for="notes">Notes / questions</label><textarea id="notes" rows="3" placeholder="Explain uncertainty; notes are required for review"></textarea><button id="review-btn">Mark for review</button><button id="confirm-btn" class="primary">Confirm and next →</button><details><summary>Labeling and backup guide</summary><p>Product interest: current interest in learning about or evaluating a product. Purchase plan: explicit future purchasing intent. Follow-up request: asks the recipient to reply, provide information, arrange communication, or take action.</p><p>Completed historical actions, negated or cancelled intentions, and purely hypothetical purchases are not positive labels on their own. Judge the current message, without guessing from product names or the subject.</p><p>Select every supporting body sentence for each label. A sentence may support multiple labels. Offsets count Unicode code points and exclude the end position.</p><p>Edits are saved in this browser. Export JSON regularly: switching browsers, moving the file, or clearing browser storage can affect recovery. Emails and annotations are never uploaded.</p></details></aside>
+</main><footer>Reference annotation workspace · No predictions displayed · Dataset <span id="version"></span></footer>
+<script id="corpus" type="application/json">/*__DATA__*/</script>
+<script>/*__CORE__*/</script><script>/*__APP__*/</script>
+</body></html>

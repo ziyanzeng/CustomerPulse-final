@@ -1,0 +1,6 @@
+{
+  "name": "customerpulse-annotator-tests",
+  "private": true,
+  "scripts": { "test": "node --test tests/annotator.test.cjs" },
+  "devDependencies": { "jsdom": "^27.0.0" }
+}

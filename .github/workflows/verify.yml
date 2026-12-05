@@ -1,0 +1,28 @@
+name: Verify package and demo
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: python -m pip install -r requirements.txt
+      - run: python -m pip install --no-deps -e .
+      - run: python -m unittest discover -s tests -v
+      - run: npm ci --ignore-scripts
+      - run: npm test
+      - run: python -m build
+      - name: Verify isolated core wheel
+        run: |
+          python -m venv /tmp/customerpulse-core
+          /tmp/customerpulse-core/bin/pip install --no-deps dist/*.whl
+          cd /tmp
+          /tmp/customerpulse-core/bin/customerpulse --version
+          /tmp/customerpulse-core/bin/python -c "from customerpulse import Analyzer, Email; assert Analyzer().analyze([Email('e','c','2026-12-05','Inquiry','Please send a quote.')])['findings']"

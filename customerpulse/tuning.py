@@ -7,7 +7,7 @@ import time
 
 from .annotations import dataset_identity, fingerprint
 from .classifier import TrainingConfig, train_model, predict_probabilities, save_model
-from .schemas import CATEGORIES
+from .schemas import CATEGORIES, BUSINESS_CATEGORIES
 from .workbench import new_id, replace_json
 
 
@@ -25,12 +25,13 @@ def email_probabilities(emails, rows, probabilities):
 def normalize_predictions(probabilities, thresholds):
     import numpy as np
     predicted=probabilities >= np.array([thresholds[c] for c in CATEGORIES])
-    # Match extraction.normalize_findings: junk > business > regular.
+    # Match extraction.normalize_findings: business > junk > regular.
+    business=predicted[:,[CATEGORIES.index(c) for c in BUSINESS_CATEGORIES]].any(axis=1)
+    predicted[business,CATEGORIES.index('junk')]=False
+    predicted[business,CATEGORIES.index('regular')]=False
     junk=predicted[:,CATEGORIES.index('junk')].copy()
     predicted[junk,:]=False
     predicted[junk,CATEGORIES.index('junk')]=True
-    business=predicted[:,:6].any(axis=1)
-    predicted[business,CATEGORIES.index('regular')]=False
     return predicted
 
 
@@ -76,7 +77,7 @@ def select_thresholds(probabilities, expected, *, initial=None, fine=False):
 
 
 def broad_configs():
-    for word,chars,frequency,weight,c in product((1,2,3),((1,3),(1,4),(2,3),(2,4),(2,5),(3,5)),(1,2,4),('balanced',None),(.03,.1,.3,1.,3.,10.,30.)):
+    for word,chars,frequency,weight,c in product((1,2),((2,4),(3,5)),(1,3),('balanced',None),(1.,3.,10.,30.)):
         yield asdict(TrainingConfig(C=c,word_max_ngram=word,char_min_ngram=chars[0],char_max_ngram=chars[1],min_df=frequency,class_weight=weight))
 
 
@@ -93,6 +94,7 @@ def run_search(workspace, *, output=None, progress=None, configs=None):
     rows,probs=predict_probabilities(validation,baseline_model)
     pooled=email_probabilities(validation,rows,probs)
     baseline=matrix_metrics(expected,normalize_predictions(pooled,settings['tfidf']['thresholds']))
+    baseline['brier_score']=float(np.mean((pooled-expected)**2))
     best_rank=(baseline['macro_f1'],baseline['micro_f1'])
     best_model=baseline_model
     best_thresholds=deepcopy(settings['tfidf']['thresholds'])
@@ -109,6 +111,7 @@ def run_search(workspace, *, output=None, progress=None, configs=None):
         rows,probs=predict_probabilities(validation,model)
         pooled=email_probabilities(validation,rows,probs)
         thresholds,metric,count=select_thresholds(pooled,expected)
+        metric['brier_score']=float(np.mean((pooled-expected)**2))
         total_threshold_evaluations+=count
         trial=dict(stage=stage,training=config,thresholds=thresholds,metrics=metric,training_seconds=model['metadata']['training_seconds'],feature_count=model['metadata']['feature_count'])
         trials.append(trial)
@@ -121,22 +124,23 @@ def run_search(workspace, *, output=None, progress=None, configs=None):
         if len(trials)%20==0:replace_json(output/'trials.json',trials)
     for config in (broad_configs() if configs is None else configs):evaluate(config,'broad')
     if configs is None:
-        leaders=sorted(trials,key=lambda t:(t['metrics']['macro_f1'],t['metrics']['micro_f1']),reverse=True)[:8]
+        leaders=sorted(trials,key=lambda t:(t['metrics']['macro_f1'],t['metrics']['micro_f1']),reverse=True)[:4]
         for leader in leaders:
-            for char_weight,cap in product((.25,.5,1.,2.,4.),((500,1500),(3000,8000),(20000,30000))):
+            for char_weight,cap in product((.5,1.,2.),((3000,8000),(10000,20000),(20000,30000))):
                 config=dict(leader['training'],char_weight=char_weight,word_max_features=cap[0],char_max_features=cap[1])
                 evaluate(config,'feature-weight-and-capacity')
         for c in (best_config['C']/2,best_config['C']*2):
             evaluate(dict(best_config,C=c),'regularization-refinement')
     rows,probs=predict_probabilities(validation,best_model)
     best_thresholds,best_metric,count=select_thresholds(email_probabilities(validation,rows,probs),expected,initial=best_thresholds,fine=True)
+    best_metric['brier_score']=float(np.mean((email_probabilities(validation,rows,probs)-expected)**2))
     total_threshold_evaluations+=count
     best_model['threshold']=best_thresholds
     best_model['metadata']['inference_thresholds']=best_thresholds
     best_model['metadata']['threshold_selection']='Validation-only coordinate search; multi-start coarse grid followed by 0.01 refinement.'
     save_model(best_model,output/'best-model.joblib')
     report=dict(dataset=dataset_identity(workspace.manifest),train_ids=[e.email_id for e in train],validation_ids=[e.email_id for e in validation],
-                selection='Validation macro-F1, then micro-F1. No test metric computed.',baseline=baseline,best=best_metric,
+                selection='Validation macro-F1, then micro-F1; retain the incumbent on ties. Brier score is diagnostic only. No test metric computed.',baseline=baseline,best=best_metric,
                 training=best_config,thresholds=best_thresholds,model_candidates=len(trials),threshold_evaluations=total_threshold_evaluations,
                 elapsed_seconds=round(time.perf_counter()-started,3),trials=trials,
                 limitation='Many trials on one synthetic validation set can overfit it. Best among tried configurations; not proof of a global optimum or unseen-data performance.')

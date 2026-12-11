@@ -54,6 +54,9 @@ def findings_view(result, email):
         st.code(f['evidence'],language=None,wrap_lines=True)
         fields = [', '.join(f['products'])] if f['products'] else []
         fields += [f[k] for k in ('quantity','timing') if f.get(k)]
+        fields += [v['text'] for key in ('product_codes','price_mentions','trade_terms') for v in f.get(key,[])]
+        if f.get('quantity_mentions'):
+            fields += [v['role'] + ': ' + v['text'] for v in f['quantity_mentions']]
         if fields:
             st.caption(' · '.join(fields))
 
@@ -63,7 +66,7 @@ def dashboard():
     st.caption('Precision = correct predicted labels / predicted labels. Recall = recovered reference labels / reference labels. F1 balances both. Exact match requires the entire label set to match.')
     left,right = st.columns([2,1])
     split = left.selectbox('Analysis scope', ['validation','all','train','test'],
-                           format_func=lambda x:{'validation':'Validation · 180 emails (tuning)','all':'Entire dataset · 600 emails','train':'Training · 360 emails (fit diagnostics)','test':'Test · 60 emails (frozen comparison)'}[x])
+                           format_func=lambda x:f"{x.title()} · {len(workspace.select(x)):,} emails" + {'validation':' (tuning)','train':' (fit diagnostics)','test':' (frozen comparison)','all':''}[x])
     fresh = right.checkbox('Make fresh Gemini API requests',value=False,help='Unchecked reuses previously saved responses only when email text, prompt, provider settings and product aliases match. Cached results are labeled.')
     if split=='test':
         st.info('Use this split after choosing settings on validation. These are held-out synthetic scenarios. Keep them out of parameter selection; they do not establish real-enterprise email performance.')
@@ -190,12 +193,12 @@ def rule_tuning():
                 updated=deepcopy(settings);updated['rules']['products']=json.loads(aliases);persist(updated)
             except ValueError as exc:
                 st.error(str(exc))
-    st.caption('Junk is exclusive. Active business categories override regular. With no intent rule hit, the rules baseline uses regular as its default disposition; its selected source sentence is a fallback, not proof of semantic correctness.')
+    st.caption('Business evidence takes precedence over incidental junk matches. Regular and junk are exclusive dispositions. With no intent rule hit, the rules baseline uses regular as its default disposition; its selected source sentence is a fallback, not proof of semantic correctness.')
 
 
 def classifier_tuning():
     st.subheader('TF-IDF classifier tuning')
-    st.write('Supervised classification: TF-IDF turns sentences into numeric features; eight logistic classifiers learn weights from the training labels. Validation selects settings. This is not clustering.')
+    st.write('Supervised classification: TF-IDF represents the whole current email. Ten logistic classifiers predict its intents; a separate sentence model locates evidence. Only training examples fit weights; validation selects settings. This is not clustering.')
     cfg=settings['tfidf']['training']
     try:
         meta=workspace.model(settings)['metadata']
@@ -218,7 +221,7 @@ def classifier_tuning():
         weight=c.selectbox('Class weights',['balanced','none'],index=0 if cfg['class_weight']=='balanced' else 1)
         char_min=a.number_input('Character n-gram minimum',min_value=1,max_value=6,value=cfg['char_min_ngram'])
         char_max=b.number_input('Character n-gram maximum',min_value=1,max_value=6,value=cfg['char_max_ngram'])
-        min_df=c.number_input('Minimum sentence frequency',min_value=1,max_value=50,value=cfg['min_df'])
+        min_df=c.number_input('Minimum email frequency',min_value=1,max_value=50,value=cfg['min_df'])
         words=a.number_input('Maximum word features',min_value=100,max_value=200000,value=cfg['word_max_features'],step=100)
         char_weight=c.number_input('Character feature weight',min_value=0.1,max_value=10.0,value=float(cfg.get('char_weight',1.0)),step=0.25,help='Relative strength of character features compared with word features.')
         chars=b.number_input('Maximum character features',min_value=100,max_value=200000,value=cfg['char_max_features'],step=100)
@@ -233,7 +236,7 @@ def classifier_tuning():
             except (ValueError,OSError) as exc:
                 st.error(str(exc))
     st.markdown('#### Decision thresholds · no retraining')
-    st.caption('A lower threshold usually recovers more labels at the cost of more false positives. These are model scores, not calibrated guarantees. Cached sentence scores can be reused immediately.')
+    st.caption('A lower threshold usually recovers more labels at the cost of more false positives. These are model scores, not calibrated guarantees. Cached email scores can be reused immediately.')
     with st.form('threshold_parameters'):
         columns=st.columns(2); thresholds={}
         for i,category in enumerate(CATEGORIES):
@@ -299,17 +302,23 @@ def run_history():
 def live_run():
     st.title('Live Run')
     st.write('Enter an unseen customer email. All three methods use the saved tuning settings from the dataset workspace.')
+    previous=st.session_state.get('live_result')
+    draft=st.session_state.get('live_draft',previous['email_inputs'][0] if previous else {})
+    for field,default in (('customer_id','LIVE-CUSTOMER'),('subject',''),('body','')):
+        key='live_input_'+field
+        if key not in st.session_state:st.session_state[key]=draft.get(field,default)
     with st.form('live_input'):
         a,b=st.columns([1,3])
-        customer=a.text_input('Customer ID',value='LIVE-CUSTOMER')
-        subject=b.text_input('Subject (optional)',placeholder='For example: Product evaluation and pricing')
-        body=st.text_area('Email body',height=200,placeholder='Paste or write an English or Chinese customer email here…')
+        customer=a.text_input('Customer ID',key='live_input_customer_id')
+        subject=b.text_input('Subject (optional)',key='live_input_subject',placeholder='For example: Product evaluation and pricing')
+        body=st.text_area('Email body',key='live_input_body',height=200,placeholder='Paste or write an English or Chinese customer email here…')
         buttons=st.columns(4)
         submitted=buttons[0].form_submit_button('Run',type='primary',help='Run all three methods')
         chosen=None
         for column,method in zip(buttons[1:],METHODS):
             if column.form_submit_button('Run '+NAMES[method]):chosen=method
     if submitted or chosen:
+        st.session_state['live_draft']=dict(customer_id=customer,subject=subject,body=body)
         if not body.strip() or not customer.strip():
             st.error('Enter a customer ID and email body.')
         else:
@@ -344,8 +353,8 @@ def live_run():
 
 st.sidebar.title('CustomerPulse')
 page=st.sidebar.radio('Workspace',['Run on existing dataset','Live Run'])
-st.sidebar.caption('600 carbon-materials emails · 300 English + 300 Chinese · 8 categories')
-st.sidebar.write('**Train / validation / test**\n\n360 / 180 / 60 · 6:3:1')
+st.sidebar.caption(f'{len(workspace.emails):,} carbon-materials emails · English + Chinese · {len(CATEGORIES)} categories')
+st.sidebar.write('**Train / validation / test**\n\n' + ' / '.join(str(len(workspace.select(s))) for s in ('train','validation','test')) + ' · 6:3:1')
 st.sidebar.caption('Brake pads · Recarburizers · Metal smelting · Specialty materials · Drilling · Foundry')
 st.sidebar.caption('Customer and scenario groups stay within one split. All active data belongs to this project.')
 if notice:=st.session_state.pop('notice',None):

@@ -18,11 +18,11 @@ from customerpulse.schemas import Email, CATEGORIES
 
 def fixture(count=32):
     """Independent mechanical test data; never used as research annotations."""
-    clauses = ['We are interested in Atlas.', 'We plan to buy 25 Atlas seats next month.', 'Please call next week.', 'Please send a quote.', 'We hereby place an order for 10 Atlas seats.', 'Atlas is broken and we are dissatisfied.', 'The minutes are attached for your records.', 'Claim your lottery prize now.']
+    clauses = ['We are interested in Atlas.', 'We plan to buy 25 Atlas seats next month.', 'Please call next week.', 'Please send a quote.', 'We hereby place an order for 10 Atlas seats.', 'Atlas is broken and we are dissatisfied.', 'Could you reduce the previous price?', 'Please send a new sample for testing.', 'The minutes are attached for your records.', 'Claim your lottery prize now.']
     emails, entries = [], []
     for i in range(count):
         split = ('train' if i < 16 else 'validation' if i < 24 else 'test') if count == 32 else ('train' if i < 180 else 'validation' if i < 240 else 'test')
-        indices = [[],[0],[1],[2],[3],[4],[5],[6],[7],[0,3],[1,2],[4,5],[0,1,2],[3,5],[2,5],[1,4]][i%16]
+        indices = [[],[0],[1],[2],[3],[4],[5],[6],[7],[0,3],[8],[9],[0,1,2],[3,5],[2,5],[1,4]][i%16]
         chosen = [clauses[j] for j in indices]
         body = '你好 ✅\n' + '\n'.join(chosen + ['This is a filing reference.'])
         e = Email(f'FIX{i:03d}', f'fixture-{split}', '2026-10-01', 'Independent test', body)
@@ -102,8 +102,8 @@ class AnnotationTests(unittest.TestCase):
 
     def test_research_split_and_demo_isolation(self):
         emails, m = load_dataset()
-        self.assertEqual(Counter(r['split'] for r in m['entries']), {'train':360,'validation':180,'test':60})
-        self.assertEqual(len({e.body for e in emails}), 600)
+        self.assertEqual(Counter(r['split'] for r in m['entries']), {'train':1080,'validation':540,'test':180})
+        self.assertEqual(len({e.body for e in emails}), 1800)
         self.assertTrue(all(e.email_id.startswith('CP') for e in emails))
         self.assertEqual(len((ROOT / 'tests/fixtures/original-demo/emails.jsonl').read_text().splitlines()), 30)
         ids = {e.email_id:e.customer_id for e in emails}

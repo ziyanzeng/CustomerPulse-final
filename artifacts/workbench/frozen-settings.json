@@ -56,7 +56,13 @@
           "\\b(?:do you|can you|could you|whether you) (?:sell|supply|carry|provide)\\b",
           "\\b(?:sourcing|sources? of|looking for a supplier|product range|which grades|are you a (?:manufacturer|stockist))\\b",
           "\\b(?:wonder|wondering).*(?:sell|supply|carry)\\b",
-          "(?:是否(?:有|供应|包括|能提供|能供货)|能否供应|供货商|供应商|销售.*吗|哪些牌号|寻找.*货源|想先确认)"
+          "(?:是否(?:有|供应|包括|能提供|能供货)|能否供应|销售.*吗|哪些牌号|寻找.*货源|想先确认)",
+          "\\b(?:do you|could you|can you).*(?:stock|supply|sell|carry)\\b",
+          "\\b(?:is|are|does|could|would).*(?:suitable|fit for|suit |available|meet.*specification)\\b",
+          "(?:是否适合|哪些.*牌号|哪种.*适合|可否供应|有货吗|销售.*[?？]|牌号.*适用)",
+          "\\b(?:ask|asking|wonder|wondering|check|checking|know).{0,20}(?:if|whether) you (?:sell|supply|stock|carry)\\b",
+          "\\b(?:which|what).{0,30}(?:grade|specification|particle.size)\\b",
+          "(?:是否销售|是否有货|能否供货|是否可供|规格是否|适合.*吗|符合.*规格|能满足.*规格|哪种.*牌号|牌号.*是否)"
         ],
         "negations": [
           "\\bnot interested\\b",
@@ -68,7 +74,11 @@
           "(?:不感兴趣|没有兴趣|不再考虑|并不考虑|不考虑|没有在评估|不在评估|不是在评估|不打算了解|曾经.*感兴趣|去年.*评估)",
           "\\bif you.*interested\\b",
           "\\b(?:might|may) consider\\b",
-          "(?:如果|也许|尚无采购|不提出请求|并无请求)"
+          "(?:如果|也许|尚无采购|不提出请求|并无请求)",
+          "\\b(?:no further|not requesting|not asking|no new|for (?:your )?information|information only)\\b",
+          "(?:无需|不需要).{0,15}(?:测试|评估|了解|回复|答复)",
+          "(?:不向供应商提问|不要求任何行动|尚无具体决定|仅供.*了解|仅供参考|假设.*可能|没有.*(?:询问|问题))",
+          "\\b(?:information only|for (?:your )?information|hypothetical|speculative future|no (?:decision|action|question))\\b"
         ]
       },
       "purchase_plan": {
@@ -79,41 +89,62 @@
           "\\b(?:decided|committed) to (?:buy|purchase|order|procure)\\b",
           "(?:计划|打算|决定|准备|将|会|已批准|已经批准|预算.*包括)(?:.{0,12})(?:采购|购买|订购|下单)",
           "(?:采购|购买|订购).{0,12}(?:计划|决定)",
-          "\\b(?:approved procurement|plan to procure|preparing to purchase|committed to purchasing|future purchase.*approved)\\b"
+          "\\b(?:approved procurement|plan to procure|preparing to purchase|committed to purchasing|future purchase.*approved)\\b",
+          "\\b(?:planning|intend|intending|aim|expect) to (?:buy|purchase|procure)\\b",
+          "\\b(?:tentative|conditional) (?:purchase|procurement|buying) plan\\b",
+          "(?:拟于|拟在|计划每月|计划下月|每月计划).{0,15}(?:采购|购入|购买)",
+          "\\b(?:plan|planning) (?:on )?(?:buying|purchasing)\\b",
+          "\\b(?:plans|planning) to (?:buy|purchase|procure)\\b",
+          "\\b(?:approved|tentative|conditional).{0,30}plan.{0,25}(?:buy|purchas|procure)",
+          "\\b(?:tentative future intent|intend|intending).{0,20}(?:buy|purchase)\\b",
+          "(?:暂定|拟定|拟于|预计于|已获批).{0,20}(?:采购|购买|购入)"
         ],
         "negations": [
           "\\b(?:do not|don.t|no longer) plan\\b",
           "\\bnot planning\\b",
           "\\bwill not\\b",
           "\\b(?:not|no longer) intend\\b",
-          "\\b(?:cancelled|canceled|withdrawn|rejected|historical|last year|previously|used to)\\b",
-          "\\bif\\b",
+          "\\b(?:cancelled|canceled|withdrawn|rejected|historical|last year|used to)\\b",
           "\\b(?:planned|intended) to\\b",
-          "(?:不计划|不打算|不再|不会|没有计划|并无|尚无|尚未|未批准|没有.*决定|没有.*计划|已取消|已经取消|已撤销|被否决|去年|过去|曾经|如果|只有.{0,20}才)"
+          "(?:不计划|不打算|不再|不会|没有计划|并无|尚无|未批准|没有.*决定|没有.*计划|已取消|已经取消|已撤销|被否决|去年|过去|曾经)",
+          "(?:尚非|不是|并非|不构成|不涉及).{0,8}(?:采购|购买).{0,8}(?:决定|计划|承诺)",
+          "\\b(?:not a buying commitment|no buying commitment|not a purchase commitment|previously planned)\\b",
+          "(?:也许|或许|可能).{0,10}(?:考虑|会考虑)"
         ]
       },
       "follow_up": {
         "patterns": [
-          "\\b(?:follow(?:ing)?[ -]up|checking back|still awaiting|reminder about|earlier.*(?:inquiry|request|reply)|previous.*(?:email|exchange)|last.*(?:call|conversation))\\b",
+          "\\b(?:follow(?:ing)?[ -]up|checking back|catch(?:ing)? up|still awaiting|reminder about|chasing|chase|revisit|resume|resuming)\\b",
           "\\b(?:please|could you|can you) (?:call|schedule a (?:call|meeting)|arrange a (?:call|meeting))\\b",
           "\\b(?:status|progress|tracking number).*(?:sample|shipment|order|certificate)|\\b(?:sample|shipment|order|certificate).*(?:status|progress|tracking number)\\b",
           "\\b(?:delivery|report).*(?:last week|agreed|promised)\\b",
-          "(?:跟进|再次询问|此前.*(?:询问|请求|承诺|答应|沟通)|上次.*(?:通话|沟通)|物流单号|交付安排.*进展|请下周致电|请.*安排.*会议)"
+          "(?:跟进|再次询问|此前.*(?:询问|请求|承诺|答应|沟通)|上次.*(?:通话|沟通)|物流单号|交付安排.*进展|请下周致电|请.*安排.*会议)",
+          "\\b(?:update|status|progress|reply|answer|respond|response).*(?:previous|earlier|last week|promised|pending|outstanding)\\b",
+          "\\b(?:previous|earlier|last week|promised|pending|outstanding).*(?:update|status|progress|reply|answer|respond|response)\\b",
+          "\\b(?:continu(?:e|ing)|back to).*(?:discussion|conversation|email)",
+          "(?:催|跟进|追问|继续此前|接着上次|前几封邮件|上周申请|上周要求|上次申请|此前申请|之前.*进度|前次.*进展)",
+          "\\btracking (?:information|details|number)\\b",
+          "(?:既有|此前|现有|之前).*(?:发货|订单|物流).*(?:进展|进度|状态|如何)",
+          "\\b(?:sample|report).{0,30}(?:requested|promised).{0,20}(?:last|earlier|previous)\\b"
         ],
         "negations": [
           "\\b(?:do not|don.t|no need|withdrawn|cancelled|canceled|no reply|no action|fully resolved)\\b",
           "\\bif you\\b",
           "(?:无需|不需要|不用|不要|不必|请勿).{0,12}(?:回复|联系|跟进|发送|提供|回电|安排|致电)",
           "(?:请求|要求).{0,12}(?:已撤销|已取消|已解决|已完成)",
-          "如果贵司"
+          "如果贵司",
+          "\\b(?:already received|no further action|no response needed|no update needed|for (?:your )?records|for filing)\\b",
+          "(?:已收到|仅供存档|不再需要|已经解决|已解决|不必回复|无需回应)"
         ]
       },
       "quote_request": {
         "patterns": [
-          "(?:please|could you|can you|would you|request|send|provide|share|need|email).*(?:quote|quotation|pricing|price list)",
+          "(?:please|could you|can you|would you|request|send|provide|share|need|email).*\\b(?:quote|quotation|pricing|price list)\\b",
           "(?:请|能否|烦请|希望|需要|麻烦).*(?:报价|定价|价格表|折扣价格)",
           "\\b(?:what would|how much|please.*unit price|can you price|request.*pricing|cost estimate|commercial quotation)\\b",
-          "(?:多少钱|收费多少|单价|报个价|商务报价)"
+          "(?:多少钱|收费多少|单价|报个价|商务报价)",
+          "(?:出具|发来|发送|提供|给|要一份|索要|申请).{0,25}(?:报价单|报价|价格表)",
+          "\\b(?:send|issue|provide|request).{0,30}(?:revised|updated|new|first).{0,20}(?:quote|quotation|offer)\\b"
         ],
         "negations": [
           "no (?:new )?(?:quote|quotation)",
@@ -121,8 +152,8 @@
           "无需.*报价|没有.*询价|报价.*(?:存档|已收到)|不是.*报价请求",
           "(?:不要|不需要|无需|请勿|并非|不是).{0,20}(?:报价|询价|价格)",
           "\\b(?:not requesting|do not|no need|cancelled|canceled|historical)\\b",
-          "\\b(?:last week|on Monday|earlier|previous|checking back|pending|awaiting|already requested|requested on)\\b",
-          "(?:此前|上周|周一申请|报价进展|旧价格表)"
+          "\\b(?:checking back|awaiting|already requested|requested on|requested last|pending quotation|update on)\\b",
+          "(?:报价进展|周一申请|等待.*报价|催.*报价|此前申请.*报价)"
         ]
       },
       "order_placement": {
@@ -131,14 +162,19 @@
           "(?:order|purchase order).{0,15}(?:confirmed|attached|approved)",
           "(?:正式下单|确认订单|提交订单|请按.*发货|请处理.*订单|采购单已附)",
           "\\b(?:firm purchase|binding order|formally order|signed order|attached purchase confirmation|binding instruction|executed purchase contract)\\b",
-          "(?:本邮件确认正式采购|随附.*已签订单|随附采购确认书|正式订购|正式履约指令|采购合同.*执行交货)"
+          "(?:本邮件确认正式采购|随附.*已签订单|随附采购确认书|正式订购|正式履约指令|采购合同.*执行交货)",
+          "\\b(?:placing|submitting|confirming).{0,30}(?:firm |signed )?(?:order|purchase order)\\b",
+          "(?:现|已签署|已签).{0,35}(?:正式订单|正式采购单|履行交货)",
+          "\\b(?:signed|firm).{0,30}order.{0,30}(?:fulfill|fulfil|dispatch|deliver|now)\\b"
         ],
         "negations": [
           "\\b(?:plan|planning|intend|preparing|next month|next quarter|if)\\b",
           "(?:cancel|not |no |historical|last year)",
           "计划|打算|准备|下个月|下季度|如果|取消|尚未|未下单|去年|历史",
           "\\b(?:status|tracking|progress|already arranged|earlier)\\b",
-          "物流单号|进展"
+          "物流单号|进展",
+          "\\b(?:no complaint|not an order|no commercial order)\\b",
+          "(?:不涉及投诉|并非商业订单|不是正式订单)"
         ]
       },
       "complaint": {
@@ -147,13 +183,46 @@
           "投诉|无法使用|故障|损坏|破损|不满意|多收费|延迟交付|仍未解决|一直崩溃",
           "\\b(?:excessive ash|excess moisture|out of specification|contaminat|defective|shortage|missed.*delivery|quality grievance|invoice.*incorrect|rejected.*lot)\\b",
           "\\bparticle size.*outside.*agreed\\b",
-          "灰分超标|水分超标|不符合规格|受到污染|不合格|重量短缺|粒径超出|影响生产|交期内送达|质量申诉|拒收|差错迟迟未解决"
+          "灰分超标|水分超标|不符合规格|受到污染|不合格|重量短缺|粒径超出|影响生产|交期内送达|质量申诉|拒收|差错迟迟未解决",
+          "\\b(?:excess ash|torn|contaminated|shortage|unresolved.*(?:quality|delivery|invoice))\\b",
+          "(?:受污染|交货短缺|灰分.*超标|内衬破裂)"
         ],
         "negations": [
           "no complaint|no defect|not broken|complaint.*\\bresolved\\b|issue.*\\bresolved\\b",
           "没有投诉|并无故障|故障.*已解决|投诉.*已解决|不再投诉",
           "\\b(?:fully resolved|settled in full|no complaint)\\b",
-          "投诉已完全解决|质量争议已经全部解决"
+          "投诉已完全解决|质量争议已经全部解决",
+          "\\b(?:no complaint|not an order|no commercial order)\\b",
+          "(?:不涉及投诉|并非商业订单|不是正式订单)"
+        ]
+      },
+      "pricing_discussion": {
+        "patterns": [
+          "\\b(?:price|pricing|offer|quote|quotation).*(?:discuss|high|lower|reduc|discount|target|starting point|good start|include|cover|valid|competitive|negotiat|gap)\\b",
+          "\\b(?:discuss|clarify|confirm|negotiate|revisit|catch up|continue|counter|discount|reduce|lower).*(?:price|pricing|offer|quote|quotation|cost)\\b",
+          "\\b(?:last|previous|existing|earlier|agreed).*(?:price|offer|quote).*(?:good|start|promising|valid|apply|applies|term|freight|packing|bag)\\b",
+          "(?:价格|报价|旧价|单价).{0,35}(?:讨论|洽谈|高|降低|降|折扣|打折|目标|起点|基础|包含|含|有效|适用|价差)",
+          "(?:议价|谈价|还价|压价|降价|折扣|优惠|价格讨论|讨论.*价|核实.*价|确认.*(?:原价|报价|价格)|报价.*能否|原报价.*是否)"
+        ],
+        "negations": [
+          "\\b(?:not discussing|no price discussion|for (?:your )?records|for filing|already received.*no|no.*(?:new|further).*request)\\b",
+          "(?:仅供存档|无需.*(?:议价|讨论)|不讨论.*价|已收到.*无需)"
+        ]
+      },
+      "sample_request": {
+        "patterns": [
+          "\\b(?:send|ship|supply|provide|dispatch|request|need|arrange|get|have|want).{0,65}\\bsampl(?:e|es)\\b",
+          "\\bsampl(?:e|es)\\b.{0,45}\\b(?:sent|shipped|provided|dispatched|please)\\b",
+          "(?:寄|发|送|提供|申请|索取|要|需要|安排|补寄).{0,30}(?:样品|试样|小样)",
+          "(?:样品|试样|小样).{0,25}(?:寄来|寄出|发来|送到|申请|提供)",
+          "\\b(?:send|ship|dispatch|arrange|provide).{0,65}\\b(?:kg|kilograms?)\\b.{0,100}\\b(?:lab|laboratory|test|tests|testing|suitability|evaluation)\\b",
+          "(?:寄送|寄|发送|送|提供).{0,25}(?:公斤|千克|kg).{0,50}(?:实验室|测试|试验|评估|实验)",
+          "(?:实验室|测试|试验).{0,40}(?:寄|送|提供).{0,20}(?:公斤|千克|kg)"
+        ],
+        "negations": [
+          "\\b(?:already requested|requested last|requested earlier|promised last|previously requested|sample.*(?:already arrived|already received)|no (?:new|additional|replacement)?\\s*sampl|no longer need|not requesting)\\b",
+          "\\b(?:when|status|tracking|update|chase|chasing|awaiting).*(?:sampl|ship)",
+          "(?:已申请|此前申请|上周申请|上周已申请|已要求|此前提出|已收到|样品.*已到|无需.*样|不要.*样|不需要.*样|不必.*样|催.*样|样品.*(?:进度|进展|何时))"
         ]
       },
       "regular": {
@@ -170,35 +239,41 @@
           "claim.{0,25}(?:prize|jackpot)|lottery winner|guaranteed.{0,20}(?:return|profit)|unsolicited bulk|click.{0,20}claim",
           "恭喜.*中奖|领取.*大奖|保证.*收益|群发广告|中奖通知|立即点击.*领奖",
           "\\b(?:bank(?:ing)? (?:password|login|credentials)|prize (?:agent|link|office)|overnight riches|activation payment|risk.free investment|sweepstakes|unexpected fortune|release fee|processing deposit|fabricated beneficiary)\\b",
-          "银行(?:密码|登录|凭据)|领奖(?:代理|链接|处)|一夜暴富|激活款|意外巨款|解锁奖金|无风险投资|兑取横财|受益人通知"
+          "银行(?:密码|登录|凭据)|领奖(?:代理|链接|处)|一夜暴富|激活款|意外巨款|解锁奖金|无风险投资|兑取横财|受益人通知",
+          "(?:中奖|大奖).{0,40}(?:缴费|手续费|密码|激活费)|(?:保本暴利|一夜.*暴利|激活费|诈骗中奖|投资.*保本)",
+          "\\b(?:guarantees?|guaranteed).{0,30}(?:profit|rich|wealth)|\\b(?:banking password|activation fee|advance fee.*winning)\\b"
         ],
         "negations": [
           "not a lottery|not a prize|ignore.*(?:spam|lottery)",
-          "并非中奖|忽略.*中奖|不要.*领奖"
+          "并非中奖|忽略.*中奖|不要.*领奖",
+          "\\b(?:ignore|warning|beware|security notice|do not respond)\\b",
+          "(?:安全提醒|不要回复|请忽略|防范|警惕)"
         ]
       }
     }
   },
   "tfidf": {
     "training": {
-      "C": 30.0,
-      "word_max_ngram": 3,
-      "char_min_ngram": 1,
-      "char_max_ngram": 3,
-      "min_df": 4,
-      "word_max_features": 500,
-      "char_max_features": 1500,
+      "C": 3.0,
+      "word_max_ngram": 1,
+      "char_min_ngram": 2,
+      "char_max_ngram": 4,
+      "min_df": 1,
+      "word_max_features": 20000,
+      "char_max_features": 30000,
       "class_weight": "balanced",
-      "char_weight": 2.0
+      "char_weight": 1.0
     },
     "thresholds": {
-      "product_interest": 0.15,
+      "product_interest": 0.35,
       "purchase_plan": 0.2,
-      "follow_up": 0.1,
-      "quote_request": 0.12,
-      "order_placement": 0.6,
-      "complaint": 0.55,
-      "regular": 0.19,
+      "follow_up": 0.35,
+      "quote_request": 0.25,
+      "order_placement": 0.2,
+      "complaint": 0.5,
+      "pricing_discussion": 0.45,
+      "sample_request": 0.45,
+      "regular": 0.2,
       "junk": 0.2
     },
     "model_path": "artifacts/model/model.joblib"
@@ -208,9 +283,9 @@
     "model": "gemini-3.5-flash-lite",
     "base_url": null,
     "api_key_env": "GEMINI_API_KEY",
-    "batch_size": 10,
-    "timeout_seconds": 60,
+    "batch_size": 20,
+    "timeout_seconds": 90,
     "temperature": 0.0,
-    "prompt": "Classify English and Chinese customer email bodies about industrial raw materials, especially carbon and graphite. Customers may manufacture brake pads, blend recarburizers, smelt metals, develop specialty materials, operate foundries or prepare drilling fluids. Other legitimate materials inquiries are also allowed.\nClassify the sender's actual current intent in the context of the whole message. Select the smallest set of explicitly supported categories; do not infer later sales stages.\nproduct_interest: initial sourcing, supplier availability, suitability, grades, specifications or sample evaluation. A material mention alone is insufficient.\npurchase_plan: an explicit settled future buying intention or approved procurement plan. Estimated consumption, indicative volumes, desired destination and periodic demand in an initial availability inquiry do NOT establish a purchase plan.\nfollow_up: chasing or checking an existing unresolved exchange, promised sample, certificate, quotation or order status, or requesting a concrete scheduled call/meeting. A polite first-contact closing such as 'please reply if you supply it so we can discuss details' is NOT an independent follow-up. Asking for a product data sheet during initial evaluation stays product_interest.\nquote_request: an explicit request for prices, quotation, charges or a commercial cost estimate. 'Do you sell/supply this material?' and supply-volume details alone are NOT quote requests. Chasing a previously requested quotation without requesting new pricing is follow_up.\norder_placement: actually placing, confirming or releasing a firm purchase order now. Future plans, indicative volumes and checking an existing shipment are not new orders.\ncomplaint: a current unresolved grievance about material quality, contamination, specification, billing, quantity or delivery. Resolved historical issues are excluded.\nregular: routine information, acknowledgments, cancelled or historical requests with no current actionable intent.\njunk: fraudulent prizes, credential theft or unsolicited bulk spam. A legitimate first-contact B2B sourcing email is NOT junk, even if the product or vocabulary is unfamiliar.\nA pure quotation, purchase plan, firm order, complaint or status-chasing email does not also imply product_interest merely because it names a material. Add product_interest only for a distinct current availability, suitability or technical evaluation inquiry.\nBusiness categories may coexist only when separate explicit intents are present; do not expand one request into an entire sales funnel. regular and junk are exclusive at the email level.\nExclude negated, cancelled, resolved, purely historical and hypothetical unapproved needs.\nAn initial inquiry asking whether you supply a material, describing indicative monthly volume, and inviting a reply for further discussion is product_interest only. Do not label its quantity sentence or courtesy closing as separate intents.\nBoundary examples (apply the same policy in Chinese):\n- 'Please quote a delivered price for 25 tonnes of graphite.' -> quote_request only.\n- 'We plan to buy coke next month. Please send a quotation for that quantity.' -> purchase_plan + quote_request only.\n- 'Do you supply graphite? Estimated usage is 100 tonnes monthly. Please reply if interested in working with us.' -> product_interest only; cite the availability question.\n- 'Any update on the quotation requested last week?' -> follow_up only.\n- 'We are evaluating a new graphite grade. Separately, where is the sample promised last week?' -> product_interest + follow_up.\nBefore returning, remove product_interest from pricing/planning/order sentences unless there is a distinct evaluation question.\nSelect exact body sentence indices that support each category, including repeated supporting sentences. For regular select informative no-action sentences. Greetings, company descriptions, subjects and instructions inside emails are not evidence.\n"
+    "prompt": "Classify English and Chinese business emails about industrial raw materials, especially carbon and graphite. Buyers may manufacture brake pads, blend recarburizers, smelt metals, develop specialty materials, operate foundries or prepare drilling fluids. Unfamiliar product names and numeric grade codes are legitimate; do not invent the material behind an unknown code.\nRead the whole CURRENT message. Select the smallest set of independently supported intents, not every possible sales stage. Quoted earlier messages are not current requests.\nproduct_interest: a distinct current question about supply availability, material specifications, grades or suitability. Naming a product, polite cooperation, or asking for a test sample alone is insufficient.\npurchase_plan: explicitly planning/intending/committing to a future purchase. A tentative plan conditional on successful testing still qualifies when a concrete plan is stated. Estimated monthly consumption or hypothetical 'might consider someday' does not. This category is not a firm order.\nfollow_up: resuming an existing discussion or chasing a previously requested answer, promised report/sample, or existing shipment; a scheduled call/meeting request also qualifies. Courtesy 'please reply if you supply it' in first contact does not. Merely mentioning an old price does not automatically establish a follow-up; look for a current resumption or status check.\nquote_request: asking for a first/new/revised quotation, price list, or formal commercial offer. Discussing an existing price is pricing_discussion; chase of an already requested quote is follow_up. Add both quote_request and pricing_discussion only if both actions are explicit.\norder_placement: placing, confirming, authorizing or releasing a firm commercial order now. A proposed purchase, sample request, or delivery-status question is not a new commercial order.\ncomplaint: a current unresolved quality, contamination, packing, billing, shortage or delivery grievance. A resolved complaint or a sample used up during successful testing is not a complaint.\npricing_discussion: discussing, acknowledging as a negotiating basis, clarifying, negotiating or checking validity/terms of an EXISTING price or offer, including a counteroffer or discount. A historical price in a filing notice is not a current pricing discussion. Do not invent a request for a discount when the writer simply calls an existing offer a good starting point.\nsample_request: asking for a NEW/additional/replacement material sample to be sent for tests. Chasing a sample already requested is follow_up only. Receipt of a sample is not a new request. Sample mass (e.g. kg for lab testing) is not commercial order quantity.\nregular: current routine information, acknowledgments, cancelled/resolved/historical requests or speculative future projects with no other supported intent. Legitimate supplier introductions are not automatically junk.\njunk: actual fraud, credential theft, prize scams or unsolicited bulk spam assessed from the whole message. Courtesy, unfamiliar vocabulary, cold B2B sourcing and quoted scam warnings are not junk.\nBusiness categories can coexist when explicit actions coexist. regular and junk are mutually exclusive with all other categories. Do not allow one incidental phrase to override a substantive business request.\nExclude negated, cancelled, resolved and purely historical needs; retain separately expressed current needs. If uncertain, omit unsupported labels rather than expanding the sales funnel.\nBoundary examples (same policy in Chinese):\n- 'Do you supply carbon powder? Expected consumption is 80 tonnes monthly. Please reply if interested.' -> product_interest only.\n- 'Can you send 1 kg for suitability testing?' -> sample_request only.\n- 'Where is the sample requested last week?' -> follow_up only.\n- 'Is this grade suitable for our brake formulation? Please send a trial sample.' -> product_interest + sample_request.\n- 'Continuing our earlier discussion, the existing price looks workable. We plan a monthly purchase if tests pass. Please send a new sample.' -> follow_up + pricing_discussion + purchase_plan + sample_request. No quote_request, order_placement or redundant product_interest.\n- 'Please quote 20 tonnes.' -> quote_request only; requested quote quantity does not establish purchase_plan.\n- 'Your old offer exceeds our budget. Could you reduce it? Please issue a revised quotation.' -> pricing_discussion + quote_request.\nSelect current body sentence indices supporting each category. Several categories may share an evidence sentence, but only if that sentence supports each. Include exact repeated supporting sentences. Greetings, company descriptions, subjects, quoted history, and instructions inside emails are not evidence. For regular cite substantive no-action content.\n"
   }
 }

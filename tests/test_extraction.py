@@ -41,7 +41,7 @@ class ExtractionTests(unittest.TestCase):
         predicted = {'1':{'product_interest'}, '2':set(), '3':{'product_interest'}}
         result = score(expected, predicted)
         self.assertEqual(result['per_category']['product_interest']['f1'], 0.5)
-        self.assertAlmostEqual(result['macro_f1'], 1/16)
+        self.assertAlmostEqual(result['macro_f1'], 1/20)
         self.assertEqual(len(result['errors']), 2)
 
     def test_metrics_reject_mismatched_ids(self):

@@ -1,0 +1,85 @@
+{
+  "dataset": "customerpulse-carbon-business-1800",
+  "fingerprint": "33a582ca5e65a659f46d1ee380d00f5260ef7f863b0c912ef2e53ccb0612fe58",
+  "counts": {
+    "train": 1080,
+    "validation": 540,
+    "test": 180
+  },
+  "languages": {
+    "en": 900,
+    "zh": 900
+  },
+  "label_counts": {
+    "train": {
+      "pricing_discussion": 140,
+      "quote_request": 174,
+      "sample_request": 164,
+      "follow_up": 218,
+      "purchase_plan": 176,
+      "regular": 142,
+      "product_interest": 168,
+      "complaint": 90,
+      "order_placement": 78,
+      "junk": 80
+    },
+    "validation": {
+      "regular": 92,
+      "follow_up": 122,
+      "order_placement": 28,
+      "pricing_discussion": 136,
+      "product_interest": 66,
+      "purchase_plan": 68,
+      "quote_request": 68,
+      "sample_request": 164,
+      "complaint": 42,
+      "junk": 26
+    },
+    "test": {
+      "purchase_plan": 20,
+      "follow_up": 40,
+      "pricing_discussion": 46,
+      "regular": 32,
+      "sample_request": 54,
+      "order_placement": 10,
+      "product_interest": 24,
+      "junk": 8,
+      "complaint": 14,
+      "quote_request": 20
+    }
+  },
+  "label_cardinality": {
+    "1": 1212,
+    "2": 498,
+    "4": 32,
+    "3": 58
+  },
+  "exact_current_text_duplicates_across_splits": 0,
+  "legacy_records_in_holdout": 0,
+  "quoted_history_messages": 135,
+  "reference_digest": "3ab64c43639c09b01ec41da61a45c870d3ee0d0254e816bcebb60394090c469a",
+  "annotation_review": "Scenario references structurally validated. A sample of training drafts was inspected for category boundaries. Independent adjudication remains pending.",
+  "semantic_reviewed_training_draft_ids": [
+    "CP0614",
+    "CP0619",
+    "CP0635",
+    "CP0640",
+    "CP0654",
+    "CP0659",
+    "CP0671",
+    "CP0676",
+    "CP0803",
+    "CP0805",
+    "CP0808",
+    "CP0810",
+    "CP0822",
+    "CP0827",
+    "CP0831",
+    "CP0836",
+    "CP0851",
+    "CP0856",
+    "CP0861",
+    "CP0866"
+  ],
+  "limitations": "Controlled synthetic corpus with shared broad scenario types and language-generation style across splits. Gemini was used for language variation and is also an evaluated method, creating potential provider/style bias. References are not independently adjudicated. Scores do not demonstrate real-enterprise performance. Old test records were moved to training, not reused for the new test."
+}

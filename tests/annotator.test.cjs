@@ -21,8 +21,8 @@ function environment(saved, fail=false) {
 }
 function input(env,id,value){const el=env.d.getElementById(id);el.value=value;el.dispatchEvent(new env.dom.window.Event(id==='filter'||id==='active-category'?'change':'input',{bubbles:true}));}
 
-test('600 embedded emails, no remote scripts/styles/images or fetch dependencies',()=>{
-  assert.equal(corpus.emails.length,600); assert.equal(core.validate(blank(),corpus).size,600);
+test('1800 embedded emails, no remote scripts/styles/images or fetch dependencies',()=>{
+  assert.equal(corpus.emails.length,1800); assert.equal(core.validate(blank(),corpus).size,1800);
   assert(!/<(?:script|link|img)[^>]*(?:src|href)=/i.test(html));
   assert(!/\b(?:fetch|XMLHttpRequest|WebSocket)\s*\(/.test(html));
 });
@@ -30,12 +30,12 @@ test('multi-label sentence, required evidence, save and reload',()=>{
   const e=environment();
   e.click('label-product_interest');e.click('confirm-btn');
   assert.match(e.d.getElementById('notice').textContent,/evidence/);
-  const sentence=Array.from(e.d.querySelectorAll('.sentence')).find(b=>b.textContent.includes('interested'));
+  const sentence=e.d.querySelector('.sentence');
   sentence.click();input(e,'active-category','follow_up');
-  Array.from(e.d.querySelectorAll('.sentence')).find(b=>b.textContent.includes('interested')).click();
+  e.d.querySelector('.sentence').click();
   e.click('confirm-btn');const saved=e.read();
   assert.equal(saved.annotations[0].status,'complete');assert.equal(saved.annotations[0].evidence.length,2);
-  const restored=environment(JSON.stringify(saved));assert.match(restored.d.getElementById('progress-label').textContent,/1 \/ 600/);
+  const restored=environment(JSON.stringify(saved));assert.match(restored.d.getElementById('progress-label').textContent,/1 \/ 1800/);
   assert.deepEqual(restored.read(),saved);e.close();restored.close();
 });
 test('explicit negative differs from untouched; review needs notes; filtering and search',()=>{
@@ -52,6 +52,7 @@ test('export/import continues exactly and malformed import preserves data',async
   const e=environment();e.click('label-regular');e.d.querySelector('.sentence').click();e.click('confirm-btn');e.click('export-btn');
   const text=await new Promise((resolve,reject)=>{const r=new e.dom.window.FileReader();r.onload=()=>resolve(r.result);r.onerror=reject;r.readAsText(e.blob());});
   const exported=JSON.parse(text), other=environment();
+  assert.equal(exported.emails.length,1800); assert.equal(e.read().emails,undefined); core.validate(exported,corpus);
   const upload=async value=>{Object.defineProperty(other.d.getElementById('import-file'),'files',{configurable:true,value:[{text:async()=>value}]});other.d.getElementById('import-file').dispatchEvent(new other.dom.window.Event('change'));await new Promise(r=>setImmediate(r));};
   await upload(text); assert.deepEqual(other.read().annotations,exported.annotations);
   await upload('{broken');assert.match(other.d.getElementById('notice').textContent,/Import failed/);assert.deepEqual(other.read().annotations,exported.annotations);
@@ -61,12 +62,12 @@ test('import rejects version, duplicate IDs, changed original, incorrect Unicode
   for(const mutate of [d=>d.dataset.version='old',d=>d.emails[1]=d.emails[0],d=>d.annotations[1]=d.annotations[0],d=>d.emails[0].body+='!',d=>d.annotations[0].status='complete']){
     const d=blank();mutate(d);assert.throws(()=>core.validate(d,corpus));
   }
-  const d=blank(),i=6,s=corpus.segments[corpus.emails[i].email_id].find(s=>s.text.includes('✅'));
+  const d=blank(),i=corpus.emails.findIndex(e=>e.body.includes('✅')),s=corpus.segments[corpus.emails[i].email_id].find(s=>s.text.includes('✅'));
   Object.assign(d.annotations[i],{status:'complete',labels:['follow_up'],evidence:[{category:'follow_up',...s}]});
   core.validate(d,corpus);d.annotations[i].evidence[0].start++;assert.throws(()=>core.validate(d,corpus));
 });
 test('repeated sentences keep distinct offsets after emoji and newline',()=>{
-  const e=corpus.emails[5],spans=corpus.segments[e.email_id],s=spans.filter(s=>spans.filter(t=>t.text===s.text).length>1);
+  const e=corpus.emails.find(e=>{const s=corpus.segments[e.email_id];return new Set(s.map(v=>v.text)).size<s.length;}),spans=corpus.segments[e.email_id],s=spans.filter(s=>spans.filter(t=>t.text===s.text).length>1);
   assert.equal(s.length,2);assert.equal(s[0].text,s[1].text);assert.notEqual(s[0].start,s[1].start);
   for(const email of corpus.emails)for(const span of corpus.segments[email.email_id])assert.equal(Array.from(email.body).slice(span.start,span.end).join(''),span.text);
 });
@@ -79,4 +80,4 @@ test('corrupt saved JSON shows feedback and does not crash the tool',()=>{
   const e=environment('{broken');assert.match(e.d.getElementById('notice').textContent,/Cannot read local storage/);assert.equal(e.d.getElementById('email-id').textContent,'CP001');e.close();
 });
 
-test('eight labels and exclusive regular or junk dispositions',()=>{const e=environment();e.click('label-product_interest');e.d.querySelector('.sentence').click();e.click('label-junk');assert.deepEqual(e.read().annotations[0].labels,['junk']);assert.equal(e.read().annotations[0].evidence.length,0);e.click('label-complaint');assert.deepEqual(e.read().annotations[0].labels,['complaint']);assert.equal(core.categories.length,8);e.close();});
+test('ten labels and exclusive regular or junk dispositions',()=>{const e=environment();e.click('label-product_interest');e.d.querySelector('.sentence').click();e.click('label-junk');assert.deepEqual(e.read().annotations[0].labels,['junk']);assert.equal(e.read().annotations[0].evidence.length,0);e.click('label-complaint');assert.deepEqual(e.read().annotations[0].labels,['complaint']);assert.equal(core.categories.length,10);e.close();});

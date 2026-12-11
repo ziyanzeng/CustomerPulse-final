@@ -3,16 +3,16 @@
   const corpus = JSON.parse(document.getElementById('corpus').textContent);
   const {validate, categories} = AnnotationCore;
   const $ = id => document.getElementById(id);
-  const names = {product_interest:'Product interest', purchase_plan:'Purchase plan', follow_up:'Follow-up request', quote_request:'Quote request', order_placement:'Order placement', complaint:'Complaint', regular:'Regular', junk:'Junk'};
-  const hints = {product_interest:'Current interest in learning about or evaluating a product', purchase_plan:'Explicit future purchase intent', follow_up:'Request for a reply, update or demo; quoting or ordering alone is not follow-up', quote_request:'Request for pricing or a commercial offer', order_placement:'Firm order placed or authorized now', complaint:'Current unresolved product or service grievance', regular:'Routine correspondence with no other intent; exclusive', junk:'Unsolicited spam, prize scams or credential theft; exclusive'};
+  const names = {product_interest:'Product interest', purchase_plan:'Purchase plan', follow_up:'Follow-up request', quote_request:'Quote request', order_placement:'Order placement', complaint:'Complaint', pricing_discussion:'Pricing discussion', sample_request:'Sample request', regular:'Regular', junk:'Junk'};
+  const hints = {product_interest:'Current interest in learning about or evaluating a product', purchase_plan:'Explicit future purchase intent', follow_up:'Resume an existing discussion or chase an outstanding action; a first-contact courtesy reply is not follow-up', quote_request:'Request a first/new/revised quotation or price offer', pricing_discussion:'Discuss, negotiate or clarify an existing price or its terms', sample_request:'Request a new/additional/replacement sample; chasing an already requested sample is follow-up', order_placement:'Firm order placed or authorized now', complaint:'Current unresolved product or service grievance', regular:'Routine correspondence with no other intent; exclusive', junk:'Unsolicited spam, prize scams or credential theft; exclusive'};
   const stateNames = {unannotated:'Unannotated', draft:'Draft', review:'Needs review', complete:'Complete'};
-  const key = 'customerpulse-annotations-carbon-v4-' + corpus.dataset.fingerprint;
+  const key = 'customerpulse-annotations-business-v5-' + corpus.dataset.fingerprint;
   let doc = {schema_version:2, dataset:corpus.dataset, emails:corpus.emails, annotations:corpus.emails.map(e => ({email_id:e.email_id,status:'unannotated',labels:[],evidence:[],notes:'',no_need:false}))};
   let index = 0, dirtyWithoutBackup = false, storageOK = true;
   function notice(message) { $('notice').textContent = message; $('notice').hidden = !message; }
   try {
     const saved = localStorage.getItem(key);
-    if (saved) { const parsed = JSON.parse(saved); validate(parsed,corpus); doc = parsed; $('save-status').textContent = 'Restored progress from this browser'; }
+    if (saved) { const parsed = JSON.parse(saved); parsed.emails = parsed.emails || corpus.emails; validate(parsed,corpus); doc = parsed; $('save-status').textContent = 'Restored progress from this browser'; }
     else $('save-status').textContent = 'No changes yet. Edits are saved automatically.';
   } catch (err) { storageOK = false; notice('Cannot read local storage: ' + err.message + '. Continue annotating and use JSON backups.'); $('save-status').textContent = 'Local storage unavailable'; }
   let records = new Map(doc.annotations.map(r => [r.email_id,r]));
@@ -20,7 +20,7 @@
   const current = () => records.get(currentEmail().email_id);
   function save() {
     dirtyWithoutBackup = true;
-    try { localStorage.setItem(key,JSON.stringify(doc)); storageOK = true; $('save-status').textContent = 'Saved in this browser at ' + new Date().toLocaleTimeString(); }
+    try { localStorage.setItem(key,JSON.stringify({schema_version:doc.schema_version,dataset:doc.dataset,annotations:doc.annotations})); storageOK = true; $('save-status').textContent = 'Saved in this browser at ' + new Date().toLocaleTimeString(); }
     catch (err) { storageOK = false; $('save-status').textContent = 'Autosave failed. Export JSON.'; notice('Browser save failed: ' + err.message + '. Current edits remain on this page. Export a backup now.'); }
   }
   function selectCategory(row, cat) {

@@ -1,11 +1,11 @@
 # CustomerPulse
 
-CustomerPulse accepts English or Chinese carbon-material and graphite customer emails and returns eight intent categories with exact source evidence. Use the installable Python SDK or CLI in another system, or demonstrate the same engine in the two-page Streamlit workbench.
+CustomerPulse accepts English or Chinese carbon-material and graphite customer emails and returns ten intent categories with exact source evidence. Use the installable Python SDK or CLI in another system, or demonstrate the same engine in the two-page Streamlit workbench.
 
 - **Run on existing dataset:** compare Rules, TF-IDF and Gemini against reference annotations; inspect errors; tune each method; retain reproducible experiment history.
-- **Live Run:** enter an unseen email and run one method or all three methods with the saved configuration. Results show labels, evidence, explicit products, quantities and timing.
+- **Live Run:** enter an unseen email and run one method or all three methods with the saved configuration. Results show labels, evidence, explicit products, material/sample quantities, product codes, literal prices, trade terms and timing.
 
-The categories are `product_interest`, `purchase_plan`, `follow_up`, `quote_request`, `order_placement`, `complaint`, `regular` and `junk`. Business intents may coexist; `regular` and `junk` are exclusive dispositions. Customer and email IDs pass through unchanged. There are no automatic updates to business systems.
+The categories are `product_interest`, `purchase_plan`, `follow_up`, `quote_request`, `order_placement`, `complaint`, `pricing_discussion`, `sample_request`, `regular` and `junk`. Business intents may coexist; `regular` and `junk` are exclusive dispositions. Customer and email IDs pass through unchanged. There are no automatic updates to business systems.
 
 ## Install and launch
 
@@ -25,7 +25,7 @@ A minimal rules-only installation is `pip install .`. Optional extras are `[ml]`
 
 ## Demonstrate the workflow
 
-1. Open **Run on existing dataset**. The bundled experiments are available immediately. Choose **Entire dataset** and **Run all three methods** to rerun all 600 emails. The separate **Run Rules**, **Run TF-IDF classifier** and **Run Gemini** buttons execute just that method; the other result cards retain their saved outputs with configuration provenance. Saved matching Gemini responses may be reused; check **Make fresh Gemini API requests** to call the provider again.
+1. Open **Run on existing dataset**. The bundled experiments are available immediately. Choose **Entire dataset** and **Run all three methods** to rerun all 1,800 emails. The separate **Run Rules**, **Run TF-IDF classifier** and **Run Gemini** buttons execute just that method; the other result cards retain their saved outputs with configuration provenance. Saved matching Gemini responses may be reused; check **Make fresh Gemini API requests** to call the provider again.
 2. Compare precision, recall, micro/macro-F1, exact match and evidence agreement. Switch between English and Chinese, and inspect individual mistakes against the reference sentences.
 3. Open **Rules tuning** to edit intent/negation regular expressions and product aliases.
 4. Open **TF-IDF tuning** to change regularization or text features and retrain. Changing only thresholds reuses model scores. Inspect learned feature weights, or select category-specific thresholds on validation.
@@ -69,11 +69,11 @@ Every finding identifies its source email/customer and stores `body[start:end] =
 
 ## Data and scope
 
-The active corpus is **carbon-materials v4.0.1**: **600 synthetic emails, 300 English and 300 Chinese**, split into **360 train / 180 validation / 60 test**. Each of six industries has ten customer/scenario groups: six train, three validation and one test. Every group has five emails in each language. Customer groups and paired translations stay within one split.
+The active corpus is **carbon-business v5.0.0**: **1,800 synthetic emails, 900 English and 900 Chinese**, split into **1,080 train / 540 validation / 180 test**. Each of six industries has 300 emails. Customer groups and paired English/Chinese variants stay within one split. Previously inspected examples are confined to training; 100 legacy training slots were replaced with explicit intent-boundary contrasts.
 
 Industries: brake pads, recarburizer blending, metal smelting, specialty materials, drilling and foundries. Materials include flake graphite, synthetic graphite, graphite powder, graphitized petroleum coke, calcined petroleum coke and carbon additives. The active corpus contains no software-procurement messages. Previous-domain models and results are excluded from the current dashboard.
 
-Reference categories and exact evidence spans are assigned alongside the fictional scenarios; independent review is pending. The corpus is templated, so scores are controlled development evidence rather than demonstrated performance on real enterprise email. Earlier-domain scores are not comparable. Initial supplier inquiries remain product interest even when they state indicative volume and invite a reply; only explicit pricing, purchase commitment or an existing follow-up creates those additional categories.
+Reference categories and exact evidence spans are assigned alongside the fictional scenarios; independent review is pending. The corpus uses prescribed fictional scenarios and frozen language variations. Broad scenario patterns remain shared, and Gemini supplied language variation as well as being an evaluated method; this can favor its style. Scores are controlled development evidence, not demonstrated performance on real enterprise email. Earlier-domain scores are not comparable. Initial supplier inquiries remain product interest even when they state indicative volume and invite a reply; only explicit price actions, a purchase plan or an existing follow-up creates those additional categories. Asking for a new sample is distinct from chasing an existing sample. Discussing an existing offer differs from requesting a new quotation.
 
 `tools/annotator.html` is a standalone offline editor containing the full corpus with blank labels. It supports exact evidence selection, browser autosave and validated JSON import/export. Historical 30-message mechanics fixtures remain only under `tests/fixtures`; other datasets are absent from the active product.
 

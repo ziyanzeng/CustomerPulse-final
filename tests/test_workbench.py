@@ -35,12 +35,20 @@ class WorkbenchTests(unittest.TestCase):
 
     def test_split_language_and_reference_balance(self):
         w=self.workspace
-        self.assertEqual([len(w.select(s)) for s in ('train','validation','test')],[360,180,60])
+        self.assertEqual([len(w.select(s)) for s in ('train','validation','test')],[1080,540,180])
         for split in ('train','validation','test'):
             labels={c for e in w.select(split) for c in w.records[e.email_id]['labels']}
             self.assertEqual(labels,set(CATEGORIES))
         bodies=[{e.body for e in w.select(s)} for s in ('train','validation','test')]
         self.assertFalse(bodies[0]&bodies[1] or bodies[0]&bodies[2] or bodies[1]&bodies[2])
+
+    def test_changed_split_excludes_stale_experiment_history(self):
+        w=self.workspace
+        run=w.benchmark(self.settings,methods=('rules',))
+        self.assertTrue(w.history())
+        w.manifest['entries'][0]['split']='validation'
+        self.assertFalse(w.history())
+        self.assertFalse(w.leaderboard([run]))
 
     def test_threshold_rescore_reuses_scores_without_training(self):
         w=self.workspace
@@ -49,7 +57,7 @@ class WorkbenchTests(unittest.TestCase):
         modified['tfidf']['thresholds']={c:0.2 for c in CATEGORIES}
         with patch('customerpulse.workbench.train_model',side_effect=AssertionError('must not train')):
             after=w.benchmark(modified,methods=('tfidf',))
-        self.assertEqual(after['methods']['tfidf']['cache_hits'],180)
+        self.assertEqual(after['methods']['tfidf']['cache_hits'],540)
         self.assertEqual(baseline['methods']['tfidf']['probability_cache_key'],after['methods']['tfidf']['probability_cache_key'])
         self.assertNotEqual(baseline['configuration_digest'],after['configuration_digest'])
         self.assertEqual(w.model(self.settings)['threshold'],0.5)
@@ -88,7 +96,7 @@ class WorkbenchTests(unittest.TestCase):
             s=copy.deepcopy(s);s['gemini']['prompt']+='\nUse all explicit supporting sentences.'
             changed=w.benchmark(s,methods=('gemini',))
             self.assertGreater(call.call_count,calls)
-        self.assertEqual(cached['methods']['gemini']['cache_hits'],180)
+        self.assertEqual(cached['methods']['gemini']['cache_hits'],540)
         test=copy.deepcopy(first);test['split']='test'
         test['methods']['gemini']['metrics']={'test':first['methods']['gemini']['metrics']['validation']}
         self.assertEqual(w.leaderboard([test]),[])
@@ -130,10 +138,10 @@ class WorkbenchTests(unittest.TestCase):
         self.assertEqual(set(result['methods']),{'rules','tfidf'})
         self.assertEqual(result['method_sources']['rules']['run_id'],rules['run_id'])
         self.assertEqual(result['method_sources']['tfidf']['run_id'],tfidf['run_id'])
-        self.assertEqual(result['methods']['rules']['metrics']['validation']['email_count'],180)
+        self.assertEqual(result['methods']['rules']['metrics']['validation']['email_count'],540)
         self.assertEqual(set(w.latest_comparison('all')['methods']),{'rules'})
-        self.assertEqual(len(rules['methods']['rules']['completed_ids']),600)
-        self.assertEqual(len(result['methods']['rules']['completed_ids']),180)
+        self.assertEqual(len(rules['methods']['rules']['completed_ids']),1800)
+        self.assertEqual(len(result['methods']['rules']['completed_ids']),540)
 
     def test_methods_validation_and_no_unselected_provider_call(self):
         w=self.workspace

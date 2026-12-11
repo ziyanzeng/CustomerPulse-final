@@ -1,5 +1,5 @@
 """Public, UI-independent CustomerPulse interface."""
-__version__ = "2.1.0"
+__version__ = "3.0.0"
 
 from .sdk import Analyzer, AnalysisConfig, ModelError
 from .schemas import Email, Finding, CustomerSummary, CATEGORIES

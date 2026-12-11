@@ -48,7 +48,7 @@ class AppTests(unittest.TestCase):
     def test_tuning_pages_and_retrain_feedback(self):
         app=self.app()
         self.section(app,'TF-IDF tuning')
-        self.assertEqual(len(app.slider),8)
+        self.assertEqual(len(app.slider),10)
         next(n for n in app.number_input if n.label.startswith('C ·')).set_value(10.0)
         next(b for b in app.button if b.label=='Save parameters and retrain').click().run(timeout=30)
         self.assertFalse(app.exception)
@@ -96,3 +96,12 @@ class AppTests(unittest.TestCase):
             next(b for b in app.button if b.label=='Apply thresholds and rescore validation').click().run(timeout=30)
         self.assertFalse(app.exception)
         self.assertEqual([call.args[0] for call in run.call_args_list],['tfidf'])
+
+    def test_last_live_input_survives_visiting_tuning(self):
+        app=self.app();next(r for r in app.radio if r.label=='Workspace').set_value('Live Run').run()
+        app.text_area[0].set_value('Please send a new sample of graphite.')
+        next(b for b in app.button if b.label=='Run Rules').click().run(timeout=30)
+        next(r for r in app.radio if r.label=='Workspace').set_value('Run on existing dataset').run()
+        self.section(app,'TF-IDF tuning')
+        next(r for r in app.radio if r.label=='Workspace').set_value('Live Run').run()
+        self.assertEqual(app.text_area[0].value,'Please send a new sample of graphite.')

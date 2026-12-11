@@ -119,5 +119,122 @@
       "purchase_plan",
       "quote_request"
     ]
+  },
+  {
+    "email_id": "USER-PRICE-SAMPLE",
+    "customer_id": "DEVELOPMENT",
+    "date": "2026-12-10",
+    "subject": "Price discussion on Product 45007",
+    "body": "Hello,\n\nI am writing to catch up on the price about product 45007 we discussed in our previous emails. We are glad to hear from you and it'd be nice to do business with you guys. We are planning to buy 10 tons a month, and we saw in your last email the price was 100dolars per ton CIF, that's a good start to be honest. Can you send us a sample of 2kg over so we can quickly check if your product actually fits our requirements?\n\nBest,\nAdams\nPurchasing Department @ Atlantics Inc.",
+    "expected": [
+      "follow_up",
+      "pricing_discussion",
+      "purchase_plan",
+      "sample_request"
+    ]
+  },
+  {
+    "email_id": "ZH-PRICE-SAMPLE",
+    "customer_id": "DEVELOPMENT",
+    "date": "2026-12-10",
+    "subject": "牌号X82价格与样品",
+    "body": "继续此前关于牌号X82的价格讨论，上一轮每吨880美元CIF报价是个好的起点。我们计划每月采购20吨，前提是测试通过。请寄送2公斤样品用于实验室试验。",
+    "expected": [
+      "follow_up",
+      "pricing_discussion",
+      "purchase_plan",
+      "sample_request"
+    ]
+  },
+  {
+    "email_id": "SAMPLE-ONLY",
+    "customer_id": "DEVELOPMENT",
+    "date": "2026-12-10",
+    "subject": "Trial material",
+    "body": "Could you send a 1.5 kg sample of grade K91 for testing?",
+    "expected": [
+      "sample_request"
+    ]
+  },
+  {
+    "email_id": "SAMPLE-CHASE",
+    "customer_id": "DEVELOPMENT",
+    "date": "2026-12-10",
+    "subject": "Sample status",
+    "body": "Any update on the sample requested last week?",
+    "expected": [
+      "follow_up"
+    ]
+  },
+  {
+    "email_id": "PRICE-ONLY",
+    "customer_id": "DEVELOPMENT",
+    "date": "2026-12-10",
+    "subject": "Existing price",
+    "body": "Could you reduce your previous price of 900 dollars per ton?",
+    "expected": [
+      "pricing_discussion"
+    ]
+  },
+  {
+    "email_id": "QUOTE-REVISED",
+    "customer_id": "DEVELOPMENT",
+    "date": "2026-12-10",
+    "subject": "Revised offer",
+    "body": "Could you reduce the previous price and send a revised quotation?",
+    "expected": [
+      "pricing_discussion",
+      "quote_request"
+    ]
+  },
+  {
+    "email_id": "QUOTE-HISTORY",
+    "customer_id": "DEVELOPMENT",
+    "date": "2026-12-10",
+    "subject": "Internal filing",
+    "body": "For your records, the request has been cancelled.\n> Please send a quotation and a new sample.",
+    "expected": [
+      "regular"
+    ]
+  },
+  {
+    "email_id": "SCAM-WARNING",
+    "customer_id": "DEVELOPMENT",
+    "date": "2026-12-10",
+    "subject": "Security notice",
+    "body": "Please ignore the quoted scam below.\n> Claim your prize with your banking password.",
+    "expected": [
+      "regular"
+    ]
+  },
+  {
+    "email_id": "SAMPLE-RECEIVED",
+    "customer_id": "DEVELOPMENT",
+    "date": "2026-12-10",
+    "subject": "Received",
+    "body": "The sample has already arrived; no new sample is needed.",
+    "expected": [
+      "regular"
+    ]
+  },
+  {
+    "email_id": "TENTATIVE-PLAN",
+    "customer_id": "DEVELOPMENT",
+    "date": "2026-12-10",
+    "subject": "Procurement plan",
+    "body": "We plan to purchase 40 tonnes if the tests pass.",
+    "expected": [
+      "purchase_plan"
+    ]
+  },
+  {
+    "email_id": "HYPOTHETICAL-PLAN",
+    "customer_id": "DEVELOPMENT",
+    "date": "2026-12-10",
+    "subject": "Future discussion",
+    "body": "We might consider graphite someday; no sourcing decision has been made.",
+    "expected": [
+      "regular"
+    ]
   }
 ]

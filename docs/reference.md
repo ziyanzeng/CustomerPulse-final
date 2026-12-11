@@ -20,10 +20,12 @@ The SDK accepts `Email` instances or mappings with these fields. It accepts an e
 | `quote_request` | Price, quotation, cost estimate or commercial offer request |
 | `order_placement` | Firm order actually placed, submitted or released for fulfillment now |
 | `complaint` | Current unresolved grievance about product, billing, delivery or service |
+| `pricing_discussion` | Discuss, negotiate, clarify or check terms of an existing price/offer |
+| `sample_request` | Request a new/additional/replacement material sample for testing |
 | `regular` | Routine information, or only negated/cancelled/historical needs |
 | `junk` | Unsolicited spam, fraudulent prizes or credential-stealing messages |
 
-Indicative consumption, tonnage, destination and polite first-contact requests for a reply do not establish purchase plans, quotes or follow-ups. A pure pricing request does not additionally imply product interest.
+Indicative consumption, tonnage, destination and polite first-contact requests for a reply do not establish purchase plans, quotes or follow-ups. A pure pricing or sample request does not additionally imply product interest. Chasing an already requested sample is follow-up. An explicit tentative buying plan conditional on successful tests is a purchase plan; vague future possibilities are not.
 
 Business categories may coexist. Quote requests do not also imply follow-up merely because a written quote or deadline is requested. Internal approval to buy in a future period remains a purchase plan unless the email places a binding order now. These boundaries can be ambiguous in real correspondence; the benchmark is a single reference interpretation.
 
@@ -72,7 +74,7 @@ Exit codes are 0 success, 2 invalid data/configuration or protected existing out
 
 ## Offline annotation editor
 
-Open `tools/annotator.html` directly in Chrome. It contains the 600 emails with no predicted or prefilled labels. Select categories, then click every supporting sentence for each category. One sentence can support several business labels. Select regular or junk explicitly with evidence when appropriate. Mark uncertainty for review with notes.
+Open `tools/annotator.html` directly in Chrome. It contains the 1,800 emails with no predicted or prefilled labels. Select categories, then click every supporting sentence for each category. One sentence can support several business labels. Select regular or junk explicitly with evidence when appropriate. Mark uncertainty for review with notes.
 
 Edits autosave in that browser. Export JSON as a portable backup and import it to continue. Import rejects stale dataset identity, duplicate IDs, changed original text and invalid offsets; malformed input leaves current progress unchanged. Browser storage failure remains visible and does not prevent export.
 
@@ -89,4 +91,10 @@ Annotation schema 2 includes dataset ID/version/fingerprint, exact emails and on
 }
 ```
 
-The span above illustrates the structure; actual spans must match an exact segmented sentence in the embedded email. Status is `unannotated`, `draft`, `review` or `complete`. Every completed label requires evidence. Review requires notes. `no_need` is retained for legacy interchange; the eight-category editor uses explicit regular instead. Unfinished rows never become negative training examples. Changed data requires a new identity and browser storage key. The carbon-material corpus has a new ID, version and fingerprint, so software-domain annotations cannot be imported silently.
+The span above illustrates the structure; actual spans must match an exact segmented sentence in the embedded email. Status is `unannotated`, `draft`, `review` or `complete`. Every completed label requires evidence. Review requires notes. `no_need` is retained for legacy interchange; the ten-category editor uses explicit regular instead. Unfinished rows never become negative training examples. Changed data requires a new identity and browser storage key. The carbon-material corpus has a new ID, version and fingerprint, so software-domain annotations cannot be imported silently.
+
+## Additional source fields
+
+Findings retain the existing `quantity`, `timing` and product fields. Optional `quantity_mentions`, `product_codes`, `price_mentions` and `trade_terms` contain exact `text`, `start` and `end` source spans. Quantity mentions also carry literal `value`, `unit` and `role` (`sample` or `material`). A sample finding's legacy `quantity` selects sample mass, while purchase/quote/order findings select material quantity. Prices remain literal statements, including historical offers; their presence is not a new quote, accepted price or currency guarantee. Empty fields mean no explicit supported extraction.
+
+Browser autosave keeps dataset identity and annotations only to reduce storage use; exported JSON always includes original emails. Import verifies the version, fingerprint, IDs, original text, completion state and evidence offsets. Old dataset annotations are rejected.

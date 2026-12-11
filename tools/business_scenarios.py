@@ -1,0 +1,61 @@
+"""Intent-first fictional business scenarios. Labels precede language variation."""
+# Each block carries prescribed reference intents. Unlabelled background is not a
+# negative email; it is context inside a labelled business message.
+def block(labels, en, zh):
+    return {'labels': labels.split('+') if labels else [], 'en': en, 'zh': zh}
+
+SCENARIOS = [
+[block('product_interest','Ask whether the supplier sells {material} for {application}; this is a first contact.','首次联系，询问是否销售用于{application}的{material}。'),block('','Indicative consumption is {volume} tonnes per month, not a buying commitment. Invite a reply if they supply it.','预计月用量{volume}吨，尚非采购决定。如有供货能力请回信洽谈。')],
+[block('quote_request','Request a new written quote for {volume} tonnes of {material} delivered to {port}.','首次索要{volume}吨{material}运至{port}的书面报价。')],
+[block('pricing_discussion','Refer to the existing offer of {price} dollars per tonne CIF {port}; say it is a useful starting point and discuss whether freight is included. Do not request a new quotation.','讨论已有每吨{price}美元CIF {port}报价，认为可作为洽谈基础，并确认运费是否包含，不索要新报价单。')],
+[block('sample_request','Ask the supplier to send {sample} kg of {material} for a laboratory suitability check. No other inquiry or purchase commitment.','请供应商寄{sample}公斤{material}供实验室适用性测试，不另提选型问题或采购承诺。')],
+[block('follow_up','Catch up on the unanswered product-code {code} question discussed in previous emails; ask for an update.','跟进前几封邮件讨论但未答复的牌号{code}问题，请更新进度。')],
+[block('purchase_plan','State an explicit plan to buy {volume} tonnes of {material} every month starting next quarter; no order is being placed now.','明确计划从下季度开始每月采购{volume}吨{material}，本邮件尚未正式下单。')],
+[block('order_placement','Submit a firm signed order for {volume} tonnes of product {code} for fulfillment now.','现提交已签署的{volume}吨牌号{code}正式订单，要求履行交货。')],
+[block('complaint','Complain that delivered {material} has excess ash and a torn liner; the quality problem is unresolved.','投诉所交{material}灰分超标且内衬破裂，问题仍未解决。')],
+[block('regular','Acknowledge that the {material} sample arrived and file the delivery note; no further action, testing request or new sample request.','确认{material}样品已收到并存档签收单，无后续要求，也不索取新样品。')],
+[block('junk','A fraudulent prize message asks for an advance fee and banking password to unlock winnings; no genuine materials transaction.','诈骗中奖通知，要求先缴费并提供银行密码才可领奖，没有真实材料交易。')],
+[block('follow_up+pricing_discussion','Continue the price conversation about product {code} from earlier emails; the last offer was {price} dollars per tonne CIF and is a promising starting point.','继续此前邮件中牌号{code}的价格讨论，上一轮每吨{price}美元CIF报价可作为洽谈起点。'),block('purchase_plan','Express a plan to buy {volume} tons a month, subject to a successful material trial; this is tentative future intent, not a firm order.','表达每月计划采购{volume}吨的意向，仍需试验通过，属于暂定采购计划而非正式下单。'),block('sample_request','Ask for {sample} kg to be sent so the laboratory can check suitability.','请求寄送{sample}公斤，以便实验室检查适用性。')],
+[block('pricing_discussion','Counter the existing {price}-dollar-per-ton offer with a target of {target}; ask if a volume discount is possible, without requesting a new quote document.','针对已有每吨{price}美元报价提出{target}美元目标价，询问批量折扣，不另索报价文件。'),block('sample_request','Request a {sample} kg sample of grade {code} while the commercial discussion continues.','商务讨论继续期间，申请{sample}公斤牌号{code}样品。')],
+[block('follow_up','Chase the {material} sample already requested last week; ask when it will ship, not for an additional sample.','催促上周已申请的{material}样品，询问何时寄出，并非另要一份新样品。')],
+[block('sample_request','Request a replacement {sample} kg sample because the laboratory consumed the original one during successful testing; there is no complaint.','实验室已在顺利试验中用完上一份，请补寄{sample}公斤样品，不涉及投诉。')],
+[block('sample_request+complaint','Report that the previous sample bag of {material} was contaminated on arrival and request a clean replacement sample of {sample} kg.','反映上一份{material}样品到货时受污染，并要求补寄{sample}公斤干净样品。')],
+[block('product_interest','Ask which {material} particle-size grade suits {application} and request its technical sheet.','询问哪种{material}粒径牌号适合{application}，索取对应技术资料。'),block('sample_request','Also request {sample} kg of the recommended material for comparison tests.','另申请{sample}公斤推荐材料进行对比试验。')],
+[block('quote_request+sample_request','Ask for a first quotation for {volume} tonnes of grade {code} and ask to have a {sample} kg trial sample sent.','首次询问{volume}吨牌号{code}的报价，同时申请寄送{sample}公斤试验样品。')],
+[block('follow_up+pricing_discussion','Revisit the old offer for {material}; ask whether the stated price remains valid this month.','跟进{material}此前报价，询问本月价格是否仍有效。')],
+[block('pricing_discussion','Clarify whether the existing {price}-per-ton price covers packing, testing and freight; do not infer a new purchase.','核实已有每吨{price}报价是否包含包装、检测及运费，不表达新采购决定。')],
+[block('pricing_discussion+quote_request','Discuss reducing the previous price from {price} to {target}, then separately request an updated formal quotation reflecting the agreed scope.','讨论把旧价从{price}降至{target}，另请求按商定范围重新出具正式报价。')],
+[block('purchase_plan+sample_request','State a tentative plan to purchase {volume} tonnes of {material} next month if tests pass, and request {sample} kg for those tests.','表达测试通过后下月采购{volume}吨{material}的暂定计划，并申请{sample}公斤用于测试。')],
+[block('regular','Record that a future purchase of {material} was considered but cancelled; no request remains.','记录曾考虑后续采购{material}但已取消，当前无任何请求。')],
+[block('regular','Report that a former complaint about {material} was resolved and no replacement sample is required.','告知此前{material}投诉已解决，无需补寄样品。')],
+[block('regular','Mention that a speculative future project might use {material}; no decision, supplier question or action is requested.','仅提到将来假设项目可能使用{material}，尚无决定、不向供应商提问，也不要求行动。')],
+[block('follow_up','Ask for tracking information on an existing shipment of {material} against an earlier order.','询问既有{material}订单发货的物流进展。')],
+[block('order_placement+pricing_discussion','Place a firm order for {volume} tonnes of {material} now; separately confirm that the previously agreed {price} price and payment terms apply.','现正式下单{volume}吨{material}，另确认此前议定的{price}价格与付款条件适用。')],
+[block('complaint+follow_up','Complain about an unresolved delivery shortage of {material} and chase the corrective action promised during the earlier call.','投诉{material}交货短缺仍未解决，并追问上次通话承诺的整改进展。')],
+[block('product_interest+pricing_discussion+sample_request','Ask whether grade {code} fits {application}; discuss whether its existing {price} price includes bags; request {sample} kg for evaluation.','询问牌号{code}是否适合{application}，讨论已有{price}价格是否含包装，并申请{sample}公斤用于评估。')],
+[block('follow_up+sample_request','Follow up on the laboratory report promised earlier; separately request a new {sample} kg sample of a different {material} grade.','跟进此前承诺的实验室报告，另申请不同{material}牌号的新样品{sample}公斤。')],
+[block('quote_request+purchase_plan','An approved plan calls for buying {volume} tonnes of {material} next month; request a formal first price offer.','已有获批计划，下月采购{volume}吨{material}，请首次提供正式报价。')],
+[block('product_interest','Write as a legitimate unfamiliar customer asking if product {code} is available for {application}; use a friendly wish to do business, not spam.','以首次联系的真实采购方身份询问牌号{code}是否可用于{application}，友好表达合作意愿，并非垃圾推广。')],
+[block('regular','A legitimate supplier sends a brief introduction to its {material} range for information only, without asking the recipient to buy or reply. No fraudulent claim or bulk promotion.','正常供应商简单介绍{material}产品范围，仅供了解，不要求购买或回复，没有诈骗或群发营销。')],
+[block('junk','An unsolicited bulk scheme promises guaranteed overnight profits from graphite investments and requests an activation payment; no genuine material inquiry.','陌生群发计划承诺石墨投资一夜获得保本暴利，要求支付激活费，没有真实材料询盘。')],
+[block('regular','Forward a security warning asking colleagues to ignore a quoted prize scam; the current message is a legitimate internal notice with no business request.','转发安全提醒，要求同事忽略引用的中奖骗局；当前是正常内部通知，没有业务请求。')],
+[block('pricing_discussion','Say the supplier\'s previous offer is too high compared with another source and ask to discuss the price gap, without demanding a new quote.','表示供应商之前报价高于另一来源，希望讨论价差，不索要新的报价文件。')],
+[block('sample_request','Request {sample} kilograms of material identified only as product {code}; include delivery to the lab in {port} and no commercial order.','仅以产品编号{code}申请{sample}公斤样品，寄往{port}实验室，并非商业订单。')],
+[block('follow_up+purchase_plan','Chase the technical response from last week; in a separate clause state that the team plans to buy {volume} tonnes of {material} next quarter.','催问上周技术问题的答复，另明确表示团队计划下季度采购{volume}吨{material}。')],
+[block('product_interest+quote_request','Ask whether {material} meets the application\'s specification and separately request a quote for {volume} tonnes.','询问{material}是否符合应用规格，并另询{volume}吨的报价。')],
+[block('sample_request+pricing_discussion+follow_up','Resume the earlier price discussion about grade {code}, ask whether a discount can be applied to the existing {price} offer, and request a new {sample} kg sample.','继续此前牌号{code}的价格讨论，询问已有{price}报价能否打折，并申请一份新的{sample}公斤样品。')],
+[block('regular','Thank the supplier for a previous quotation and sample, both already received; say no reply, new quotation or additional sample is needed.','感谢此前报价和样品均已收到，明确无需回复、重新报价或另寄样品。')],
+]
+
+STYLES = [
+'Natural concise buyer email; use connected sentences, not a category checklist.',
+'Non-native business English when English: small harmless grammar errors or spacing variations; remain understandable. In Chinese use conversational purchasing language.',
+'Professional technical buyer; describe the reason for the requested action briefly.',
+'Friendly repeat customer; include a courtesy sentence about being glad to hear back. The courtesy is not an extra intent.',
+'Short mobile reply with fragments and an informal sign-off; retain all prescribed facts.',
+'Commercial purchasing manager; combine related facts in one long sentence where natural.',
+'Laboratory coordinator; keep sample quantities distinct from monthly purchasing quantities.',
+'Operations contact; write naturally with varied sentence order and no repeated standard opening.',
+'Use a short introduction and a compact list of requested actions only if there are multiple actions.',
+'Write as a returning correspondent with a brief acknowledgment and natural transitions, without inventing a past relationship when not specified.',
+]

@@ -48,6 +48,20 @@ class LLMTests(unittest.TestCase):
             with self.assertRaises(ValueError): LLMConfig(**value)
         LLMConfig(provider='openai-compatible', model='Qwen/local', base_url='http://127.0.0.1:8000/v1')
 
+    def test_invalid_batch_is_retried_in_smaller_strictly_validated_batches(self):
+        second=Email('mail-2','customer-2','2026-12-05','Notice','The material arrived.')
+        calls=[]
+        def complete(provider,payload):
+            calls.append(len(payload['emails']))
+            return json.dumps({'emails':[{'email_id':e['email_id'],'findings':[{
+                'sentence_index':99 if len(payload['emails'])>1 else 0,'categories':['regular']}]} for e in payload['emails']]}), {'input_tokens':1,'output_tokens':1}
+        engine=LLMEngine(LLMConfig(),load_rules())
+        with patch.object(RemoteProvider,'complete',complete):
+            result=engine.analyze([self.email,second])
+        self.assertEqual(calls,[2,1,1])
+        self.assertEqual({f.email_id for f in result},{'mail-1','mail-2'})
+        self.assertEqual(engine.last_run['validation_batch_retries'],1)
+
     def test_graph_filters_before_provider_and_retains_public_contract(self):
         with patch.object(RemoteProvider, 'complete', return_value=(json.dumps(self.response), {})) as call:
             engine = Analyzer(AnalysisConfig(method='llm'))

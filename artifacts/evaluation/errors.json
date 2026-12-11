@@ -1,1478 +1,2793 @@
 {
   "rules": [
     {
-      "email_id": "CP092",
-      "expected": [
-        "quote_request"
-      ],
-      "predicted": [
-        "regular"
-      ],
-      "subject": "synthetic graphite / Juniper Brake Pad Manufacturing",
-      "body": "Hello,\n\nI work in purchasing at Juniper Brake Pad Manufacturing. Our business is brake pad manufacturing.\nKindly furnish an itemized offer stating the selling price of synthetic graphite.\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
-      "gold_evidence": [
-        {
-          "category": "quote_request",
-          "text": "Kindly furnish an itemized offer stating the selling price of synthetic graphite.",
-          "start": 106,
-          "end": 187
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP092",
-          "customer_id": "ORG10",
-          "date": "2026-11-11",
-          "category": "regular",
-          "evidence": "Kindly furnish an itemized offer stating the selling price of synthetic graphite.",
-          "start": 106,
-          "end": 187,
-          "products": [
-            "Synthetic graphite"
-          ],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP093",
-      "expected": [
-        "purchase_plan"
-      ],
-      "predicted": [
-        "regular"
-      ],
-      "subject": "石墨粉 / 材料业务组10",
-      "body": "您好，\n\n我是材料业务组10的采购联系人，我们从事刹车片制造。\n我们已预留预算，拟于今年稍后购入150吨石墨粉。\n内部记录涉及密封包装及批次追溯。\n\n此致\n材料采购组",
-      "gold_evidence": [
-        {
-          "category": "purchase_plan",
-          "text": "我们已预留预算，拟于今年稍后购入150吨石墨粉。",
-          "start": 32,
-          "end": 56
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP093",
-          "customer_id": "ORG10",
-          "date": "2026-11-12",
-          "category": "regular",
-          "evidence": "我是材料业务组10的采购联系人，我们从事刹车片制造。",
-          "start": 5,
-          "end": 31,
-          "products": [],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP098",
-      "expected": [
-        "purchase_plan",
-        "quote_request"
-      ],
-      "predicted": [
-        "regular"
-      ],
-      "subject": "synthetic graphite / Juniper Brake Pad Manufacturing",
-      "body": "Hello,\n\nI work in purchasing at Juniper Brake Pad Manufacturing. Our business is brake pad manufacturing.\nWe have earmarked a budget for acquiring 100 tonnes of synthetic graphite later this year.\nKindly furnish an itemized offer stating the selling price of synthetic graphite.\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
-      "gold_evidence": [
-        {
-          "category": "purchase_plan",
-          "text": "We have earmarked a budget for acquiring 100 tonnes of synthetic graphite later this year.",
-          "start": 106,
-          "end": 196
-        },
-        {
-          "category": "quote_request",
-          "text": "Kindly furnish an itemized offer stating the selling price of synthetic graphite.",
-          "start": 197,
-          "end": 278
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP098",
-          "customer_id": "ORG10",
-          "date": "2026-11-17",
-          "category": "regular",
-          "evidence": "We have earmarked a budget for acquiring 100 tonnes of synthetic graphite later this year.",
-          "start": 106,
-          "end": 196,
-          "products": [
-            "Synthetic graphite"
-          ],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP191",
-      "expected": [
-        "product_interest"
-      ],
-      "predicted": [
-        "regular"
-      ],
-      "subject": "calcined petroleum coke / Juniper Recarburizer Blending",
-      "body": "Hello,\n\nI work in purchasing at Juniper Recarburizer Blending. Our business is recarburizer blending.\nBefore qualifying a new source, we want to establish whether you can provide calcined petroleum coke.\nWe need roughly 25 tons per month, shipped to Rotterdam, on a three-month basis.\nIf you supply this material and are interested in doing business with us, please reply so we can discuss the details.\n\nBest regards,\nMaterials purchasing team",
-      "gold_evidence": [
-        {
-          "category": "product_interest",
-          "text": "Before qualifying a new source, we want to establish whether you can provide calcined petroleum coke.",
-          "start": 102,
-          "end": 203
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP191",
-          "customer_id": "ORG20",
-          "date": "2026-11-20",
-          "category": "regular",
-          "evidence": "Before qualifying a new source, we want to establish whether you can provide calcined petroleum coke.",
-          "start": 102,
-          "end": 203,
-          "products": [
-            "Calcined petroleum coke"
-          ],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP192",
-      "expected": [
-        "quote_request"
-      ],
-      "predicted": [
-        "regular"
-      ],
-      "subject": "增碳剂 / 材料业务组20",
-      "body": "您好，\n\n我是材料业务组20的采购联系人，我们从事增碳剂加工。\n现询40吨增碳剂的最优到货价格。\n内部记录涉及密封包装及批次追溯。\n\n此致\n材料采购组",
-      "gold_evidence": [
-        {
-          "category": "quote_request",
-          "text": "现询40吨增碳剂的最优到货价格。",
-          "start": 32,
-          "end": 48
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP192",
-          "customer_id": "ORG20",
-          "date": "2026-11-21",
-          "category": "regular",
-          "evidence": "我是材料业务组20的采购联系人，我们从事增碳剂加工。",
-          "start": 5,
-          "end": 31,
-          "products": [
-            "Carbon additive"
-          ],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP193",
-      "expected": [
-        "purchase_plan"
-      ],
-      "predicted": [
-        "product_interest"
-      ],
-      "subject": "graphitized petroleum coke / Juniper Recarburizer Blending",
-      "body": "Hello,\n\nI work in purchasing at Juniper Recarburizer Blending. Our business is recarburizer blending.\nThe approved next-quarter sourcing plan calls for a purchase of 65 tonnes of graphitized petroleum coke.\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
-      "gold_evidence": [
-        {
-          "category": "purchase_plan",
-          "text": "The approved next-quarter sourcing plan calls for a purchase of 65 tonnes of graphitized petroleum coke.",
-          "start": 102,
-          "end": 206
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP193",
-          "customer_id": "ORG20",
-          "date": "2026-11-22",
-          "category": "product_interest",
-          "evidence": "The approved next-quarter sourcing plan calls for a purchase of 65 tonnes of graphitized petroleum coke.",
-          "start": 102,
-          "end": 206,
-          "products": [
-            "Graphitized petroleum coke"
-          ],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP196",
-      "expected": [
-        "follow_up"
-      ],
-      "predicted": [
-        "regular"
-      ],
-      "subject": "石墨化石油焦 / 材料业务组20",
-      "body": "您好，\n\n我是材料业务组20的采购联系人，我们从事增碳剂加工。\n我们希望收到本月早些时候发送的石墨化石油焦问题的回复。\n内部记录涉及密封包装及批次追溯。\n\n此致\n材料采购组",
-      "gold_evidence": [
-        {
-          "category": "follow_up",
-          "text": "我们希望收到本月早些时候发送的石墨化石油焦问题的回复。",
-          "start": 32,
-          "end": 59
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP196",
-          "customer_id": "ORG20",
-          "date": "2026-11-25",
-          "category": "regular",
-          "evidence": "我们希望收到本月早些时候发送的石墨化石油焦问题的回复。",
-          "start": 32,
-          "end": 59,
-          "products": [
-            "Graphitized petroleum coke"
-          ],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP197",
+      "email_id": "CP0776",
       "expected": [
         "follow_up",
-        "product_interest"
-      ],
-      "predicted": [
-        "regular"
-      ],
-      "subject": "calcined petroleum coke / Juniper Recarburizer Blending",
-      "body": "Hello,\n\nI work in purchasing at Juniper Recarburizer Blending. Our business is recarburizer blending.\nBefore qualifying a new source, we want to establish whether you can provide calcined petroleum coke.\nWe would appreciate a response to the calcined petroleum coke query sent earlier this month.\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
-      "gold_evidence": [
-        {
-          "category": "product_interest",
-          "text": "Before qualifying a new source, we want to establish whether you can provide calcined petroleum coke.",
-          "start": 102,
-          "end": 203
-        },
-        {
-          "category": "follow_up",
-          "text": "We would appreciate a response to the calcined petroleum coke query sent earlier this month.",
-          "start": 204,
-          "end": 296
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP197",
-          "customer_id": "ORG20",
-          "date": "2026-11-26",
-          "category": "regular",
-          "evidence": "Before qualifying a new source, we want to establish whether you can provide calcined petroleum coke.",
-          "start": 102,
-          "end": 203,
-          "products": [
-            "Calcined petroleum coke"
-          ],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP198",
-      "expected": [
-        "purchase_plan",
-        "quote_request"
+        "purchase_plan"
       ],
       "predicted": [
         "purchase_plan"
       ],
-      "subject": "增碳剂 / 材料业务组20",
-      "body": "您好，\n\n我是材料业务组20的采购联系人，我们从事增碳剂加工。\n获批的下季度采购计划明确安排购入40吨增碳剂。\n现询40吨增碳剂的最优到货价格。\n内部记录涉及密封包装及批次追溯。\n\n此致\n材料采购组",
-      "gold_evidence": [
-        {
-          "category": "purchase_plan",
-          "text": "获批的下季度采购计划明确安排购入40吨增碳剂。",
-          "start": 32,
-          "end": 55
-        },
-        {
-          "category": "quote_request",
-          "text": "现询40吨增碳剂的最优到货价格。",
-          "start": 56,
-          "end": 72
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP198",
-          "customer_id": "ORG20",
-          "date": "2026-11-27",
-          "category": "purchase_plan",
-          "evidence": "获批的下季度采购计划明确安排购入40吨增碳剂。",
-          "start": 32,
-          "end": 55,
-          "products": [
-            "Carbon additive"
-          ],
-          "quantity": "40 吨",
-          "timing": "下季度"
-        }
-      ]
-    },
-    {
-      "email_id": "CP291",
-      "expected": [
-        "product_interest"
-      ],
-      "predicted": [
-        "regular"
-      ],
-      "subject": "人造石墨 / 材料业务组30",
-      "body": "您好，\n\n我是材料业务组30的采购联系人，我们从事金属冶炼。\n此前尚未合作，请问贵方人造石墨是否适合炉内碳含量调整？\n我们的预计用量约为每月150吨，运至青岛，按三个月周期测算。\n如果贵司供应这种材料且有意合作，请回复本邮件，我们可以进一步讨论细节。\n\n此致\n材料采购组",
-      "gold_evidence": [
-        {
-          "category": "product_interest",
-          "text": "此前尚未合作，请问贵方人造石墨是否适合炉内碳含量调整？",
-          "start": 31,
-          "end": 58
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP291",
-          "customer_id": "ORG30",
-          "date": "2026-11-02",
-          "category": "regular",
-          "evidence": "如果贵司供应这种材料且有意合作，请回复本邮件，我们可以进一步讨论细节。",
-          "start": 90,
-          "end": 125,
-          "products": [],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP293",
-      "expected": [
-        "purchase_plan"
-      ],
-      "predicted": [
-        "regular"
-      ],
-      "subject": "增碳剂 / 材料业务组30",
-      "body": "您好，\n\n我是材料业务组30的采购联系人，我们从事金属冶炼。\n我们已确定后续采购25吨增碳剂，正式订单另行发送。\n内部记录涉及密封包装及批次追溯。\n\n此致\n材料采购组",
-      "gold_evidence": [
-        {
-          "category": "purchase_plan",
-          "text": "我们已确定后续采购25吨增碳剂，正式订单另行发送。",
-          "start": 31,
-          "end": 56
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP293",
-          "customer_id": "ORG30",
-          "date": "2026-11-04",
-          "category": "regular",
-          "evidence": "我是材料业务组30的采购联系人，我们从事金属冶炼。",
-          "start": 5,
-          "end": 30,
-          "products": [],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP297",
-      "expected": [
-        "follow_up",
-        "product_interest"
-      ],
-      "predicted": [
-        "follow_up"
-      ],
-      "subject": "人造石墨 / 材料业务组30",
-      "body": "您好，\n\n我是材料业务组30的采购联系人，我们从事金属冶炼。\n此前尚未合作，请问贵方人造石墨是否适合炉内碳含量调整？\n此前沟通约定的人造石墨样品寄送是否已有进展？\n内部记录涉及密封包装及批次追溯。\n\n此致\n材料采购组",
-      "gold_evidence": [
-        {
-          "category": "product_interest",
-          "text": "此前尚未合作，请问贵方人造石墨是否适合炉内碳含量调整？",
-          "start": 31,
-          "end": 58
-        },
-        {
-          "category": "follow_up",
-          "text": "此前沟通约定的人造石墨样品寄送是否已有进展？",
-          "start": 59,
-          "end": 81
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP297",
-          "customer_id": "ORG30",
-          "date": "2026-11-08",
-          "category": "follow_up",
-          "evidence": "此前沟通约定的人造石墨样品寄送是否已有进展？",
-          "start": 59,
-          "end": 81,
-          "products": [
-            "Synthetic graphite"
-          ],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP298",
-      "expected": [
-        "purchase_plan",
-        "quote_request"
-      ],
-      "predicted": [
-        "quote_request"
-      ],
-      "subject": "graphitized petroleum coke / Juniper Metal Smelting",
-      "body": "Hello,\n\nI work in purchasing at Juniper Metal Smelting. Our business is metal smelting.\nWe have settled on a future procurement of 12 tonnes of graphitized petroleum coke; the formal order is still to follow.\nWould you calculate a commercial cost estimate for 12 tonnes of graphitized petroleum coke?\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
-      "gold_evidence": [
-        {
-          "category": "purchase_plan",
-          "text": "We have settled on a future procurement of 12 tonnes of graphitized petroleum coke; the formal order is still to follow.",
-          "start": 88,
-          "end": 208
-        },
-        {
-          "category": "quote_request",
-          "text": "Would you calculate a commercial cost estimate for 12 tonnes of graphitized petroleum coke?",
-          "start": 209,
-          "end": 300
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP298",
-          "customer_id": "ORG30",
-          "date": "2026-11-09",
-          "category": "quote_request",
-          "evidence": "Would you calculate a commercial cost estimate for 12 tonnes of graphitized petroleum coke?",
-          "start": 209,
-          "end": 300,
-          "products": [
-            "Graphitized petroleum coke"
-          ],
-          "quantity": "12 tonnes",
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP393",
-      "expected": [
-        "purchase_plan"
-      ],
-      "predicted": [
-        "regular"
-      ],
-      "subject": "synthetic graphite / Juniper Specialty Materials Development",
-      "body": "Hello,\n\nI work in purchasing at Juniper Specialty Materials Development. Our business is specialty materials development.\nWe have earmarked a budget for acquiring 150 tonnes of synthetic graphite later this year.\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
-      "gold_evidence": [
-        {
-          "category": "purchase_plan",
-          "text": "We have earmarked a budget for acquiring 150 tonnes of synthetic graphite later this year.",
-          "start": 122,
-          "end": 212
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP393",
-          "customer_id": "ORG40",
-          "date": "2026-11-14",
-          "category": "regular",
-          "evidence": "We have earmarked a budget for acquiring 150 tonnes of synthetic graphite later this year.",
-          "start": 122,
-          "end": 212,
-          "products": [
-            "Synthetic graphite"
-          ],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP398",
-      "expected": [
-        "purchase_plan",
-        "quote_request"
-      ],
-      "predicted": [
-        "quote_request"
-      ],
-      "subject": "鳞片石墨 / 材料业务组40",
-      "body": "您好，\n\n我是材料业务组40的采购联系人，我们从事特种材料研发。\n我们已预留预算，拟于今年稍后购入100吨鳞片石墨。\n敬请提供列明鳞片石墨销售价格的分项报价单。\n内部记录涉及密封包装及批次追溯。\n\n此致\n材料采购组",
-      "gold_evidence": [
-        {
-          "category": "purchase_plan",
-          "text": "我们已预留预算，拟于今年稍后购入100吨鳞片石墨。",
-          "start": 33,
-          "end": 58
-        },
-        {
-          "category": "quote_request",
-          "text": "敬请提供列明鳞片石墨销售价格的分项报价单。",
-          "start": 59,
-          "end": 80
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP398",
-          "customer_id": "ORG40",
-          "date": "2026-11-19",
-          "category": "quote_request",
-          "evidence": "敬请提供列明鳞片石墨销售价格的分项报价单。",
-          "start": 59,
-          "end": 80,
-          "products": [
-            "Flake graphite"
-          ],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP496",
-      "expected": [
-        "follow_up"
-      ],
-      "predicted": [
-        "regular"
-      ],
-      "subject": "graphite powder / Juniper Drilling Fluid Preparation",
-      "body": "Hello,\n\nI work in purchasing at Juniper Drilling Fluid Preparation. Our business is drilling fluid preparation.\nWe would appreciate a response to the graphite powder query sent earlier this month.\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
+      "subject": "石墨粉技术答复催问及下季度采购计划",
+      "body": "请问上周的技术问题有答复了吗，另外我们团队计划在下季度采购120吨石墨粉。\n\n材料业务组 BIZ018",
       "gold_evidence": [
         {
           "category": "follow_up",
-          "text": "We would appreciate a response to the graphite powder query sent earlier this month.",
-          "start": 112,
-          "end": 196
+          "text": "请问上周的技术问题有答复了吗，另外我们团队计划在下季度采购120吨石墨粉。",
+          "start": 0,
+          "end": 37
+        },
+        {
+          "category": "purchase_plan",
+          "text": "请问上周的技术问题有答复了吗，另外我们团队计划在下季度采购120吨石墨粉。",
+          "start": 0,
+          "end": 37
         }
       ],
       "predicted_evidence": [
         {
-          "email_id": "CP496",
-          "customer_id": "ORG50",
-          "date": "2026-11-27",
-          "category": "regular",
-          "evidence": "We would appreciate a response to the graphite powder query sent earlier this month.",
-          "start": 112,
-          "end": 196,
+          "email_id": "CP0776",
+          "customer_id": "BIZ018",
+          "date": "2026-11-23",
+          "category": "purchase_plan",
+          "evidence": "请问上周的技术问题有答复了吗，另外我们团队计划在下季度采购120吨石墨粉。",
+          "start": 0,
+          "end": 37,
           "products": [
             "Graphite powder"
           ],
-          "quantity": null,
-          "timing": null
+          "quantity": "120 吨",
+          "timing": "下季度",
+          "quantity_mentions": [
+            {
+              "text": "120吨",
+              "value": "120",
+              "unit": "吨",
+              "role": "material",
+              "start": 29,
+              "end": 33
+            }
+          ],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
         }
       ]
     },
     {
-      "email_id": "CP497",
+      "email_id": "CP0781",
       "expected": [
-        "follow_up",
-        "product_interest"
+        "pricing_discussion",
+        "product_interest",
+        "sample_request"
       ],
       "predicted": [
-        "product_interest"
+        "pricing_discussion",
+        "sample_request"
       ],
-      "subject": "鳞片石墨 / 材料业务组50",
-      "body": "您好，\n\n我是材料业务组50的采购联系人，我们从事钻井液配制。\n在新供应商准入前，我们想先确认贵司是否能提供鳞片石墨。\n我们希望收到本月早些时候发送的鳞片石墨问题的回复。\n内部记录涉及密封包装及批次追溯。\n\n此致\n材料采购组",
+      "subject": "Grade 56306 & 1258",
+      "body": "Hello,\n\nDoes grade 56306 fit friction formulations, and does the existing 1258 price include bags; Pls send 0.5 kg for evaluation; Thx, Mark.\n\nRegards,\nMaterials team BIZ019",
       "gold_evidence": [
         {
           "category": "product_interest",
-          "text": "在新供应商准入前，我们想先确认贵司是否能提供鳞片石墨。",
-          "start": 32,
-          "end": 59
+          "text": "Does grade 56306 fit friction formulations, and does the existing 1258 price include bags; Pls send 0.5 kg for evaluation; Thx, Mark.",
+          "start": 8,
+          "end": 141
         },
         {
-          "category": "follow_up",
-          "text": "我们希望收到本月早些时候发送的鳞片石墨问题的回复。",
-          "start": 60,
-          "end": 85
+          "category": "pricing_discussion",
+          "text": "Does grade 56306 fit friction formulations, and does the existing 1258 price include bags; Pls send 0.5 kg for evaluation; Thx, Mark.",
+          "start": 8,
+          "end": 141
+        },
+        {
+          "category": "sample_request",
+          "text": "Does grade 56306 fit friction formulations, and does the existing 1258 price include bags; Pls send 0.5 kg for evaluation; Thx, Mark.",
+          "start": 8,
+          "end": 141
         }
       ],
       "predicted_evidence": [
         {
-          "email_id": "CP497",
-          "customer_id": "ORG50",
-          "date": "2026-11-28",
-          "category": "product_interest",
-          "evidence": "在新供应商准入前，我们想先确认贵司是否能提供鳞片石墨。",
-          "start": 32,
-          "end": 59,
+          "email_id": "CP0781",
+          "customer_id": "BIZ019",
+          "date": "2026-11-19",
+          "category": "pricing_discussion",
+          "evidence": "Does grade 56306 fit friction formulations, and does the existing 1258 price include bags; Pls send 0.5 kg for evaluation; Thx, Mark.",
+          "start": 8,
+          "end": 141,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "0.5 kg",
+              "value": "0.5",
+              "unit": "kg",
+              "role": "material",
+              "start": 108,
+              "end": 114
+            }
+          ],
+          "product_codes": [
+            {
+              "text": "grade 56306",
+              "start": 13,
+              "end": 24
+            }
+          ],
+          "price_mentions": [],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP0781",
+          "customer_id": "BIZ019",
+          "date": "2026-11-19",
+          "category": "sample_request",
+          "evidence": "Does grade 56306 fit friction formulations, and does the existing 1258 price include bags; Pls send 0.5 kg for evaluation; Thx, Mark.",
+          "start": 8,
+          "end": 141,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "0.5 kg",
+              "value": "0.5",
+              "unit": "kg",
+              "role": "material",
+              "start": 108,
+              "end": 114
+            }
+          ],
+          "product_codes": [
+            {
+              "text": "grade 56306",
+              "start": 13,
+              "end": 24
+            }
+          ],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP0784",
+      "expected": [
+        "regular"
+      ],
+      "predicted": [
+        "sample_request"
+      ],
+      "subject": "Delivery note filed",
+      "body": "The flake graphite sample arrived safely today, and we have gone ahead and filed the delivery note; No further action, testing request, or new sample request is needed right now.\n\nRegards,\nMaterials team BIZ019",
+      "gold_evidence": [
+        {
+          "category": "regular",
+          "text": "The flake graphite sample arrived safely today, and we have gone ahead and filed the delivery note; No further action, testing request, or new sample request is needed right now.",
+          "start": 0,
+          "end": 178
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP0784",
+          "customer_id": "BIZ019",
+          "date": "2026-11-22",
+          "category": "sample_request",
+          "evidence": "The flake graphite sample arrived safely today, and we have gone ahead and filed the delivery note; No further action, testing request, or new sample request is needed right now.",
+          "start": 0,
+          "end": 178,
           "products": [
             "Flake graphite"
           ],
           "quantity": null,
-          "timing": null
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
         }
       ]
     },
     {
-      "email_id": "CP498",
+      "email_id": "CP0800",
       "expected": [
-        "purchase_plan",
-        "quote_request"
-      ],
-      "predicted": [
-        "product_interest",
-        "quote_request"
-      ],
-      "subject": "synthetic graphite / Juniper Drilling Fluid Preparation",
-      "body": "Hello,\n\nI work in purchasing at Juniper Drilling Fluid Preparation. Our business is drilling fluid preparation.\nThe approved next-quarter sourcing plan calls for a purchase of 40 tonnes of synthetic graphite.\nWe request your best delivered pricing on a 40 tonne consignment of synthetic graphite.\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
-      "gold_evidence": [
-        {
-          "category": "purchase_plan",
-          "text": "The approved next-quarter sourcing plan calls for a purchase of 40 tonnes of synthetic graphite.",
-          "start": 112,
-          "end": 208
-        },
-        {
-          "category": "quote_request",
-          "text": "We request your best delivered pricing on a 40 tonne consignment of synthetic graphite.",
-          "start": 209,
-          "end": 296
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP498",
-          "customer_id": "ORG50",
-          "date": "2026-11-01",
-          "category": "product_interest",
-          "evidence": "The approved next-quarter sourcing plan calls for a purchase of 40 tonnes of synthetic graphite.",
-          "start": 112,
-          "end": 208,
-          "products": [
-            "Synthetic graphite"
-          ],
-          "quantity": null,
-          "timing": null
-        },
-        {
-          "email_id": "CP498",
-          "customer_id": "ORG50",
-          "date": "2026-11-01",
-          "category": "quote_request",
-          "evidence": "We request your best delivered pricing on a 40 tonne consignment of synthetic graphite.",
-          "start": 209,
-          "end": 296,
-          "products": [
-            "Synthetic graphite"
-          ],
-          "quantity": "40 tonne",
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP591",
-      "expected": [
-        "product_interest"
-      ],
-      "predicted": [
         "regular"
       ],
-      "subject": "calcined petroleum coke / Juniper Iron Foundry Operations",
-      "body": "Hello,\n\nI work in purchasing at Juniper Iron Foundry Operations. Our business is iron foundry operations.\nWe have not worked together before; could your calcined petroleum coke be a fit for cast iron production?\nWe need roughly 150 tons per month, shipped to Busan, on a three-month basis.\nIf you supply this material and are interested in doing business with us, please reply so we can discuss the details.\n\nBest regards,\nMaterials purchasing team",
+      "predicted": [
+        "follow_up"
+      ],
+      "subject": "安全提醒：关于近期虚假中奖信息",
+      "body": "请各位同事忽略此前引用的中奖骗局，当前仅为正常的内部安全通知，没有涉及任何业务请求。\n\n材料业务组 BIZ020\n\n> 恭喜中奖，请提供银行密码领取奖金。",
       "gold_evidence": [
         {
-          "category": "product_interest",
-          "text": "We have not worked together before; could your calcined petroleum coke be a fit for cast iron production?",
-          "start": 106,
-          "end": 211
+          "category": "regular",
+          "text": "请各位同事忽略此前引用的中奖骗局，当前仅为正常的内部安全通知，没有涉及任何业务请求。",
+          "start": 0,
+          "end": 42
         }
       ],
       "predicted_evidence": [
         {
-          "email_id": "CP591",
-          "customer_id": "ORG60",
-          "date": "2026-11-04",
-          "category": "regular",
-          "evidence": "If you supply this material and are interested in doing business with us, please reply so we can discuss the details.",
-          "start": 290,
-          "end": 407,
+          "email_id": "CP0800",
+          "customer_id": "BIZ020",
+          "date": "2026-11-01",
+          "category": "follow_up",
+          "evidence": "请各位同事忽略此前引用的中奖骗局，当前仅为正常的内部安全通知，没有涉及任何业务请求。",
+          "start": 0,
+          "end": 42,
           "products": [],
           "quantity": null,
-          "timing": null
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
         }
       ]
     },
     {
-      "email_id": "CP592",
+      "email_id": "CP0971",
       "expected": [
-        "quote_request"
-      ],
-      "predicted": [
         "regular"
       ],
-      "subject": "增碳剂 / 材料业务组60",
-      "body": "您好，\n\n我是材料业务组60的采购联系人，我们从事铸造生产。\n可否测算12吨增碳剂的商务价格方案？\n内部记录涉及密封包装及批次追溯。\n\n此致\n材料采购组",
+      "predicted": [
+        "sample_request"
+      ],
+      "subject": "Calcined petroleum coke sample",
+      "body": "The calcined petroleum coke sample arrived today and I have filed the delivery note; There is no need for further action, testing, or a new sample.\n\nRegards,\nMaterials team BIZ038",
       "gold_evidence": [
         {
-          "category": "quote_request",
-          "text": "可否测算12吨增碳剂的商务价格方案？",
-          "start": 31,
-          "end": 49
+          "category": "regular",
+          "text": "The calcined petroleum coke sample arrived today and I have filed the delivery note; There is no need for further action, testing, or a new sample.",
+          "start": 0,
+          "end": 147
         }
       ],
       "predicted_evidence": [
         {
-          "email_id": "CP592",
-          "customer_id": "ORG60",
-          "date": "2026-11-05",
+          "email_id": "CP0971",
+          "customer_id": "BIZ038",
+          "date": "2026-11-10",
+          "category": "sample_request",
+          "evidence": "The calcined petroleum coke sample arrived today and I have filed the delivery note; There is no need for further action, testing, or a new sample.",
+          "start": 0,
+          "end": 147,
+          "products": [
+            "Calcined petroleum coke"
+          ],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP0975",
+      "expected": [
+        "regular"
+      ],
+      "predicted": [
+        "sample_request"
+      ],
+      "subject": "Sample receipt - carbon additive",
+      "body": "Please be advised that the carbon additive sample arrived safely this morning and we have duly filed the delivery note, requiring no further action, testing requests, or new samples at this time.\n\nRegards,\nMaterials team BIZ038\n\n> Earlier message: Please send a quote and a sample.",
+      "gold_evidence": [
+        {
           "category": "regular",
-          "evidence": "我是材料业务组60的采购联系人，我们从事铸造生产。",
-          "start": 5,
-          "end": 30,
+          "text": "Please be advised that the carbon additive sample arrived safely this morning and we have duly filed the delivery note, requiring no further action, testing requests, or new samples at this time.",
+          "start": 0,
+          "end": 195
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP0975",
+          "customer_id": "BIZ038",
+          "date": "2026-11-14",
+          "category": "sample_request",
+          "evidence": "Please be advised that the carbon additive sample arrived safely this morning and we have duly filed the delivery note, requiring no further action, testing requests, or new samples at this time.",
+          "start": 0,
+          "end": 195,
+          "products": [
+            "Carbon additive"
+          ],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP0978",
+      "expected": [
+        "sample_request"
+      ],
+      "predicted": [
+        "complaint",
+        "sample_request"
+      ],
+      "subject": "增碳剂样品补寄",
+      "body": "由于实验室已在顺利试验中用完上一份，请帮忙补寄2公斤样品；此请求不涉及任何质量投诉。\n\n材料业务组 BIZ038",
+      "gold_evidence": [
+        {
+          "category": "sample_request",
+          "text": "由于实验室已在顺利试验中用完上一份，请帮忙补寄2公斤样品；此请求不涉及任何质量投诉。",
+          "start": 0,
+          "end": 42
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP0978",
+          "customer_id": "BIZ038",
+          "date": "2026-11-17",
+          "category": "complaint",
+          "evidence": "由于实验室已在顺利试验中用完上一份，请帮忙补寄2公斤样品；此请求不涉及任何质量投诉。",
+          "start": 0,
+          "end": 42,
           "products": [],
           "quantity": null,
-          "timing": null
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "2公斤",
+              "value": "2",
+              "unit": "公斤",
+              "role": "sample",
+              "start": 23,
+              "end": 26
+            }
+          ],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP0978",
+          "customer_id": "BIZ038",
+          "date": "2026-11-17",
+          "category": "sample_request",
+          "evidence": "由于实验室已在顺利试验中用完上一份，请帮忙补寄2公斤样品；此请求不涉及任何质量投诉。",
+          "start": 0,
+          "end": 42,
+          "products": [],
+          "quantity": "2 公斤",
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "2公斤",
+              "value": "2",
+              "unit": "公斤",
+              "role": "sample",
+              "start": 23,
+              "end": 26
+            }
+          ],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
         }
       ]
     },
     {
-      "email_id": "CP593",
+      "email_id": "CP0981",
       "expected": [
-        "purchase_plan"
+        "complaint",
+        "sample_request"
       ],
       "predicted": [
-        "regular"
+        "complaint"
       ],
-      "subject": "graphitized petroleum coke / Juniper Iron Foundry Operations",
-      "body": "Hello,\n\nI work in purchasing at Juniper Iron Foundry Operations. Our business is iron foundry operations.\nWe have settled on a future procurement of 25 tonnes of graphitized petroleum coke; the formal order is still to follow.\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
+      "subject": "Sample issue",
+      "body": "Hello,\n\nThat last bag of carbon additive was contaminated right when it arrived; Need a clean replacement sample of 0.5 kg ASAP, thx.\n\nRegards,\nMaterials team BIZ039",
       "gold_evidence": [
         {
-          "category": "purchase_plan",
-          "text": "We have settled on a future procurement of 25 tonnes of graphitized petroleum coke; the formal order is still to follow.",
-          "start": 106,
-          "end": 226
+          "category": "sample_request",
+          "text": "That last bag of carbon additive was contaminated right when it arrived; Need a clean replacement sample of 0.5 kg ASAP, thx.",
+          "start": 8,
+          "end": 133
+        },
+        {
+          "category": "complaint",
+          "text": "That last bag of carbon additive was contaminated right when it arrived; Need a clean replacement sample of 0.5 kg ASAP, thx.",
+          "start": 8,
+          "end": 133
         }
       ],
       "predicted_evidence": [
         {
-          "email_id": "CP593",
-          "customer_id": "ORG60",
-          "date": "2026-11-06",
+          "email_id": "CP0981",
+          "customer_id": "BIZ039",
+          "date": "2026-11-11",
+          "category": "complaint",
+          "evidence": "That last bag of carbon additive was contaminated right when it arrived; Need a clean replacement sample of 0.5 kg ASAP, thx.",
+          "start": 8,
+          "end": 133,
+          "products": [
+            "Carbon additive"
+          ],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "0.5 kg",
+              "value": "0.5",
+              "unit": "kg",
+              "role": "sample",
+              "start": 116,
+              "end": 122
+            }
+          ],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP0983",
+      "expected": [
+        "regular"
+      ],
+      "predicted": [
+        "quote_request"
+      ],
+      "subject": "Previous quote and sample",
+      "body": "Thanks for the previous quotation and sample which we have both already received, and please note no reply, new quotation or additional sample is needed.\n\nRegards,\nMaterials team BIZ039",
+      "gold_evidence": [
+        {
           "category": "regular",
-          "evidence": "We have settled on a future procurement of 25 tonnes of graphitized petroleum coke; the formal order is still to follow.",
-          "start": 106,
-          "end": 226,
+          "text": "Thanks for the previous quotation and sample which we have both already received, and please note no reply, new quotation or additional sample is needed.",
+          "start": 0,
+          "end": 153
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP0983",
+          "customer_id": "BIZ039",
+          "date": "2026-11-13",
+          "category": "quote_request",
+          "evidence": "Thanks for the previous quotation and sample which we have both already received, and please note no reply, new quotation or additional sample is needed.",
+          "start": 0,
+          "end": 153,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP0984",
+      "expected": [
+        "pricing_discussion",
+        "sample_request"
+      ],
+      "predicted": [
+        "pricing_discussion",
+        "quote_request",
+        "sample_request"
+      ],
+      "subject": "Pricing and grade 56649",
+      "body": "Regarding your current 1029-dollar-per-ton offer, our target is 929, though I wanted to ask if a volume discount is possible without needing a new quote document.\nPlease also send over a 3 kg sample of grade 56649 while we keep working through the commercial discussion.\n\nRegards,\nMaterials team BIZ039",
+      "gold_evidence": [
+        {
+          "category": "pricing_discussion",
+          "text": "Regarding your current 1029-dollar-per-ton offer, our target is 929, though I wanted to ask if a volume discount is possible without needing a new quote document.",
+          "start": 0,
+          "end": 162
+        },
+        {
+          "category": "sample_request",
+          "text": "Please also send over a 3 kg sample of grade 56649 while we keep working through the commercial discussion.",
+          "start": 163,
+          "end": 270
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP0984",
+          "customer_id": "BIZ039",
+          "date": "2026-11-14",
+          "category": "quote_request",
+          "evidence": "Regarding your current 1029-dollar-per-ton offer, our target is 929, though I wanted to ask if a volume discount is possible without needing a new quote document.",
+          "start": 0,
+          "end": 162,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP0984",
+          "customer_id": "BIZ039",
+          "date": "2026-11-14",
+          "category": "pricing_discussion",
+          "evidence": "Regarding your current 1029-dollar-per-ton offer, our target is 929, though I wanted to ask if a volume discount is possible without needing a new quote document.",
+          "start": 0,
+          "end": 162,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP0984",
+          "customer_id": "BIZ039",
+          "date": "2026-11-14",
+          "category": "sample_request",
+          "evidence": "Please also send over a 3 kg sample of grade 56649 while we keep working through the commercial discussion.",
+          "start": 163,
+          "end": 270,
+          "products": [],
+          "quantity": "3 kg",
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "3 kg",
+              "value": "3",
+              "unit": "kg",
+              "role": "sample",
+              "start": 187,
+              "end": 191
+            }
+          ],
+          "product_codes": [
+            {
+              "text": "grade 56649",
+              "start": 202,
+              "end": 213
+            }
+          ],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP0986",
+      "expected": [
+        "complaint",
+        "sample_request"
+      ],
+      "predicted": [
+        "regular"
+      ],
+      "subject": "墘砳剂样吁问题",
+      "body": "上一份墘砳剂样吁到货时发现受氖了，请帮忙补寄0.5公斤干净的样吁。\n\n材料业务组 BIZ039\n\n> 旧邮件：请提供报价并寄送样品。",
+      "gold_evidence": [
+        {
+          "category": "sample_request",
+          "text": "上一份墘砳剂样吁到货时发现受氖了，请帮忙补寄0.5公斤干净的样吁。",
+          "start": 0,
+          "end": 33
+        },
+        {
+          "category": "complaint",
+          "text": "上一份墘砳剂样吁到货时发现受氖了，请帮忙补寄0.5公斤干净的样吁。",
+          "start": 0,
+          "end": 33
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP0986",
+          "customer_id": "BIZ039",
+          "date": "2026-11-16",
+          "category": "regular",
+          "evidence": "上一份墘砳剂样吁到货时发现受氖了，请帮忙补寄0.5公斤干净的样吁。",
+          "start": 0,
+          "end": 33,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "0.5公斤",
+              "value": "0.5",
+              "unit": "公斤",
+              "role": "material",
+              "start": 22,
+              "end": 27
+            }
+          ],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP0987",
+      "expected": [
+        "follow_up",
+        "sample_request"
+      ],
+      "predicted": [
+        "follow_up"
+      ],
+      "subject": "实验室报告与新样吁申请",
+      "body": "我们来跟进此前承诺的实验室报告，并想申请一份1公斤的不同石墨化石油焦牌号的新样吁。\n\n材料业务组 BIZ039",
+      "gold_evidence": [
+        {
+          "category": "follow_up",
+          "text": "我们来跟进此前承诺的实验室报告，并想申请一份1公斤的不同石墨化石油焦牌号的新样吁。",
+          "start": 0,
+          "end": 41
+        },
+        {
+          "category": "sample_request",
+          "text": "我们来跟进此前承诺的实验室报告，并想申请一份1公斤的不同石墨化石油焦牌号的新样吁。",
+          "start": 0,
+          "end": 41
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP0987",
+          "customer_id": "BIZ039",
+          "date": "2026-11-17",
+          "category": "follow_up",
+          "evidence": "我们来跟进此前承诺的实验室报告，并想申请一份1公斤的不同石墨化石油焦牌号的新样吁。",
+          "start": 0,
+          "end": 41,
           "products": [
             "Graphitized petroleum coke"
           ],
           "quantity": null,
-          "timing": null
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "1公斤",
+              "value": "1",
+              "unit": "公斤",
+              "role": "sample",
+              "start": 22,
+              "end": 25
+            }
+          ],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
         }
       ]
     },
     {
-      "email_id": "CP595",
+      "email_id": "CP0989",
       "expected": [
-        "complaint"
+        "pricing_discussion",
+        "sample_request"
       ],
       "predicted": [
-        "regular"
+        "pricing_discussion"
       ],
-      "subject": "carbon additive / Juniper Iron Foundry Operations",
-      "body": "Hello,\n\nI work in purchasing at Juniper Iron Foundry Operations. Our business is iron foundry operations.\nThe unresolved discrepancy in the carbon additive invoice has exhausted our patience.\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
+      "subject": "报价与56649样吁",
+      "body": "您好，\n\n针对您们现有每咒1029美元的报价，我们的目标价是929，同时想者询下批量折扣，本轮不需单独索取新的报价文件。\n在商务讨论继续进行的期间，请帮忙安排3公斤牌号56649的样吁。\n\n材料业务组 BIZ039",
       "gold_evidence": [
         {
+          "category": "pricing_discussion",
+          "text": "针对您们现有每咒1029美元的报价，我们的目标价是929，同时想者询下批量折扣，本轮不需单独索取新的报价文件。",
+          "start": 5,
+          "end": 60
+        },
+        {
+          "category": "sample_request",
+          "text": "在商务讨论继续进行的期间，请帮忙安排3公斤牌号56649的样吁。",
+          "start": 61,
+          "end": 93
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP0989",
+          "customer_id": "BIZ039",
+          "date": "2026-11-19",
+          "category": "pricing_discussion",
+          "evidence": "针对您们现有每咒1029美元的报价，我们的目标价是929，同时想者询下批量折扣，本轮不需单独索取新的报价文件。",
+          "start": 5,
+          "end": 60,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [
+            {
+              "text": "1029美元",
+              "start": 13,
+              "end": 19
+            }
+          ],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP0994",
+      "expected": [
+        "product_interest",
+        "sample_request"
+      ],
+      "predicted": [
+        "product_interest"
+      ],
+      "subject": "Particle-size grades for carbon additive blends",
+      "body": "Could you let me know which graphitized petroleum coke particle-size grade suits carbon additive blends and send over its technical sheet?\nI would also like to request 3 kg of the recommended material for our upcoming comparison tests.\n\nRegards,\nMaterials team BIZ040",
+      "gold_evidence": [
+        {
+          "category": "product_interest",
+          "text": "Could you let me know which graphitized petroleum coke particle-size grade suits carbon additive blends and send over its technical sheet?",
+          "start": 0,
+          "end": 138
+        },
+        {
+          "category": "sample_request",
+          "text": "I would also like to request 3 kg of the recommended material for our upcoming comparison tests.",
+          "start": 139,
+          "end": 235
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP0994",
+          "customer_id": "BIZ040",
+          "date": "2026-11-15",
+          "category": "product_interest",
+          "evidence": "Could you let me know which graphitized petroleum coke particle-size grade suits carbon additive blends and send over its technical sheet?",
+          "start": 0,
+          "end": 138,
+          "products": [
+            "Graphitized petroleum coke",
+            "Carbon additive"
+          ],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP0996",
+      "expected": [
+        "regular"
+      ],
+      "predicted": [
+        "complaint"
+      ],
+      "subject": "石墨化石油焦投诉结案",
+      "body": "此前关于石墨化石油焦的质量投诉已经妥善解决，因此我们不需要补寄样品。\n\n材料业务组 BIZ040",
+      "gold_evidence": [
+        {
+          "category": "regular",
+          "text": "此前关于石墨化石油焦的质量投诉已经妥善解决，因此我们不需要补寄样品。",
+          "start": 0,
+          "end": 34
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP0996",
+          "customer_id": "BIZ040",
+          "date": "2026-11-17",
           "category": "complaint",
-          "text": "The unresolved discrepancy in the carbon additive invoice has exhausted our patience.",
-          "start": 106,
+          "evidence": "此前关于石墨化石油焦的质量投诉已经妥善解决，因此我们不需要补寄样品。",
+          "start": 0,
+          "end": 34,
+          "products": [
+            "Graphitized petroleum coke"
+          ],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP0999",
+      "expected": [
+        "product_interest",
+        "sample_request"
+      ],
+      "predicted": [
+        "product_interest"
+      ],
+      "subject": "石墨化石油焦粒径咨询及样品申请",
+      "body": "请问哪种石墨化石油焦粒径牌号更适合我们的增碳剂配料，并请一并提供对应的技术资料。\n另外想申请3公斤您推荐的材料来做对比试验。\n\n材料业务组 BIZ040",
+      "gold_evidence": [
+        {
+          "category": "product_interest",
+          "text": "请问哪种石墨化石油焦粒径牌号更适合我们的增碳剂配料，并请一并提供对应的技术资料。",
+          "start": 0,
+          "end": 40
+        },
+        {
+          "category": "sample_request",
+          "text": "另外想申请3公斤您推荐的材料来做对比试验。",
+          "start": 41,
+          "end": 62
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP0999",
+          "customer_id": "BIZ040",
+          "date": "2026-11-20",
+          "category": "product_interest",
+          "evidence": "请问哪种石墨化石油焦粒径牌号更适合我们的增碳剂配料，并请一并提供对应的技术资料。",
+          "start": 0,
+          "end": 40,
+          "products": [
+            "Graphitized petroleum coke",
+            "Carbon additive"
+          ],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP1175",
+      "expected": [
+        "sample_request"
+      ],
+      "predicted": [
+        "product_interest",
+        "sample_request"
+      ],
+      "subject": "Carbon additive sample for lab test",
+      "body": "As we evaluate potential materials, please send 5 kg of carbon additive to our facility for a laboratory suitability check, with no other inquiry or purchase commitment implied at this stage.\n\nRegards,\nMaterials team BIZ058",
+      "gold_evidence": [
+        {
+          "category": "sample_request",
+          "text": "As we evaluate potential materials, please send 5 kg of carbon additive to our facility for a laboratory suitability check, with no other inquiry or purchase commitment implied at this stage.",
+          "start": 0,
           "end": 191
         }
       ],
       "predicted_evidence": [
         {
-          "email_id": "CP595",
-          "customer_id": "ORG60",
-          "date": "2026-11-08",
-          "category": "regular",
-          "evidence": "The unresolved discrepancy in the carbon additive invoice has exhausted our patience.",
-          "start": 106,
+          "email_id": "CP1175",
+          "customer_id": "BIZ058",
+          "date": "2026-11-06",
+          "category": "product_interest",
+          "evidence": "As we evaluate potential materials, please send 5 kg of carbon additive to our facility for a laboratory suitability check, with no other inquiry or purchase commitment implied at this stage.",
+          "start": 0,
           "end": 191,
           "products": [
             "Carbon additive"
           ],
           "quantity": null,
-          "timing": null
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "5 kg",
+              "value": "5",
+              "unit": "kg",
+              "role": "material",
+              "start": 48,
+              "end": 52
+            }
+          ],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP1175",
+          "customer_id": "BIZ058",
+          "date": "2026-11-06",
+          "category": "sample_request",
+          "evidence": "As we evaluate potential materials, please send 5 kg of carbon additive to our facility for a laboratory suitability check, with no other inquiry or purchase commitment implied at this stage.",
+          "start": 0,
+          "end": 191,
+          "products": [
+            "Carbon additive"
+          ],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "5 kg",
+              "value": "5",
+              "unit": "kg",
+              "role": "material",
+              "start": 48,
+              "end": 52
+            }
+          ],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
         }
       ]
     },
     {
-      "email_id": "CP597",
+      "email_id": "CP1177",
       "expected": [
-        "follow_up",
-        "product_interest"
+        "pricing_discussion"
       ],
       "predicted": [
-        "follow_up"
+        "pricing_discussion",
+        "purchase_plan",
+        "quote_request"
       ],
-      "subject": "calcined petroleum coke / Juniper Iron Foundry Operations",
-      "body": "Hello,\n\nI work in purchasing at Juniper Iron Foundry Operations. Our business is iron foundry operations.\nWe have not worked together before; could your calcined petroleum coke be a fit for cast iron production?\nHas the agreed calcined petroleum coke sample shipment moved forward since our previous exchange?\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
+      "subject": "报价明细确认",
+      "body": "您好，\n\n我们需要核实已有每吨1584报价是否包含包装、检测及运费，此询问不表达新采购决定。\n\n材料业务组 BIZ058",
       "gold_evidence": [
         {
-          "category": "product_interest",
-          "text": "We have not worked together before; could your calcined petroleum coke be a fit for cast iron production?",
-          "start": 106,
-          "end": 211
-        },
-        {
-          "category": "follow_up",
-          "text": "Has the agreed calcined petroleum coke sample shipment moved forward since our previous exchange?",
-          "start": 212,
-          "end": 309
+          "category": "pricing_discussion",
+          "text": "我们需要核实已有每吨1584报价是否包含包装、检测及运费，此询问不表达新采购决定。",
+          "start": 5,
+          "end": 46
         }
       ],
       "predicted_evidence": [
         {
-          "email_id": "CP597",
-          "customer_id": "ORG60",
-          "date": "2026-11-10",
-          "category": "follow_up",
-          "evidence": "Has the agreed calcined petroleum coke sample shipment moved forward since our previous exchange?",
-          "start": 212,
-          "end": 309,
-          "products": [
-            "Calcined petroleum coke"
-          ],
+          "email_id": "CP1177",
+          "customer_id": "BIZ058",
+          "date": "2026-11-08",
+          "category": "purchase_plan",
+          "evidence": "我们需要核实已有每吨1584报价是否包含包装、检测及运费，此询问不表达新采购决定。",
+          "start": 5,
+          "end": 46,
+          "products": [],
           "quantity": null,
-          "timing": null
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP1177",
+          "customer_id": "BIZ058",
+          "date": "2026-11-08",
+          "category": "quote_request",
+          "evidence": "我们需要核实已有每吨1584报价是否包含包装、检测及运费，此询问不表达新采购决定。",
+          "start": 5,
+          "end": 46,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP1177",
+          "customer_id": "BIZ058",
+          "date": "2026-11-08",
+          "category": "pricing_discussion",
+          "evidence": "我们需要核实已有每吨1584报价是否包含包装、检测及运费，此询问不表达新采购决定。",
+          "start": 5,
+          "end": 46,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
         }
       ]
     },
     {
-      "email_id": "CP598",
+      "email_id": "CP1184",
       "expected": [
+        "follow_up",
+        "pricing_discussion",
         "purchase_plan",
-        "quote_request"
+        "sample_request"
+      ],
+      "predicted": [
+        "pricing_discussion",
+        "purchase_plan",
+        "sample_request"
+      ],
+      "subject": "Pricing and trial for product 56989",
+      "body": "Picking up our price conversation on product 56989, that last offer of 749 dollars per tonne CIF looks like a promising starting point.\nWe plan to buy 15 tons a month eventually, though this tentative future intent depends entirely on a successful material trial.\nCould you please send 3 kg over so our laboratory can check its suitability?\n\nRegards,\nMaterials team BIZ059\n\n> Earlier message: Please send a quote and a sample.",
+      "gold_evidence": [
+        {
+          "category": "follow_up",
+          "text": "Picking up our price conversation on product 56989, that last offer of 749 dollars per tonne CIF looks like a promising starting point.",
+          "start": 0,
+          "end": 135
+        },
+        {
+          "category": "pricing_discussion",
+          "text": "Picking up our price conversation on product 56989, that last offer of 749 dollars per tonne CIF looks like a promising starting point.",
+          "start": 0,
+          "end": 135
+        },
+        {
+          "category": "purchase_plan",
+          "text": "We plan to buy 15 tons a month eventually, though this tentative future intent depends entirely on a successful material trial.",
+          "start": 136,
+          "end": 263
+        },
+        {
+          "category": "sample_request",
+          "text": "Could you please send 3 kg over so our laboratory can check its suitability?",
+          "start": 264,
+          "end": 340
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP1184",
+          "customer_id": "BIZ059",
+          "date": "2026-11-06",
+          "category": "pricing_discussion",
+          "evidence": "Picking up our price conversation on product 56989, that last offer of 749 dollars per tonne CIF looks like a promising starting point.",
+          "start": 0,
+          "end": 135,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [
+            {
+              "text": "product 56989",
+              "start": 37,
+              "end": 50
+            }
+          ],
+          "price_mentions": [
+            {
+              "text": "749 dollars per tonne",
+              "start": 71,
+              "end": 92
+            }
+          ],
+          "trade_terms": [
+            {
+              "text": "CIF",
+              "start": 93,
+              "end": 96
+            }
+          ]
+        },
+        {
+          "email_id": "CP1184",
+          "customer_id": "BIZ059",
+          "date": "2026-11-06",
+          "category": "purchase_plan",
+          "evidence": "We plan to buy 15 tons a month eventually, though this tentative future intent depends entirely on a successful material trial.",
+          "start": 136,
+          "end": 263,
+          "products": [],
+          "quantity": "15 tons",
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "15 tons",
+              "value": "15",
+              "unit": "tons",
+              "role": "material",
+              "start": 151,
+              "end": 158
+            }
+          ],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP1184",
+          "customer_id": "BIZ059",
+          "date": "2026-11-06",
+          "category": "sample_request",
+          "evidence": "Could you please send 3 kg over so our laboratory can check its suitability?",
+          "start": 264,
+          "end": 340,
+          "products": [],
+          "quantity": "3 kg",
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "3 kg",
+              "value": "3",
+              "unit": "kg",
+              "role": "sample",
+              "start": 286,
+              "end": 290
+            }
+          ],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP1192",
+      "expected": [
+        "pricing_discussion",
+        "product_interest",
+        "sample_request"
+      ],
+      "predicted": [
+        "sample_request"
+      ],
+      "subject": "Grade 57004 and pricing",
+      "body": "Could you let me know if grade 57004 fits our furnace carbon adjustment, and whether your 746 price includes bags; Please send 1 kg for evaluation.\n\nRegards,\nMaterials team BIZ060",
+      "gold_evidence": [
+        {
+          "category": "product_interest",
+          "text": "Could you let me know if grade 57004 fits our furnace carbon adjustment, and whether your 746 price includes bags; Please send 1 kg for evaluation.",
+          "start": 0,
+          "end": 147
+        },
+        {
+          "category": "pricing_discussion",
+          "text": "Could you let me know if grade 57004 fits our furnace carbon adjustment, and whether your 746 price includes bags; Please send 1 kg for evaluation.",
+          "start": 0,
+          "end": 147
+        },
+        {
+          "category": "sample_request",
+          "text": "Could you let me know if grade 57004 fits our furnace carbon adjustment, and whether your 746 price includes bags; Please send 1 kg for evaluation.",
+          "start": 0,
+          "end": 147
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP1192",
+          "customer_id": "BIZ060",
+          "date": "2026-11-05",
+          "category": "sample_request",
+          "evidence": "Could you let me know if grade 57004 fits our furnace carbon adjustment, and whether your 746 price includes bags; Please send 1 kg for evaluation.",
+          "start": 0,
+          "end": 147,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "1 kg",
+              "value": "1",
+              "unit": "kg",
+              "role": "material",
+              "start": 127,
+              "end": 131
+            }
+          ],
+          "product_codes": [
+            {
+              "text": "grade 57004",
+              "start": 25,
+              "end": 36
+            }
+          ],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP1195",
+      "expected": [
+        "purchase_plan"
       ],
       "predicted": [
         "regular"
       ],
-      "subject": "增碳剂 / 材料业务组60",
-      "body": "您好，\n\n我是材料业务组60的采购联系人，我们从事铸造生产。\n我们已确定后续采购12吨增碳剂，正式订单另行发送。\n可否测算12吨增碳剂的商务价格方案？\n内部记录涉及密封包装及批次追溯。\n\n此致\n材料采购组",
+      "subject": "Graphitized petroleum coke purchasing",
+      "body": "We plan buy 60 tonnes of graphitized petroleum coke every month starting next quarter, but no order is being placed now.\n\nRegards,\nMaterials team BIZ060\n\n> Earlier message: Please send a quote and a sample.",
       "gold_evidence": [
         {
           "category": "purchase_plan",
-          "text": "我们已确定后续采购12吨增碳剂，正式订单另行发送。",
-          "start": 31,
-          "end": 56
-        },
-        {
-          "category": "quote_request",
-          "text": "可否测算12吨增碳剂的商务价格方案？",
-          "start": 57,
-          "end": 75
+          "text": "We plan buy 60 tonnes of graphitized petroleum coke every month starting next quarter, but no order is being placed now.",
+          "start": 0,
+          "end": 120
         }
       ],
       "predicted_evidence": [
         {
-          "email_id": "CP598",
-          "customer_id": "ORG60",
+          "email_id": "CP1195",
+          "customer_id": "BIZ060",
+          "date": "2026-11-08",
+          "category": "regular",
+          "evidence": "We plan buy 60 tonnes of graphitized petroleum coke every month starting next quarter, but no order is being placed now.",
+          "start": 0,
+          "end": 120,
+          "products": [
+            "Graphitized petroleum coke"
+          ],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "60 tonnes",
+              "value": "60",
+              "unit": "tonnes",
+              "role": "material",
+              "start": 12,
+              "end": 21
+            }
+          ],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP1198",
+      "expected": [
+        "purchase_plan",
+        "sample_request"
+      ],
+      "predicted": [
+        "regular"
+      ],
+      "subject": "增碳剂测试计划",
+      "body": "测试通过后下月拟采购15吨增碳剂，请发2公斤用于测试。\n\n材料业务组 BIZ060",
+      "gold_evidence": [
+        {
+          "category": "purchase_plan",
+          "text": "测试通过后下月拟采购15吨增碳剂，请发2公斤用于测试。",
+          "start": 0,
+          "end": 27
+        },
+        {
+          "category": "sample_request",
+          "text": "测试通过后下月拟采购15吨增碳剂，请发2公斤用于测试。",
+          "start": 0,
+          "end": 27
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP1198",
+          "customer_id": "BIZ060",
           "date": "2026-11-11",
           "category": "regular",
-          "evidence": "我是材料业务组60的采购联系人，我们从事铸造生产。",
-          "start": 5,
-          "end": 30,
-          "products": [],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    }
-  ],
-  "tfidf": [
-    {
-      "email_id": "CP095",
-      "expected": [
-        "complaint"
-      ],
-      "predicted": [],
-      "subject": "人造石墨 / 材料业务组10",
-      "body": "您好，\n\n我是材料业务组10的采购联系人，我们从事刹车片制造。\n所供人造石墨持续存在污染问题，我们就此提出严重质量申诉。\n内部记录涉及密封包装及批次追溯。\n\n此致\n材料采购组",
-      "gold_evidence": [
-        {
-          "category": "complaint",
-          "text": "所供人造石墨持续存在污染问题，我们就此提出严重质量申诉。",
-          "start": 32,
-          "end": 60
-        }
-      ],
-      "predicted_evidence": []
-    },
-    {
-      "email_id": "CP098",
-      "expected": [
-        "purchase_plan",
-        "quote_request"
-      ],
-      "predicted": [
-        "quote_request"
-      ],
-      "subject": "synthetic graphite / Juniper Brake Pad Manufacturing",
-      "body": "Hello,\n\nI work in purchasing at Juniper Brake Pad Manufacturing. Our business is brake pad manufacturing.\nWe have earmarked a budget for acquiring 100 tonnes of synthetic graphite later this year.\nKindly furnish an itemized offer stating the selling price of synthetic graphite.\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
-      "gold_evidence": [
-        {
-          "category": "purchase_plan",
-          "text": "We have earmarked a budget for acquiring 100 tonnes of synthetic graphite later this year.",
-          "start": 106,
-          "end": 196
-        },
-        {
-          "category": "quote_request",
-          "text": "Kindly furnish an itemized offer stating the selling price of synthetic graphite.",
-          "start": 197,
-          "end": 278
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP098",
-          "customer_id": "ORG10",
-          "date": "2026-11-17",
-          "category": "quote_request",
-          "evidence": "We have earmarked a budget for acquiring 100 tonnes of synthetic graphite later this year.",
-          "start": 106,
-          "end": 196,
-          "products": [
-            "Synthetic graphite"
-          ],
-          "quantity": "100 tonnes",
-          "timing": null
-        },
-        {
-          "email_id": "CP098",
-          "customer_id": "ORG10",
-          "date": "2026-11-17",
-          "category": "quote_request",
-          "evidence": "Kindly furnish an itemized offer stating the selling price of synthetic graphite.",
-          "start": 197,
-          "end": 278,
-          "products": [
-            "Synthetic graphite"
-          ],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP194",
-      "expected": [
-        "order_placement"
-      ],
-      "predicted": [
-        "order_placement",
-        "purchase_plan"
-      ],
-      "subject": "煅烧石油焦 / 材料业务组20",
-      "body": "您好，\n\n我是材料业务组20的采购联系人，我们从事增碳剂加工。\n我们按议定条款正式订购100吨煅烧石油焦，即日起生效。\n内部记录涉及密封包装及批次追溯。\n\n此致\n材料采购组",
-      "gold_evidence": [
-        {
-          "category": "order_placement",
-          "text": "我们按议定条款正式订购100吨煅烧石油焦，即日起生效。",
-          "start": 32,
-          "end": 59
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP194",
-          "customer_id": "ORG20",
-          "date": "2026-11-23",
-          "category": "purchase_plan",
-          "evidence": "我们按议定条款正式订购100吨煅烧石油焦，即日起生效。",
-          "start": 32,
-          "end": 59,
-          "products": [
-            "Calcined petroleum coke"
-          ],
-          "quantity": "100 吨",
-          "timing": null
-        },
-        {
-          "email_id": "CP194",
-          "customer_id": "ORG20",
-          "date": "2026-11-23",
-          "category": "order_placement",
-          "evidence": "我们按议定条款正式订购100吨煅烧石油焦，即日起生效。",
-          "start": 32,
-          "end": 59,
-          "products": [
-            "Calcined petroleum coke"
-          ],
-          "quantity": "100 吨",
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP195",
-      "expected": [
-        "complaint"
-      ],
-      "predicted": [],
-      "subject": "carbon additive / Juniper Recarburizer Blending",
-      "body": "Hello,\n\nI work in purchasing at Juniper Recarburizer Blending. Our business is recarburizer blending.\nOur receiving inspection rejected the carbon additive lot because its carbon content is below contract.\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
-      "gold_evidence": [
-        {
-          "category": "complaint",
-          "text": "Our receiving inspection rejected the carbon additive lot because its carbon content is below contract.",
-          "start": 102,
-          "end": 205
-        }
-      ],
-      "predicted_evidence": []
-    },
-    {
-      "email_id": "CP200",
-      "expected": [
-        "junk"
-      ],
-      "predicted": [
-        "complaint"
-      ],
-      "subject": "煅烧石油焦 / 材料业务组20",
-      "body": "您好，\n\n我是材料业务组20的采购联系人，我们从事增碳剂加工。\n伪造的受益人通知要求先支付放款费才交付巨额遗产。\n\n此致\n材料采购组",
-      "gold_evidence": [
-        {
-          "category": "junk",
-          "text": "伪造的受益人通知要求先支付放款费才交付巨额遗产。",
-          "start": 32,
-          "end": 56
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP200",
-          "customer_id": "ORG20",
-          "date": "2026-11-01",
-          "category": "complaint",
-          "evidence": "伪造的受益人通知要求先支付放款费才交付巨额遗产。",
-          "start": 32,
-          "end": 56,
-          "products": [],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP292",
-      "expected": [
-        "quote_request"
-      ],
-      "predicted": [
-        "product_interest",
-        "quote_request"
-      ],
-      "subject": "graphitized petroleum coke / Juniper Metal Smelting",
-      "body": "Hello,\n\nI work in purchasing at Juniper Metal Smelting. Our business is metal smelting.\nWould you calculate a commercial cost estimate for 12 tonnes of graphitized petroleum coke?\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
-      "gold_evidence": [
-        {
-          "category": "quote_request",
-          "text": "Would you calculate a commercial cost estimate for 12 tonnes of graphitized petroleum coke?",
-          "start": 88,
-          "end": 179
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP292",
-          "customer_id": "ORG30",
-          "date": "2026-11-03",
-          "category": "product_interest",
-          "evidence": "Would you calculate a commercial cost estimate for 12 tonnes of graphitized petroleum coke?",
-          "start": 88,
-          "end": 179,
-          "products": [
-            "Graphitized petroleum coke"
-          ],
-          "quantity": null,
-          "timing": null
-        },
-        {
-          "email_id": "CP292",
-          "customer_id": "ORG30",
-          "date": "2026-11-03",
-          "category": "quote_request",
-          "evidence": "Would you calculate a commercial cost estimate for 12 tonnes of graphitized petroleum coke?",
-          "start": 88,
-          "end": 179,
-          "products": [
-            "Graphitized petroleum coke"
-          ],
-          "quantity": "12 tonnes",
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP293",
-      "expected": [
-        "purchase_plan"
-      ],
-      "predicted": [
-        "order_placement",
-        "purchase_plan"
-      ],
-      "subject": "增碳剂 / 材料业务组30",
-      "body": "您好，\n\n我是材料业务组30的采购联系人，我们从事金属冶炼。\n我们已确定后续采购25吨增碳剂，正式订单另行发送。\n内部记录涉及密封包装及批次追溯。\n\n此致\n材料采购组",
-      "gold_evidence": [
-        {
-          "category": "purchase_plan",
-          "text": "我们已确定后续采购25吨增碳剂，正式订单另行发送。",
-          "start": 31,
-          "end": 56
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP293",
-          "customer_id": "ORG30",
-          "date": "2026-11-04",
-          "category": "purchase_plan",
-          "evidence": "我们已确定后续采购25吨增碳剂，正式订单另行发送。",
-          "start": 31,
-          "end": 56,
+          "evidence": "测试通过后下月拟采购15吨增碳剂，请发2公斤用于测试。",
+          "start": 0,
+          "end": 27,
           "products": [
             "Carbon additive"
           ],
-          "quantity": "25 吨",
-          "timing": null
-        },
-        {
-          "email_id": "CP293",
-          "customer_id": "ORG30",
-          "date": "2026-11-04",
-          "category": "order_placement",
-          "evidence": "我们已确定后续采购25吨增碳剂，正式订单另行发送。",
-          "start": 31,
-          "end": 56,
-          "products": [
-            "Carbon additive"
-          ],
-          "quantity": "25 吨",
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP294",
-      "expected": [
-        "order_placement"
-      ],
-      "predicted": [
-        "quote_request"
-      ],
-      "subject": "synthetic graphite / Juniper Metal Smelting",
-      "body": "Hello,\n\nI work in purchasing at Juniper Metal Smelting. Our business is metal smelting.\nThe executed purchase contract for 40 tonnes of synthetic graphite is released to you for delivery.\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
-      "gold_evidence": [
-        {
-          "category": "order_placement",
-          "text": "The executed purchase contract for 40 tonnes of synthetic graphite is released to you for delivery.",
-          "start": 88,
-          "end": 187
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP294",
-          "customer_id": "ORG30",
-          "date": "2026-11-05",
-          "category": "quote_request",
-          "evidence": "The executed purchase contract for 40 tonnes of synthetic graphite is released to you for delivery.",
-          "start": 88,
-          "end": 187,
-          "products": [
-            "Synthetic graphite"
-          ],
-          "quantity": "40 tonnes",
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP298",
-      "expected": [
-        "purchase_plan",
-        "quote_request"
-      ],
-      "predicted": [
-        "product_interest",
-        "purchase_plan",
-        "quote_request"
-      ],
-      "subject": "graphitized petroleum coke / Juniper Metal Smelting",
-      "body": "Hello,\n\nI work in purchasing at Juniper Metal Smelting. Our business is metal smelting.\nWe have settled on a future procurement of 12 tonnes of graphitized petroleum coke; the formal order is still to follow.\nWould you calculate a commercial cost estimate for 12 tonnes of graphitized petroleum coke?\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
-      "gold_evidence": [
-        {
-          "category": "purchase_plan",
-          "text": "We have settled on a future procurement of 12 tonnes of graphitized petroleum coke; the formal order is still to follow.",
-          "start": 88,
-          "end": 208
-        },
-        {
-          "category": "quote_request",
-          "text": "Would you calculate a commercial cost estimate for 12 tonnes of graphitized petroleum coke?",
-          "start": 209,
-          "end": 300
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP298",
-          "customer_id": "ORG30",
-          "date": "2026-11-09",
-          "category": "purchase_plan",
-          "evidence": "We have settled on a future procurement of 12 tonnes of graphitized petroleum coke; the formal order is still to follow.",
-          "start": 88,
-          "end": 208,
-          "products": [
-            "Graphitized petroleum coke"
-          ],
-          "quantity": "12 tonnes",
-          "timing": null
-        },
-        {
-          "email_id": "CP298",
-          "customer_id": "ORG30",
-          "date": "2026-11-09",
-          "category": "product_interest",
-          "evidence": "Would you calculate a commercial cost estimate for 12 tonnes of graphitized petroleum coke?",
-          "start": 209,
-          "end": 300,
-          "products": [
-            "Graphitized petroleum coke"
-          ],
           "quantity": null,
-          "timing": null
-        },
-        {
-          "email_id": "CP298",
-          "customer_id": "ORG30",
-          "date": "2026-11-09",
-          "category": "quote_request",
-          "evidence": "Would you calculate a commercial cost estimate for 12 tonnes of graphitized petroleum coke?",
-          "start": 209,
-          "end": 300,
-          "products": [
-            "Graphitized petroleum coke"
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "15吨",
+              "value": "15",
+              "unit": "吨",
+              "role": "material",
+              "start": 10,
+              "end": 13
+            },
+            {
+              "text": "2公斤",
+              "value": "2",
+              "unit": "公斤",
+              "role": "sample",
+              "start": 19,
+              "end": 22
+            }
           ],
-          "quantity": "12 tonnes",
-          "timing": null
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
         }
       ]
     },
     {
-      "email_id": "CP393",
-      "expected": [
-        "purchase_plan"
-      ],
-      "predicted": [
-        "quote_request"
-      ],
-      "subject": "synthetic graphite / Juniper Specialty Materials Development",
-      "body": "Hello,\n\nI work in purchasing at Juniper Specialty Materials Development. Our business is specialty materials development.\nWe have earmarked a budget for acquiring 150 tonnes of synthetic graphite later this year.\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
-      "gold_evidence": [
-        {
-          "category": "purchase_plan",
-          "text": "We have earmarked a budget for acquiring 150 tonnes of synthetic graphite later this year.",
-          "start": 122,
-          "end": 212
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP393",
-          "customer_id": "ORG40",
-          "date": "2026-11-14",
-          "category": "quote_request",
-          "evidence": "We have earmarked a budget for acquiring 150 tonnes of synthetic graphite later this year.",
-          "start": 122,
-          "end": 212,
-          "products": [
-            "Synthetic graphite"
-          ],
-          "quantity": "150 tonnes",
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP395",
-      "expected": [
-        "complaint"
-      ],
-      "predicted": [],
-      "subject": "flake graphite / Juniper Specialty Materials Development",
-      "body": "Hello,\n\nI work in purchasing at Juniper Specialty Materials Development. Our business is specialty materials development.\nThe persistent contamination in supplied flake graphite constitutes a serious quality grievance.\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
-      "gold_evidence": [
-        {
-          "category": "complaint",
-          "text": "The persistent contamination in supplied flake graphite constitutes a serious quality grievance.",
-          "start": 122,
-          "end": 218
-        }
-      ],
-      "predicted_evidence": []
-    },
-    {
-      "email_id": "CP399",
+      "email_id": "CP1199",
       "expected": [
         "regular"
       ],
       "predicted": [
-        "follow_up"
+        "complaint"
       ],
-      "subject": "synthetic graphite / Juniper Specialty Materials Development",
-      "body": "Hello,\n\nI work in purchasing at Juniper Specialty Materials Development. Our business is specialty materials development.\nThis routine acknowledgment closes the archived synthetic graphite correspondence without a further request.\n\nBest regards,\nMaterials purchasing team",
+      "subject": "人造石墨质量问题后续",
+      "body": "此前关于人造石墨的投诉已经妥善解决，因此无需补寄样品。\n\n材料业务组 BIZ060",
       "gold_evidence": [
         {
           "category": "regular",
-          "text": "This routine acknowledgment closes the archived synthetic graphite correspondence without a further request.",
-          "start": 122,
-          "end": 230
+          "text": "此前关于人造石墨的投诉已经妥善解决，因此无需补寄样品。",
+          "start": 0,
+          "end": 27
         }
       ],
       "predicted_evidence": [
         {
-          "email_id": "CP399",
-          "customer_id": "ORG40",
-          "date": "2026-11-20",
-          "category": "follow_up",
-          "evidence": "This routine acknowledgment closes the archived synthetic graphite correspondence without a further request.",
-          "start": 122,
-          "end": 230,
+          "email_id": "CP1199",
+          "customer_id": "BIZ060",
+          "date": "2026-11-12",
+          "category": "complaint",
+          "evidence": "此前关于人造石墨的投诉已经妥善解决，因此无需补寄样品。",
+          "start": 0,
+          "end": 27,
           "products": [
             "Synthetic graphite"
           ],
           "quantity": null,
-          "timing": null
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
         }
       ]
     },
     {
-      "email_id": "CP500",
+      "email_id": "CP1203",
       "expected": [
-        "junk"
-      ],
-      "predicted": [],
-      "subject": "flake graphite / Juniper Drilling Fluid Preparation",
-      "body": "Hello,\n\nI work in purchasing at Juniper Drilling Fluid Preparation. Our business is drilling fluid preparation.\nA fabricated beneficiary notice demands a release payment before delivering a fortune.\n\nBest regards,\nMaterials purchasing team",
-      "gold_evidence": [
-        {
-          "category": "junk",
-          "text": "A fabricated beneficiary notice demands a release payment before delivering a fortune.",
-          "start": 112,
-          "end": 198
-        }
-      ],
-      "predicted_evidence": []
-    },
-    {
-      "email_id": "CP591",
-      "expected": [
-        "product_interest"
+        "pricing_discussion",
+        "product_interest",
+        "sample_request"
       ],
       "predicted": [
-        "follow_up",
-        "product_interest"
+        "pricing_discussion",
+        "sample_request"
       ],
-      "subject": "calcined petroleum coke / Juniper Iron Foundry Operations",
-      "body": "Hello,\n\nI work in purchasing at Juniper Iron Foundry Operations. Our business is iron foundry operations.\nWe have not worked together before; could your calcined petroleum coke be a fit for cast iron production?\nWe need roughly 150 tons per month, shipped to Busan, on a three-month basis.\nIf you supply this material and are interested in doing business with us, please reply so we can discuss the details.\n\nBest regards,\nMaterials purchasing team",
+      "subject": "Grade 57022 evaluation for conductive composites",
+      "body": "We are looking at whether grade 57022 fits our conductive composite trials; Could you confirm if the existing 794 price includes bags, and please send 2 kg for our evaluation.\n\nRegards,\nMaterials team BIZ061",
       "gold_evidence": [
         {
           "category": "product_interest",
-          "text": "We have not worked together before; could your calcined petroleum coke be a fit for cast iron production?",
-          "start": 106,
-          "end": 211
+          "text": "We are looking at whether grade 57022 fits our conductive composite trials; Could you confirm if the existing 794 price includes bags, and please send 2 kg for our evaluation.",
+          "start": 0,
+          "end": 175
+        },
+        {
+          "category": "pricing_discussion",
+          "text": "We are looking at whether grade 57022 fits our conductive composite trials; Could you confirm if the existing 794 price includes bags, and please send 2 kg for our evaluation.",
+          "start": 0,
+          "end": 175
+        },
+        {
+          "category": "sample_request",
+          "text": "We are looking at whether grade 57022 fits our conductive composite trials; Could you confirm if the existing 794 price includes bags, and please send 2 kg for our evaluation.",
+          "start": 0,
+          "end": 175
         }
       ],
       "predicted_evidence": [
         {
-          "email_id": "CP591",
-          "customer_id": "ORG60",
-          "date": "2026-11-04",
-          "category": "product_interest",
-          "evidence": "We have not worked together before; could your calcined petroleum coke be a fit for cast iron production?",
-          "start": 106,
-          "end": 211,
-          "products": [
-            "Calcined petroleum coke"
-          ],
+          "email_id": "CP1203",
+          "customer_id": "BIZ061",
+          "date": "2026-11-07",
+          "category": "pricing_discussion",
+          "evidence": "We are looking at whether grade 57022 fits our conductive composite trials; Could you confirm if the existing 794 price includes bags, and please send 2 kg for our evaluation.",
+          "start": 0,
+          "end": 175,
+          "products": [],
           "quantity": null,
-          "timing": null
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "2 kg",
+              "value": "2",
+              "unit": "kg",
+              "role": "material",
+              "start": 151,
+              "end": 155
+            }
+          ],
+          "product_codes": [
+            {
+              "text": "grade 57022",
+              "start": 26,
+              "end": 37
+            }
+          ],
+          "price_mentions": [],
+          "trade_terms": []
         },
         {
-          "email_id": "CP591",
-          "customer_id": "ORG60",
-          "date": "2026-11-04",
-          "category": "follow_up",
-          "evidence": "We have not worked together before; could your calcined petroleum coke be a fit for cast iron production?",
-          "start": 106,
-          "end": 211,
-          "products": [
-            "Calcined petroleum coke"
-          ],
+          "email_id": "CP1203",
+          "customer_id": "BIZ061",
+          "date": "2026-11-07",
+          "category": "sample_request",
+          "evidence": "We are looking at whether grade 57022 fits our conductive composite trials; Could you confirm if the existing 794 price includes bags, and please send 2 kg for our evaluation.",
+          "start": 0,
+          "end": 175,
+          "products": [],
           "quantity": null,
-          "timing": null
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "2 kg",
+              "value": "2",
+              "unit": "kg",
+              "role": "material",
+              "start": 151,
+              "end": 155
+            }
+          ],
+          "product_codes": [
+            {
+              "text": "grade 57022",
+              "start": 26,
+              "end": 37
+            }
+          ],
+          "price_mentions": [],
+          "trade_terms": []
         }
       ]
     },
     {
-      "email_id": "CP594",
+      "email_id": "CP1207",
       "expected": [
-        "order_placement"
+        "follow_up",
+        "pricing_discussion"
       ],
-      "predicted": [],
-      "subject": "煅烧石油焦 / 材料业务组60",
-      "body": "您好，\n\n我是材料业务组60的采购联系人，我们从事铸造生产。\n已签署的40吨煅烧石油焦采购合同现交贵方执行交货。\n内部记录涉及密封包装及批次追溯。\n\n此致\n材料采购组",
+      "predicted": [
+        "follow_up",
+        "pricing_discussion",
+        "quote_request"
+      ],
+      "subject": "鳞片石墨价格确认",
+      "body": "我们希望跟进此前关于鳞片石墨的报价，想确认一下该价格在本月是否依然有效。\n\n材料业务组 BIZ061",
       "gold_evidence": [
         {
-          "category": "order_placement",
-          "text": "已签署的40吨煅烧石油焦采购合同现交贵方执行交货。",
-          "start": 31,
-          "end": 56
+          "category": "follow_up",
+          "text": "我们希望跟进此前关于鳞片石墨的报价，想确认一下该价格在本月是否依然有效。",
+          "start": 0,
+          "end": 36
+        },
+        {
+          "category": "pricing_discussion",
+          "text": "我们希望跟进此前关于鳞片石墨的报价，想确认一下该价格在本月是否依然有效。",
+          "start": 0,
+          "end": 36
         }
       ],
-      "predicted_evidence": []
+      "predicted_evidence": [
+        {
+          "email_id": "CP1207",
+          "customer_id": "BIZ061",
+          "date": "2026-11-11",
+          "category": "follow_up",
+          "evidence": "我们希望跟进此前关于鳞片石墨的报价，想确认一下该价格在本月是否依然有效。",
+          "start": 0,
+          "end": 36,
+          "products": [
+            "Flake graphite"
+          ],
+          "quantity": null,
+          "timing": "本月",
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP1207",
+          "customer_id": "BIZ061",
+          "date": "2026-11-11",
+          "category": "quote_request",
+          "evidence": "我们希望跟进此前关于鳞片石墨的报价，想确认一下该价格在本月是否依然有效。",
+          "start": 0,
+          "end": 36,
+          "products": [
+            "Flake graphite"
+          ],
+          "quantity": null,
+          "timing": "本月",
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP1207",
+          "customer_id": "BIZ061",
+          "date": "2026-11-11",
+          "category": "pricing_discussion",
+          "evidence": "我们希望跟进此前关于鳞片石墨的报价，想确认一下该价格在本月是否依然有效。",
+          "start": 0,
+          "end": 36,
+          "products": [
+            "Flake graphite"
+          ],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
     },
     {
-      "email_id": "CP595",
+      "email_id": "CP1208",
+      "expected": [
+        "pricing_discussion",
+        "product_interest",
+        "sample_request"
+      ],
+      "predicted": [
+        "pricing_discussion",
+        "product_interest"
+      ],
+      "subject": "牌号57022试验与价格确认",
+      "body": "请问牌号57022是否适合我们的导电复合材料试验；另外想了解目前794的价格里面是否包含包装费，同时我们需要申请2公斤用于前期评估。\n\n材料业务组 BIZ061",
+      "gold_evidence": [
+        {
+          "category": "product_interest",
+          "text": "请问牌号57022是否适合我们的导电复合材料试验；另外想了解目前794的价格里面是否包含包装费，同时我们需要申请2公斤用于前期评估。",
+          "start": 0,
+          "end": 66
+        },
+        {
+          "category": "pricing_discussion",
+          "text": "请问牌号57022是否适合我们的导电复合材料试验；另外想了解目前794的价格里面是否包含包装费，同时我们需要申请2公斤用于前期评估。",
+          "start": 0,
+          "end": 66
+        },
+        {
+          "category": "sample_request",
+          "text": "请问牌号57022是否适合我们的导电复合材料试验；另外想了解目前794的价格里面是否包含包装费，同时我们需要申请2公斤用于前期评估。",
+          "start": 0,
+          "end": 66
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP1208",
+          "customer_id": "BIZ061",
+          "date": "2026-11-12",
+          "category": "product_interest",
+          "evidence": "请问牌号57022是否适合我们的导电复合材料试验；另外想了解目前794的价格里面是否包含包装费，同时我们需要申请2公斤用于前期评估。",
+          "start": 0,
+          "end": 66,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "2公斤",
+              "value": "2",
+              "unit": "公斤",
+              "role": "sample",
+              "start": 56,
+              "end": 59
+            }
+          ],
+          "product_codes": [
+            {
+              "text": "牌号57022",
+              "start": 2,
+              "end": 9
+            }
+          ],
+          "price_mentions": [],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP1208",
+          "customer_id": "BIZ061",
+          "date": "2026-11-12",
+          "category": "pricing_discussion",
+          "evidence": "请问牌号57022是否适合我们的导电复合材料试验；另外想了解目前794的价格里面是否包含包装费，同时我们需要申请2公斤用于前期评估。",
+          "start": 0,
+          "end": 66,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "2公斤",
+              "value": "2",
+              "unit": "公斤",
+              "role": "sample",
+              "start": 56,
+              "end": 59
+            }
+          ],
+          "product_codes": [
+            {
+              "text": "牌号57022",
+              "start": 2,
+              "end": 9
+            }
+          ],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP1210",
+      "expected": [
+        "pricing_discussion",
+        "sample_request"
+      ],
+      "predicted": [
+        "pricing_discussion",
+        "product_interest",
+        "sample_request"
+      ],
+      "subject": "关于牌号57024商务讨论及样品",
+      "body": "针对贵司现有的每吨828美元报价，我们的目标价是778美元，想了解是否可行以及是否有批量折扣，暂时不需要出具新的报价文件。\n在商务讨论继续推进的期间，麻烦安排寄送5公斤的牌号57024样品。\n\n材料业务组 BIZ061",
+      "gold_evidence": [
+        {
+          "category": "pricing_discussion",
+          "text": "针对贵司现有的每吨828美元报价，我们的目标价是778美元，想了解是否可行以及是否有批量折扣，暂时不需要出具新的报价文件。",
+          "start": 0,
+          "end": 61
+        },
+        {
+          "category": "sample_request",
+          "text": "在商务讨论继续推进的期间，麻烦安排寄送5公斤的牌号57024样品。",
+          "start": 62,
+          "end": 95
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP1210",
+          "customer_id": "BIZ061",
+          "date": "2026-11-14",
+          "category": "product_interest",
+          "evidence": "针对贵司现有的每吨828美元报价，我们的目标价是778美元，想了解是否可行以及是否有批量折扣，暂时不需要出具新的报价文件。",
+          "start": 0,
+          "end": 61,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [
+            {
+              "text": "828美元",
+              "start": 9,
+              "end": 14
+            },
+            {
+              "text": "778美元",
+              "start": 24,
+              "end": 29
+            }
+          ],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP1210",
+          "customer_id": "BIZ061",
+          "date": "2026-11-14",
+          "category": "pricing_discussion",
+          "evidence": "针对贵司现有的每吨828美元报价，我们的目标价是778美元，想了解是否可行以及是否有批量折扣，暂时不需要出具新的报价文件。",
+          "start": 0,
+          "end": 61,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [
+            {
+              "text": "828美元",
+              "start": 9,
+              "end": 14
+            },
+            {
+              "text": "778美元",
+              "start": 24,
+              "end": 29
+            }
+          ],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP1210",
+          "customer_id": "BIZ061",
+          "date": "2026-11-14",
+          "category": "sample_request",
+          "evidence": "在商务讨论继续推进的期间，麻烦安排寄送5公斤的牌号57024样品。",
+          "start": 62,
+          "end": 95,
+          "products": [],
+          "quantity": "5 公斤",
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "5公斤",
+              "value": "5",
+              "unit": "公斤",
+              "role": "sample",
+              "start": 81,
+              "end": 84
+            }
+          ],
+          "product_codes": [
+            {
+              "text": "牌号57024",
+              "start": 85,
+              "end": 92
+            }
+          ],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP1383",
+      "expected": [
+        "product_interest",
+        "sample_request"
+      ],
+      "predicted": [
+        "product_interest"
+      ],
+      "subject": "Synthetic graphite grade selection",
+      "body": "Which synthetic graphite particle-size grade suits conductive composite trials best, and could you send its technical sheet?\nWe also request 2 kg of the recommended material for comparison tests.\n\nRegards,\nMaterials team BIZ079",
+      "gold_evidence": [
+        {
+          "category": "product_interest",
+          "text": "Which synthetic graphite particle-size grade suits conductive composite trials best, and could you send its technical sheet?",
+          "start": 0,
+          "end": 124
+        },
+        {
+          "category": "sample_request",
+          "text": "We also request 2 kg of the recommended material for comparison tests.",
+          "start": 125,
+          "end": 195
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP1383",
+          "customer_id": "BIZ079",
+          "date": "2026-11-25",
+          "category": "product_interest",
+          "evidence": "Which synthetic graphite particle-size grade suits conductive composite trials best, and could you send its technical sheet?",
+          "start": 0,
+          "end": 124,
+          "products": [
+            "Synthetic graphite"
+          ],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP1388",
+      "expected": [
+        "product_interest",
+        "sample_request"
+      ],
+      "predicted": [
+        "product_interest"
+      ],
+      "subject": "人造石墨粒径牌号咨询",
+      "body": "请问哪种人造石墨粒径牌号适合导电复合材料试验，并请提供对应技术资料。\n另外申请2公斤推荐材料进行对比试验。\n\n材料业务组 BIZ079",
+      "gold_evidence": [
+        {
+          "category": "product_interest",
+          "text": "请问哪种人造石墨粒径牌号适合导电复合材料试验，并请提供对应技术资料。",
+          "start": 0,
+          "end": 34
+        },
+        {
+          "category": "sample_request",
+          "text": "另外申请2公斤推荐材料进行对比试验。",
+          "start": 35,
+          "end": 53
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP1388",
+          "customer_id": "BIZ079",
+          "date": "2026-11-02",
+          "category": "product_interest",
+          "evidence": "请问哪种人造石墨粒径牌号适合导电复合材料试验，并请提供对应技术资料。",
+          "start": 0,
+          "end": 34,
+          "products": [
+            "Synthetic graphite"
+          ],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP1571",
+      "expected": [
+        "follow_up",
+        "pricing_discussion",
+        "sample_request"
+      ],
+      "predicted": [
+        "pricing_discussion",
+        "sample_request"
+      ],
+      "subject": "Price discussion grade 57649",
+      "body": "Hi team, I want to follow up on our price discussion about grade 57649 and ask if you can apply some discount to the existing 1007 offer; Also, please send over a new 0.5 kg sample for testing.\n\nRegards,\nMaterials team BIZ098",
+      "gold_evidence": [
+        {
+          "category": "sample_request",
+          "text": "Hi team, I want to follow up on our price discussion about grade 57649 and ask if you can apply some discount to the existing 1007 offer; Also, please send over a new 0.5 kg sample for testing.",
+          "start": 0,
+          "end": 193
+        },
+        {
+          "category": "pricing_discussion",
+          "text": "Hi team, I want to follow up on our price discussion about grade 57649 and ask if you can apply some discount to the existing 1007 offer; Also, please send over a new 0.5 kg sample for testing.",
+          "start": 0,
+          "end": 193
+        },
+        {
+          "category": "follow_up",
+          "text": "Hi team, I want to follow up on our price discussion about grade 57649 and ask if you can apply some discount to the existing 1007 offer; Also, please send over a new 0.5 kg sample for testing.",
+          "start": 0,
+          "end": 193
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP1571",
+          "customer_id": "BIZ098",
+          "date": "2026-11-14",
+          "category": "pricing_discussion",
+          "evidence": "Hi team, I want to follow up on our price discussion about grade 57649 and ask if you can apply some discount to the existing 1007 offer; Also, please send over a new 0.5 kg sample for testing.",
+          "start": 0,
+          "end": 193,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "0.5 kg",
+              "value": "0.5",
+              "unit": "kg",
+              "role": "sample",
+              "start": 167,
+              "end": 173
+            }
+          ],
+          "product_codes": [
+            {
+              "text": "grade 57649",
+              "start": 59,
+              "end": 70
+            }
+          ],
+          "price_mentions": [],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP1571",
+          "customer_id": "BIZ098",
+          "date": "2026-11-14",
+          "category": "sample_request",
+          "evidence": "Hi team, I want to follow up on our price discussion about grade 57649 and ask if you can apply some discount to the existing 1007 offer; Also, please send over a new 0.5 kg sample for testing.",
+          "start": 0,
+          "end": 193,
+          "products": [],
+          "quantity": "0.5 kg",
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "0.5 kg",
+              "value": "0.5",
+              "unit": "kg",
+              "role": "sample",
+              "start": 167,
+              "end": 173
+            }
+          ],
+          "product_codes": [
+            {
+              "text": "grade 57649",
+              "start": 59,
+              "end": 70
+            }
+          ],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP1576",
+      "expected": [
+        "follow_up",
+        "pricing_discussion",
+        "sample_request"
+      ],
+      "predicted": [
+        "follow_up",
+        "pricing_discussion",
+        "quote_request",
+        "sample_request"
+      ],
+      "subject": "牌号57649价格与样品申请",
+      "body": "我们继续此前牌号57649的价格讨论吧，请问已有的1007报价还能打折吗，另外想申请一份新的0.5公斤样品。\n\n材料业务组 BIZ098",
+      "gold_evidence": [
+        {
+          "category": "sample_request",
+          "text": "我们继续此前牌号57649的价格讨论吧，请问已有的1007报价还能打折吗，另外想申请一份新的0.5公斤样品。",
+          "start": 0,
+          "end": 54
+        },
+        {
+          "category": "pricing_discussion",
+          "text": "我们继续此前牌号57649的价格讨论吧，请问已有的1007报价还能打折吗，另外想申请一份新的0.5公斤样品。",
+          "start": 0,
+          "end": 54
+        },
+        {
+          "category": "follow_up",
+          "text": "我们继续此前牌号57649的价格讨论吧，请问已有的1007报价还能打折吗，另外想申请一份新的0.5公斤样品。",
+          "start": 0,
+          "end": 54
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP1576",
+          "customer_id": "BIZ098",
+          "date": "2026-11-19",
+          "category": "follow_up",
+          "evidence": "我们继续此前牌号57649的价格讨论吧，请问已有的1007报价还能打折吗，另外想申请一份新的0.5公斤样品。",
+          "start": 0,
+          "end": 54,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "0.5公斤",
+              "value": "0.5",
+              "unit": "公斤",
+              "role": "sample",
+              "start": 46,
+              "end": 51
+            }
+          ],
+          "product_codes": [
+            {
+              "text": "牌号57649",
+              "start": 6,
+              "end": 13
+            }
+          ],
+          "price_mentions": [],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP1576",
+          "customer_id": "BIZ098",
+          "date": "2026-11-19",
+          "category": "quote_request",
+          "evidence": "我们继续此前牌号57649的价格讨论吧，请问已有的1007报价还能打折吗，另外想申请一份新的0.5公斤样品。",
+          "start": 0,
+          "end": 54,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "0.5公斤",
+              "value": "0.5",
+              "unit": "公斤",
+              "role": "sample",
+              "start": 46,
+              "end": 51
+            }
+          ],
+          "product_codes": [
+            {
+              "text": "牌号57649",
+              "start": 6,
+              "end": 13
+            }
+          ],
+          "price_mentions": [],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP1576",
+          "customer_id": "BIZ098",
+          "date": "2026-11-19",
+          "category": "pricing_discussion",
+          "evidence": "我们继续此前牌号57649的价格讨论吧，请问已有的1007报价还能打折吗，另外想申请一份新的0.5公斤样品。",
+          "start": 0,
+          "end": 54,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "0.5公斤",
+              "value": "0.5",
+              "unit": "公斤",
+              "role": "sample",
+              "start": 46,
+              "end": 51
+            }
+          ],
+          "product_codes": [
+            {
+              "text": "牌号57649",
+              "start": 6,
+              "end": 13
+            }
+          ],
+          "price_mentions": [],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP1576",
+          "customer_id": "BIZ098",
+          "date": "2026-11-19",
+          "category": "sample_request",
+          "evidence": "我们继续此前牌号57649的价格讨论吧，请问已有的1007报价还能打折吗，另外想申请一份新的0.5公斤样品。",
+          "start": 0,
+          "end": 54,
+          "products": [],
+          "quantity": "0.5 公斤",
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "0.5公斤",
+              "value": "0.5",
+              "unit": "公斤",
+              "role": "sample",
+              "start": 46,
+              "end": 51
+            }
+          ],
+          "product_codes": [
+            {
+              "text": "牌号57649",
+              "start": 6,
+              "end": 13
+            }
+          ],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP1581",
+      "expected": [
+        "pricing_discussion",
+        "sample_request"
+      ],
+      "predicted": [
+        "sample_request"
+      ],
+      "subject": "Re: pricing & sample grade 57666",
+      "body": "Hello,\n\n1038 per ton is too high, our target is 938; can you do any volume discount?\nAlso pls send a 0.5 kg sample of grade 57666 while we keep discussing the commercial terms; Thx!\n\nRegards,\nMaterials team BIZ099",
+      "gold_evidence": [
+        {
+          "category": "pricing_discussion",
+          "text": "1038 per ton is too high, our target is 938; can you do any volume discount?",
+          "start": 8,
+          "end": 84
+        },
+        {
+          "category": "sample_request",
+          "text": "Also pls send a 0.5 kg sample of grade 57666 while we keep discussing the commercial terms; Thx!",
+          "start": 85,
+          "end": 181
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP1581",
+          "customer_id": "BIZ099",
+          "date": "2026-11-15",
+          "category": "sample_request",
+          "evidence": "Also pls send a 0.5 kg sample of grade 57666 while we keep discussing the commercial terms; Thx!",
+          "start": 85,
+          "end": 181,
+          "products": [],
+          "quantity": "0.5 kg",
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "0.5 kg",
+              "value": "0.5",
+              "unit": "kg",
+              "role": "sample",
+              "start": 101,
+              "end": 107
+            }
+          ],
+          "product_codes": [
+            {
+              "text": "grade 57666",
+              "start": 118,
+              "end": 129
+            }
+          ],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP1582",
+      "expected": [
+        "regular"
+      ],
+      "predicted": [
+        "quote_request"
+      ],
+      "subject": "Quotation and sample received",
+      "body": "Thank you for the previous quotation and sample, both of which we have already received; please note that no reply, new quotation, or additional sample is needed at this time.\n\nRegards,\nMaterials team BIZ099",
+      "gold_evidence": [
+        {
+          "category": "regular",
+          "text": "Thank you for the previous quotation and sample, both of which we have already received; please note that no reply, new quotation, or additional sample is needed at this time.",
+          "start": 0,
+          "end": 175
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP1582",
+          "customer_id": "BIZ099",
+          "date": "2026-11-16",
+          "category": "quote_request",
+          "evidence": "Thank you for the previous quotation and sample, both of which we have already received; please note that no reply, new quotation, or additional sample is needed at this time.",
+          "start": 0,
+          "end": 175,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP1586",
+      "expected": [
+        "pricing_discussion",
+        "sample_request"
+      ],
+      "predicted": [
+        "pricing_discussion",
+        "product_interest",
+        "sample_request"
+      ],
+      "subject": "关于牌号57666报价与样品",
+      "body": "目前每吨1038美元的报价偏高，我们的目标价是938美元，想问下批量购买是否有折扣，暂时不用发新的报价文件过来。\n在商务讨论继续期间，麻烦安排寄送0.5公斤的牌号57666样品测试。\n\n材料业务组 BIZ099",
+      "gold_evidence": [
+        {
+          "category": "pricing_discussion",
+          "text": "目前每吨1038美元的报价偏高，我们的目标价是938美元，想问下批量购买是否有折扣，暂时不用发新的报价文件过来。",
+          "start": 0,
+          "end": 56
+        },
+        {
+          "category": "sample_request",
+          "text": "在商务讨论继续期间，麻烦安排寄送0.5公斤的牌号57666样品测试。",
+          "start": 57,
+          "end": 91
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP1586",
+          "customer_id": "BIZ099",
+          "date": "2026-11-20",
+          "category": "product_interest",
+          "evidence": "目前每吨1038美元的报价偏高，我们的目标价是938美元，想问下批量购买是否有折扣，暂时不用发新的报价文件过来。",
+          "start": 0,
+          "end": 56,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [
+            {
+              "text": "1038美元",
+              "start": 4,
+              "end": 10
+            },
+            {
+              "text": "938美元",
+              "start": 23,
+              "end": 28
+            }
+          ],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP1586",
+          "customer_id": "BIZ099",
+          "date": "2026-11-20",
+          "category": "pricing_discussion",
+          "evidence": "目前每吨1038美元的报价偏高，我们的目标价是938美元，想问下批量购买是否有折扣，暂时不用发新的报价文件过来。",
+          "start": 0,
+          "end": 56,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [
+            {
+              "text": "1038美元",
+              "start": 4,
+              "end": 10
+            },
+            {
+              "text": "938美元",
+              "start": 23,
+              "end": 28
+            }
+          ],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP1586",
+          "customer_id": "BIZ099",
+          "date": "2026-11-20",
+          "category": "sample_request",
+          "evidence": "在商务讨论继续期间，麻烦安排寄送0.5公斤的牌号57666样品测试。",
+          "start": 57,
+          "end": 91,
+          "products": [],
+          "quantity": "0.5 公斤",
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "0.5公斤",
+              "value": "0.5",
+              "unit": "公斤",
+              "role": "sample",
+              "start": 73,
+              "end": 78
+            }
+          ],
+          "product_codes": [
+            {
+              "text": "牌号57666",
+              "start": 79,
+              "end": 86
+            }
+          ],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP1592",
+      "expected": [
+        "follow_up",
+        "pricing_discussion"
+      ],
+      "predicted": [
+        "pricing_discussion"
+      ],
+      "subject": "Flake graphite pricing query",
+      "body": "Hi team, I am reviewing our previous offer for flake graphite and wanted to check if the stated price is still valid for orders placed this month.\n\nRegards,\nMaterials team BIZ100",
+      "gold_evidence": [
+        {
+          "category": "follow_up",
+          "text": "Hi team, I am reviewing our previous offer for flake graphite and wanted to check if the stated price is still valid for orders placed this month.",
+          "start": 0,
+          "end": 146
+        },
+        {
+          "category": "pricing_discussion",
+          "text": "Hi team, I am reviewing our previous offer for flake graphite and wanted to check if the stated price is still valid for orders placed this month.",
+          "start": 0,
+          "end": 146
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP1592",
+          "customer_id": "BIZ100",
+          "date": "2026-11-17",
+          "category": "pricing_discussion",
+          "evidence": "Hi team, I am reviewing our previous offer for flake graphite and wanted to check if the stated price is still valid for orders placed this month.",
+          "start": 0,
+          "end": 146,
+          "products": [
+            "Flake graphite"
+          ],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP1599",
+      "expected": [
+        "follow_up",
+        "pricing_discussion",
+        "sample_request"
+      ],
+      "predicted": [
+        "follow_up",
+        "pricing_discussion",
+        "product_interest",
+        "quote_request",
+        "sample_request"
+      ],
+      "subject": "牌号57686价格探讨与新样品申请",
+      "body": "我们希望继续此前关于牌号57686的价格讨论，不知您现有的1120报价是否可以给予一定的折扣，并请随同寄送一份新的3公斤样品供我们评估。\n\n材料业务组 BIZ100",
+      "gold_evidence": [
+        {
+          "category": "sample_request",
+          "text": "我们希望继续此前关于牌号57686的价格讨论，不知您现有的1120报价是否可以给予一定的折扣，并请随同寄送一份新的3公斤样品供我们评估。",
+          "start": 0,
+          "end": 68
+        },
+        {
+          "category": "pricing_discussion",
+          "text": "我们希望继续此前关于牌号57686的价格讨论，不知您现有的1120报价是否可以给予一定的折扣，并请随同寄送一份新的3公斤样品供我们评估。",
+          "start": 0,
+          "end": 68
+        },
+        {
+          "category": "follow_up",
+          "text": "我们希望继续此前关于牌号57686的价格讨论，不知您现有的1120报价是否可以给予一定的折扣，并请随同寄送一份新的3公斤样品供我们评估。",
+          "start": 0,
+          "end": 68
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP1599",
+          "customer_id": "BIZ100",
+          "date": "2026-11-24",
+          "category": "product_interest",
+          "evidence": "我们希望继续此前关于牌号57686的价格讨论，不知您现有的1120报价是否可以给予一定的折扣，并请随同寄送一份新的3公斤样品供我们评估。",
+          "start": 0,
+          "end": 68,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "3公斤",
+              "value": "3",
+              "unit": "公斤",
+              "role": "sample",
+              "start": 57,
+              "end": 60
+            }
+          ],
+          "product_codes": [
+            {
+              "text": "牌号57686",
+              "start": 10,
+              "end": 17
+            }
+          ],
+          "price_mentions": [],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP1599",
+          "customer_id": "BIZ100",
+          "date": "2026-11-24",
+          "category": "follow_up",
+          "evidence": "我们希望继续此前关于牌号57686的价格讨论，不知您现有的1120报价是否可以给予一定的折扣，并请随同寄送一份新的3公斤样品供我们评估。",
+          "start": 0,
+          "end": 68,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "3公斤",
+              "value": "3",
+              "unit": "公斤",
+              "role": "sample",
+              "start": 57,
+              "end": 60
+            }
+          ],
+          "product_codes": [
+            {
+              "text": "牌号57686",
+              "start": 10,
+              "end": 17
+            }
+          ],
+          "price_mentions": [],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP1599",
+          "customer_id": "BIZ100",
+          "date": "2026-11-24",
+          "category": "quote_request",
+          "evidence": "我们希望继续此前关于牌号57686的价格讨论，不知您现有的1120报价是否可以给予一定的折扣，并请随同寄送一份新的3公斤样品供我们评估。",
+          "start": 0,
+          "end": 68,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "3公斤",
+              "value": "3",
+              "unit": "公斤",
+              "role": "sample",
+              "start": 57,
+              "end": 60
+            }
+          ],
+          "product_codes": [
+            {
+              "text": "牌号57686",
+              "start": 10,
+              "end": 17
+            }
+          ],
+          "price_mentions": [],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP1599",
+          "customer_id": "BIZ100",
+          "date": "2026-11-24",
+          "category": "pricing_discussion",
+          "evidence": "我们希望继续此前关于牌号57686的价格讨论，不知您现有的1120报价是否可以给予一定的折扣，并请随同寄送一份新的3公斤样品供我们评估。",
+          "start": 0,
+          "end": 68,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "3公斤",
+              "value": "3",
+              "unit": "公斤",
+              "role": "sample",
+              "start": 57,
+              "end": 60
+            }
+          ],
+          "product_codes": [
+            {
+              "text": "牌号57686",
+              "start": 10,
+              "end": 17
+            }
+          ],
+          "price_mentions": [],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP1599",
+          "customer_id": "BIZ100",
+          "date": "2026-11-24",
+          "category": "sample_request",
+          "evidence": "我们希望继续此前关于牌号57686的价格讨论，不知您现有的1120报价是否可以给予一定的折扣，并请随同寄送一份新的3公斤样品供我们评估。",
+          "start": 0,
+          "end": 68,
+          "products": [],
+          "quantity": "3 公斤",
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "3公斤",
+              "value": "3",
+              "unit": "公斤",
+              "role": "sample",
+              "start": 57,
+              "end": 60
+            }
+          ],
+          "product_codes": [
+            {
+              "text": "牌号57686",
+              "start": 10,
+              "end": 17
+            }
+          ],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP1774",
+      "expected": [
+        "follow_up"
+      ],
+      "predicted": [
+        "regular"
+      ],
+      "subject": "Shipment tracking request",
+      "body": "Need tracking info on the existing shipment of carbon additive against our earlier order; Thx.\n\nRegards,\nMaterials team BIZ118",
+      "gold_evidence": [
+        {
+          "category": "follow_up",
+          "text": "Need tracking info on the existing shipment of carbon additive against our earlier order; Thx.",
+          "start": 0,
+          "end": 94
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP1774",
+          "customer_id": "BIZ118",
+          "date": "2026-11-09",
+          "category": "regular",
+          "evidence": "Need tracking info on the existing shipment of carbon additive against our earlier order; Thx.",
+          "start": 0,
+          "end": 94,
+          "products": [
+            "Carbon additive"
+          ],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP1775",
+      "expected": [
+        "sample_request"
+      ],
+      "predicted": [
+        "regular"
+      ],
+      "subject": "Sample request product 57993",
+      "body": "We would like to request 5 kilograms of material identified only as product 57993 for delivery to the lab in Rotterdam, noting this is not a commercial order.\n\nRegards,\nMaterials team BIZ118",
+      "gold_evidence": [
+        {
+          "category": "sample_request",
+          "text": "We would like to request 5 kilograms of material identified only as product 57993 for delivery to the lab in Rotterdam, noting this is not a commercial order.",
+          "start": 0,
+          "end": 158
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP1775",
+          "customer_id": "BIZ118",
+          "date": "2026-11-10",
+          "category": "regular",
+          "evidence": "We would like to request 5 kilograms of material identified only as product 57993 for delivery to the lab in Rotterdam, noting this is not a commercial order.",
+          "start": 0,
+          "end": 158,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "5 kilograms",
+              "value": "5",
+              "unit": "kilograms",
+              "role": "material",
+              "start": 25,
+              "end": 36
+            }
+          ],
+          "product_codes": [
+            {
+              "text": "product 57993",
+              "start": 68,
+              "end": 81
+            }
+          ],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP1789",
+      "expected": [
+        "follow_up",
+        "pricing_discussion"
+      ],
+      "predicted": [
+        "follow_up",
+        "pricing_discussion",
+        "quote_request"
+      ],
+      "subject": "石墨化石油焦报价确认",
+      "body": "您好，\n\n由于项目进度需要，想跟进一下之前石墨化石油焦的报价，请问本月价格是否仍然有效？\n\n材料业务组 BIZ119\n\n> 旧邮件：请提供报价并寄送样品。",
+      "gold_evidence": [
+        {
+          "category": "follow_up",
+          "text": "由于项目进度需要，想跟进一下之前石墨化石油焦的报价，请问本月价格是否仍然有效？",
+          "start": 5,
+          "end": 44
+        },
+        {
+          "category": "pricing_discussion",
+          "text": "由于项目进度需要，想跟进一下之前石墨化石油焦的报价，请问本月价格是否仍然有效？",
+          "start": 5,
+          "end": 44
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP1789",
+          "customer_id": "BIZ119",
+          "date": "2026-11-15",
+          "category": "follow_up",
+          "evidence": "由于项目进度需要，想跟进一下之前石墨化石油焦的报价，请问本月价格是否仍然有效？",
+          "start": 5,
+          "end": 44,
+          "products": [
+            "Graphitized petroleum coke"
+          ],
+          "quantity": null,
+          "timing": "本月",
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP1789",
+          "customer_id": "BIZ119",
+          "date": "2026-11-15",
+          "category": "quote_request",
+          "evidence": "由于项目进度需要，想跟进一下之前石墨化石油焦的报价，请问本月价格是否仍然有效？",
+          "start": 5,
+          "end": 44,
+          "products": [
+            "Graphitized petroleum coke"
+          ],
+          "quantity": null,
+          "timing": "本月",
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP1789",
+          "customer_id": "BIZ119",
+          "date": "2026-11-15",
+          "category": "pricing_discussion",
+          "evidence": "由于项目进度需要，想跟进一下之前石墨化石油焦的报价，请问本月价格是否仍然有效？",
+          "start": 5,
+          "end": 44,
+          "products": [
+            "Graphitized petroleum coke"
+          ],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP1792",
+      "expected": [
+        "quote_request",
+        "sample_request"
+      ],
+      "predicted": [
+        "quote_request"
+      ],
+      "subject": "Inquiry and Sample Request for Grade 58024",
+      "body": "Could you please send over a first quotation for 8 tonnes of grade 58024, along with a 1 kg trial sample?\n\nRegards,\nMaterials team BIZ120",
+      "gold_evidence": [
+        {
+          "category": "quote_request",
+          "text": "Could you please send over a first quotation for 8 tonnes of grade 58024, along with a 1 kg trial sample?",
+          "start": 0,
+          "end": 105
+        },
+        {
+          "category": "sample_request",
+          "text": "Could you please send over a first quotation for 8 tonnes of grade 58024, along with a 1 kg trial sample?",
+          "start": 0,
+          "end": 105
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP1792",
+          "customer_id": "BIZ120",
+          "date": "2026-11-09",
+          "category": "quote_request",
+          "evidence": "Could you please send over a first quotation for 8 tonnes of grade 58024, along with a 1 kg trial sample?",
+          "start": 0,
+          "end": 105,
+          "products": [],
+          "quantity": "8 tonnes",
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "8 tonnes",
+              "value": "8",
+              "unit": "tonnes",
+              "role": "material",
+              "start": 49,
+              "end": 57
+            },
+            {
+              "text": "1 kg",
+              "value": "1",
+              "unit": "kg",
+              "role": "sample",
+              "start": 87,
+              "end": 91
+            }
+          ],
+          "product_codes": [
+            {
+              "text": "grade 58024",
+              "start": 61,
+              "end": 72
+            }
+          ],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP1799",
       "expected": [
         "complaint"
       ],
@@ -1480,156 +2795,985 @@
         "complaint",
         "follow_up"
       ],
-      "subject": "carbon additive / Juniper Iron Foundry Operations",
-      "body": "Hello,\n\nI work in purchasing at Juniper Iron Foundry Operations. Our business is iron foundry operations.\nThe unresolved discrepancy in the carbon additive invoice has exhausted our patience.\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
+      "subject": "关于煅烧石油焦质量未解决的反馈",
+      "body": "由于交付的煅烧石油焦出现灰分超标和内衬破裂情况且问题仍未解决，我们需要进一步跟进处理。\n\n材料业务组 BIZ120",
       "gold_evidence": [
         {
           "category": "complaint",
-          "text": "The unresolved discrepancy in the carbon additive invoice has exhausted our patience.",
-          "start": 106,
-          "end": 191
+          "text": "由于交付的煅烧石油焦出现灰分超标和内衬破裂情况且问题仍未解决，我们需要进一步跟进处理。",
+          "start": 0,
+          "end": 43
         }
       ],
       "predicted_evidence": [
         {
-          "email_id": "CP595",
-          "customer_id": "ORG60",
-          "date": "2026-11-08",
+          "email_id": "CP1799",
+          "customer_id": "BIZ120",
+          "date": "2026-11-16",
           "category": "follow_up",
-          "evidence": "The unresolved discrepancy in the carbon additive invoice has exhausted our patience.",
-          "start": 106,
-          "end": 191,
+          "evidence": "由于交付的煅烧石油焦出现灰分超标和内衬破裂情况且问题仍未解决，我们需要进一步跟进处理。",
+          "start": 0,
+          "end": 43,
           "products": [
-            "Carbon additive"
+            "Calcined petroleum coke"
           ],
           "quantity": null,
-          "timing": null
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
         },
         {
-          "email_id": "CP595",
-          "customer_id": "ORG60",
-          "date": "2026-11-08",
+          "email_id": "CP1799",
+          "customer_id": "BIZ120",
+          "date": "2026-11-16",
           "category": "complaint",
-          "evidence": "The unresolved discrepancy in the carbon additive invoice has exhausted our patience.",
-          "start": 106,
-          "end": 191,
+          "evidence": "由于交付的煅烧石油焦出现灰分超标和内衬破裂情况且问题仍未解决，我们需要进一步跟进处理。",
+          "start": 0,
+          "end": 43,
           "products": [
-            "Carbon additive"
+            "Calcined petroleum coke"
           ],
           "quantity": null,
-          "timing": null
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
         }
       ]
     },
     {
-      "email_id": "CP598",
+      "email_id": "CP1800",
       "expected": [
-        "purchase_plan",
-        "quote_request"
+        "pricing_discussion"
       ],
       "predicted": [
-        "order_placement",
-        "purchase_plan",
+        "pricing_discussion",
         "quote_request"
       ],
-      "subject": "增碳剂 / 材料业务组60",
-      "body": "您好，\n\n我是材料业务组60的采购联系人，我们从事铸造生产。\n我们已确定后续采购12吨增碳剂，正式订单另行发送。\n可否测算12吨增碳剂的商务价格方案？\n内部记录涉及密封包装及批次追溯。\n\n此致\n材料采购组",
+      "subject": "857报价包含费用确认",
+      "body": "请核实已有的每吨857报价是否包含包装、检测及运费，本次邮件不涉及新的采购决定。\n\n材料业务组 BIZ120\n\n> 旧邮件：请提供报价并寄送样品。",
       "gold_evidence": [
         {
-          "category": "purchase_plan",
-          "text": "我们已确定后续采购12吨增碳剂，正式订单另行发送。",
-          "start": 31,
-          "end": 56
-        },
-        {
-          "category": "quote_request",
-          "text": "可否测算12吨增碳剂的商务价格方案？",
-          "start": 57,
-          "end": 75
+          "category": "pricing_discussion",
+          "text": "请核实已有的每吨857报价是否包含包装、检测及运费，本次邮件不涉及新的采购决定。",
+          "start": 0,
+          "end": 40
         }
       ],
       "predicted_evidence": [
         {
-          "email_id": "CP598",
-          "customer_id": "ORG60",
-          "date": "2026-11-11",
-          "category": "purchase_plan",
-          "evidence": "我们已确定后续采购12吨增碳剂，正式订单另行发送。",
-          "start": 31,
-          "end": 56,
-          "products": [
-            "Carbon additive"
-          ],
-          "quantity": "12 吨",
-          "timing": null
-        },
-        {
-          "email_id": "CP598",
-          "customer_id": "ORG60",
-          "date": "2026-11-11",
-          "category": "order_placement",
-          "evidence": "我们已确定后续采购12吨增碳剂，正式订单另行发送。",
-          "start": 31,
-          "end": 56,
-          "products": [
-            "Carbon additive"
-          ],
-          "quantity": "12 吨",
-          "timing": null
-        },
-        {
-          "email_id": "CP598",
-          "customer_id": "ORG60",
-          "date": "2026-11-11",
+          "email_id": "CP1800",
+          "customer_id": "BIZ120",
+          "date": "2026-11-17",
           "category": "quote_request",
-          "evidence": "可否测算12吨增碳剂的商务价格方案？",
-          "start": 57,
-          "end": 75,
-          "products": [
-            "Carbon additive"
+          "evidence": "请核实已有的每吨857报价是否包含包装、检测及运费，本次邮件不涉及新的采购决定。",
+          "start": 0,
+          "end": 40,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP1800",
+          "customer_id": "BIZ120",
+          "date": "2026-11-17",
+          "category": "pricing_discussion",
+          "evidence": "请核实已有的每吨857报价是否包含包装、检测及运费，本次邮件不涉及新的采购决定。",
+          "start": 0,
+          "end": 40,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    }
+  ],
+  "tfidf": [
+    {
+      "email_id": "CP0796",
+      "expected": [
+        "pricing_discussion"
+      ],
+      "predicted": [
+        "follow_up",
+        "pricing_discussion"
+      ],
+      "subject": "鹿特丹CIF报价意见",
+      "body": "目前每吨1289美元CIF鹿特丹的报价可以作为有用的洽谈基础，请问其中是否已经包含了运费？\n\n材料业务组 BIZ020",
+      "gold_evidence": [
+        {
+          "category": "pricing_discussion",
+          "text": "目前每吨1289美元CIF鹿特丹的报价可以作为有用的洽谈基础，请问其中是否已经包含了运费？",
+          "start": 0,
+          "end": 45
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP0796",
+          "customer_id": "BIZ020",
+          "date": "2026-11-25",
+          "category": "follow_up",
+          "evidence": "目前每吨1289美元CIF鹿特丹的报价可以作为有用的洽谈基础，请问其中是否已经包含了运费？",
+          "start": 0,
+          "end": 45,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [
+            {
+              "text": "1289美元",
+              "start": 4,
+              "end": 10
+            }
           ],
-          "quantity": "12 吨",
-          "timing": null
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP0796",
+          "customer_id": "BIZ020",
+          "date": "2026-11-25",
+          "category": "pricing_discussion",
+          "evidence": "目前每吨1289美元CIF鹿特丹的报价可以作为有用的洽谈基础，请问其中是否已经包含了运费？",
+          "start": 0,
+          "end": 45,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [
+            {
+              "text": "1289美元",
+              "start": 4,
+              "end": 10
+            }
+          ],
+          "trade_terms": []
         }
       ]
     },
     {
-      "email_id": "CP599",
+      "email_id": "CP1172",
       "expected": [
-        "regular"
+        "pricing_discussion"
       ],
-      "predicted": [],
-      "subject": "graphitized petroleum coke / Juniper Iron Foundry Operations",
-      "body": "Hello,\n\nI work in purchasing at Juniper Iron Foundry Operations. Our business is iron foundry operations.\nFor background, our old graphitized petroleum coke procurement proposal was rejected and will not proceed.\n\nBest regards,\nMaterials purchasing team",
+      "predicted": [
+        "pricing_discussion",
+        "quote_request"
+      ],
+      "subject": "Price breakdown clarification for quote 1584",
+      "body": "Could you please clarify whether the existing 1584-per-ton price covers packing, testing and freight; We need this detail for our internal cost review.\n\nRegards,\nMaterials team BIZ058",
       "gold_evidence": [
         {
-          "category": "regular",
-          "text": "For background, our old graphitized petroleum coke procurement proposal was rejected and will not proceed.",
-          "start": 106,
-          "end": 212
+          "category": "pricing_discussion",
+          "text": "Could you please clarify whether the existing 1584-per-ton price covers packing, testing and freight; We need this detail for our internal cost review.",
+          "start": 0,
+          "end": 151
         }
       ],
-      "predicted_evidence": []
+      "predicted_evidence": [
+        {
+          "email_id": "CP1172",
+          "customer_id": "BIZ058",
+          "date": "2026-11-03",
+          "category": "quote_request",
+          "evidence": "Could you please clarify whether the existing 1584-per-ton price covers packing, testing and freight; We need this detail for our internal cost review.",
+          "start": 0,
+          "end": 151,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP1172",
+          "customer_id": "BIZ058",
+          "date": "2026-11-03",
+          "category": "pricing_discussion",
+          "evidence": "Could you please clarify whether the existing 1584-per-ton price covers packing, testing and freight; We need this detail for our internal cost review.",
+          "start": 0,
+          "end": 151,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP1181",
+      "expected": [
+        "product_interest"
+      ],
+      "predicted": [
+        "product_interest",
+        "purchase_plan"
+      ],
+      "subject": "Carbon additive inquiry",
+      "body": "Hello,\n\nHi, do you guys sell carbon additive for furnace carbon adjustment; First time reaching out.\nIndicative consumption is about 100 tonnes per month, though this isn't a commitment to buy yet; Drop me a reply if you supply this.\n\nRegards,\nMaterials team BIZ059",
+      "gold_evidence": [
+        {
+          "category": "product_interest",
+          "text": "Hi, do you guys sell carbon additive for furnace carbon adjustment; First time reaching out.",
+          "start": 8,
+          "end": 100
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP1181",
+          "customer_id": "BIZ059",
+          "date": "2026-11-03",
+          "category": "product_interest",
+          "evidence": "Hi, do you guys sell carbon additive for furnace carbon adjustment; First time reaching out.",
+          "start": 8,
+          "end": 100,
+          "products": [
+            "Carbon additive"
+          ],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP1181",
+          "customer_id": "BIZ059",
+          "date": "2026-11-03",
+          "category": "purchase_plan",
+          "evidence": "Indicative consumption is about 100 tonnes per month, though this isn't a commitment to buy yet; Drop me a reply if you supply this.",
+          "start": 101,
+          "end": 233,
+          "products": [],
+          "quantity": "100 tonnes",
+          "timing": "per month",
+          "quantity_mentions": [
+            {
+              "text": "100 tonnes",
+              "value": "100",
+              "unit": "tonnes",
+              "role": "material",
+              "start": 133,
+              "end": 143
+            }
+          ],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP1197",
+      "expected": [
+        "pricing_discussion",
+        "product_interest",
+        "sample_request"
+      ],
+      "predicted": [
+        "follow_up",
+        "pricing_discussion",
+        "product_interest",
+        "sample_request"
+      ],
+      "subject": "牌号57004与746价格咨询",
+      "body": "您好，\n\n很高兴收到您的回复；请问牌号57004是否适合炉内碳含量调整；另外讨论一下已有的746价格是否含包装，并请寄1公斤用于评估。\n\n材料业务组 BIZ060",
+      "gold_evidence": [
+        {
+          "category": "product_interest",
+          "text": "很高兴收到您的回复；请问牌号57004是否适合炉内碳含量调整；另外讨论一下已有的746价格是否含包装，并请寄1公斤用于评估。",
+          "start": 5,
+          "end": 67
+        },
+        {
+          "category": "pricing_discussion",
+          "text": "很高兴收到您的回复；请问牌号57004是否适合炉内碳含量调整；另外讨论一下已有的746价格是否含包装，并请寄1公斤用于评估。",
+          "start": 5,
+          "end": 67
+        },
+        {
+          "category": "sample_request",
+          "text": "很高兴收到您的回复；请问牌号57004是否适合炉内碳含量调整；另外讨论一下已有的746价格是否含包装，并请寄1公斤用于评估。",
+          "start": 5,
+          "end": 67
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP1197",
+          "customer_id": "BIZ060",
+          "date": "2026-11-10",
+          "category": "product_interest",
+          "evidence": "很高兴收到您的回复；请问牌号57004是否适合炉内碳含量调整；另外讨论一下已有的746价格是否含包装，并请寄1公斤用于评估。",
+          "start": 5,
+          "end": 67,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "1公斤",
+              "value": "1",
+              "unit": "公斤",
+              "role": "material",
+              "start": 59,
+              "end": 62
+            }
+          ],
+          "product_codes": [
+            {
+              "text": "牌号57004",
+              "start": 17,
+              "end": 24
+            }
+          ],
+          "price_mentions": [],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP1197",
+          "customer_id": "BIZ060",
+          "date": "2026-11-10",
+          "category": "follow_up",
+          "evidence": "很高兴收到您的回复；请问牌号57004是否适合炉内碳含量调整；另外讨论一下已有的746价格是否含包装，并请寄1公斤用于评估。",
+          "start": 5,
+          "end": 67,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "1公斤",
+              "value": "1",
+              "unit": "公斤",
+              "role": "material",
+              "start": 59,
+              "end": 62
+            }
+          ],
+          "product_codes": [
+            {
+              "text": "牌号57004",
+              "start": 17,
+              "end": 24
+            }
+          ],
+          "price_mentions": [],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP1197",
+          "customer_id": "BIZ060",
+          "date": "2026-11-10",
+          "category": "pricing_discussion",
+          "evidence": "很高兴收到您的回复；请问牌号57004是否适合炉内碳含量调整；另外讨论一下已有的746价格是否含包装，并请寄1公斤用于评估。",
+          "start": 5,
+          "end": 67,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "1公斤",
+              "value": "1",
+              "unit": "公斤",
+              "role": "material",
+              "start": 59,
+              "end": 62
+            }
+          ],
+          "product_codes": [
+            {
+              "text": "牌号57004",
+              "start": 17,
+              "end": 24
+            }
+          ],
+          "price_mentions": [],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP1197",
+          "customer_id": "BIZ060",
+          "date": "2026-11-10",
+          "category": "sample_request",
+          "evidence": "很高兴收到您的回复；请问牌号57004是否适合炉内碳含量调整；另外讨论一下已有的746价格是否含包装，并请寄1公斤用于评估。",
+          "start": 5,
+          "end": 67,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "1公斤",
+              "value": "1",
+              "unit": "公斤",
+              "role": "material",
+              "start": 59,
+              "end": 62
+            }
+          ],
+          "product_codes": [
+            {
+              "text": "牌号57004",
+              "start": 17,
+              "end": 24
+            }
+          ],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
     }
   ],
   "gemini": [
     {
-      "email_id": "CP599",
+      "email_id": "CP1201",
       "expected": [
         "regular"
       ],
-      "predicted": [],
-      "subject": "graphitized petroleum coke / Juniper Iron Foundry Operations",
-      "body": "Hello,\n\nI work in purchasing at Juniper Iron Foundry Operations. Our business is iron foundry operations.\nFor background, our old graphitized petroleum coke procurement proposal was rejected and will not proceed.\n\nBest regards,\nMaterials purchasing team",
+      "predicted": [
+        "junk"
+      ],
+      "subject": "Security notice regarding prize scam",
+      "body": "Hello,\n\nPlease ignore the quoted prize scam in the message below as this is just a routine security warning; There is no business request associated with this internal notice.\n\nRegards,\nMaterials team BIZ061\n\n> Claim your prize by sending your banking password.",
       "gold_evidence": [
         {
           "category": "regular",
-          "text": "For background, our old graphitized petroleum coke procurement proposal was rejected and will not proceed.",
-          "start": 106,
-          "end": 212
+          "text": "Please ignore the quoted prize scam in the message below as this is just a routine security warning; There is no business request associated with this internal notice.",
+          "start": 8,
+          "end": 175
         }
       ],
-      "predicted_evidence": []
+      "predicted_evidence": [
+        {
+          "email_id": "CP1201",
+          "customer_id": "BIZ061",
+          "date": "2026-11-05",
+          "category": "junk",
+          "evidence": "Please ignore the quoted prize scam in the message below as this is just a routine security warning; There is no business request associated with this internal notice.",
+          "start": 8,
+          "end": 175,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP1206",
+      "expected": [
+        "regular"
+      ],
+      "predicted": [
+        "junk"
+      ],
+      "subject": "安全提醒转发",
+      "body": "请各位注意这条安全提醒并忽略邮件中引用的中奖骗局，当前消息仅为正常的内部通知，不涉及任何业务请求。\n\n材料业务组 BIZ061\n\n> 恭喜中奖，请提供银行密码领取奖金。",
+      "gold_evidence": [
+        {
+          "category": "regular",
+          "text": "请各位注意这条安全提醒并忽略邮件中引用的中奖骗局，当前消息仅为正常的内部通知，不涉及任何业务请求。",
+          "start": 0,
+          "end": 49
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP1206",
+          "customer_id": "BIZ061",
+          "date": "2026-11-10",
+          "category": "junk",
+          "evidence": "请各位注意这条安全提醒并忽略邮件中引用的中奖骗局，当前消息仅为正常的内部通知，不涉及任何业务请求。",
+          "start": 0,
+          "end": 49,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP1573",
+      "expected": [
+        "follow_up",
+        "pricing_discussion",
+        "purchase_plan",
+        "sample_request"
+      ],
+      "predicted": [
+        "pricing_discussion",
+        "purchase_plan",
+        "sample_request"
+      ],
+      "subject": "Product 57651 trial and pricing",
+      "body": "Hello,\n\nGreat to hear back from you; Continuing our price conversation about product 57651, the last offer of 1041 dollars per tonne CIF is a promising starting point.\nWe plan to buy 60 tons a month, subject to a successful material trial, though this is just tentative future intent and not a firm order yet.\nPlease arrange for 2 kg to be sent so our laboratory can check its suitability.\n\nRegards,\nMaterials team BIZ098",
+      "gold_evidence": [
+        {
+          "category": "follow_up",
+          "text": "Great to hear back from you; Continuing our price conversation about product 57651, the last offer of 1041 dollars per tonne CIF is a promising starting point.",
+          "start": 8,
+          "end": 167
+        },
+        {
+          "category": "pricing_discussion",
+          "text": "Great to hear back from you; Continuing our price conversation about product 57651, the last offer of 1041 dollars per tonne CIF is a promising starting point.",
+          "start": 8,
+          "end": 167
+        },
+        {
+          "category": "purchase_plan",
+          "text": "We plan to buy 60 tons a month, subject to a successful material trial, though this is just tentative future intent and not a firm order yet.",
+          "start": 168,
+          "end": 309
+        },
+        {
+          "category": "sample_request",
+          "text": "Please arrange for 2 kg to be sent so our laboratory can check its suitability.",
+          "start": 310,
+          "end": 389
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP1573",
+          "customer_id": "BIZ098",
+          "date": "2026-11-16",
+          "category": "pricing_discussion",
+          "evidence": "Great to hear back from you; Continuing our price conversation about product 57651, the last offer of 1041 dollars per tonne CIF is a promising starting point.",
+          "start": 8,
+          "end": 167,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [
+            {
+              "text": "product 57651",
+              "start": 77,
+              "end": 90
+            }
+          ],
+          "price_mentions": [
+            {
+              "text": "1041 dollars per tonne",
+              "start": 110,
+              "end": 132
+            }
+          ],
+          "trade_terms": [
+            {
+              "text": "CIF",
+              "start": 133,
+              "end": 136
+            }
+          ]
+        },
+        {
+          "email_id": "CP1573",
+          "customer_id": "BIZ098",
+          "date": "2026-11-16",
+          "category": "purchase_plan",
+          "evidence": "We plan to buy 60 tons a month, subject to a successful material trial, though this is just tentative future intent and not a firm order yet.",
+          "start": 168,
+          "end": 309,
+          "products": [],
+          "quantity": "60 tons",
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "60 tons",
+              "value": "60",
+              "unit": "tons",
+              "role": "material",
+              "start": 183,
+              "end": 190
+            }
+          ],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP1573",
+          "customer_id": "BIZ098",
+          "date": "2026-11-16",
+          "category": "sample_request",
+          "evidence": "Please arrange for 2 kg to be sent so our laboratory can check its suitability.",
+          "start": 310,
+          "end": 389,
+          "products": [],
+          "quantity": "2 kg",
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "2 kg",
+              "value": "2",
+              "unit": "kg",
+              "role": "sample",
+              "start": 329,
+              "end": 333
+            }
+          ],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP1578",
+      "expected": [
+        "follow_up",
+        "pricing_discussion",
+        "purchase_plan",
+        "sample_request"
+      ],
+      "predicted": [
+        "pricing_discussion",
+        "purchase_plan",
+        "sample_request"
+      ],
+      "subject": "产品57651试验与采购意向",
+      "body": "我们继续此前邮件中牌号57651的价格讨论，上一轮每吨1041美元CIF报价确实可作为洽谈起点。\n我们表达每月计划采购60吨的意向，但仍需试验通过，这属于暂定采购计划而非正式下单。\n同时请求贵司寄送2公斤样品，以便实验室检查适用性。\n\n材料业务组 BIZ098",
+      "gold_evidence": [
+        {
+          "category": "follow_up",
+          "text": "我们继续此前邮件中牌号57651的价格讨论，上一轮每吨1041美元CIF报价确实可作为洽谈起点。",
+          "start": 0,
+          "end": 48
+        },
+        {
+          "category": "pricing_discussion",
+          "text": "我们继续此前邮件中牌号57651的价格讨论，上一轮每吨1041美元CIF报价确实可作为洽谈起点。",
+          "start": 0,
+          "end": 48
+        },
+        {
+          "category": "purchase_plan",
+          "text": "我们表达每月计划采购60吨的意向，但仍需试验通过，这属于暂定采购计划而非正式下单。",
+          "start": 49,
+          "end": 90
+        },
+        {
+          "category": "sample_request",
+          "text": "同时请求贵司寄送2公斤样品，以便实验室检查适用性。",
+          "start": 91,
+          "end": 116
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP1578",
+          "customer_id": "BIZ098",
+          "date": "2026-11-21",
+          "category": "pricing_discussion",
+          "evidence": "我们继续此前邮件中牌号57651的价格讨论，上一轮每吨1041美元CIF报价确实可作为洽谈起点。",
+          "start": 0,
+          "end": 48,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [
+            {
+              "text": "牌号57651",
+              "start": 9,
+              "end": 16
+            }
+          ],
+          "price_mentions": [
+            {
+              "text": "1041美元",
+              "start": 27,
+              "end": 33
+            }
+          ],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP1578",
+          "customer_id": "BIZ098",
+          "date": "2026-11-21",
+          "category": "purchase_plan",
+          "evidence": "我们表达每月计划采购60吨的意向，但仍需试验通过，这属于暂定采购计划而非正式下单。",
+          "start": 49,
+          "end": 90,
+          "products": [],
+          "quantity": "60 吨",
+          "timing": "每月",
+          "quantity_mentions": [
+            {
+              "text": "60吨",
+              "value": "60",
+              "unit": "吨",
+              "role": "material",
+              "start": 59,
+              "end": 62
+            }
+          ],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP1578",
+          "customer_id": "BIZ098",
+          "date": "2026-11-21",
+          "category": "sample_request",
+          "evidence": "同时请求贵司寄送2公斤样品，以便实验室检查适用性。",
+          "start": 91,
+          "end": 116,
+          "products": [],
+          "quantity": "2 公斤",
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "2公斤",
+              "value": "2",
+              "unit": "公斤",
+              "role": "sample",
+              "start": 99,
+              "end": 102
+            }
+          ],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP1592",
+      "expected": [
+        "follow_up",
+        "pricing_discussion"
+      ],
+      "predicted": [
+        "pricing_discussion"
+      ],
+      "subject": "Flake graphite pricing query",
+      "body": "Hi team, I am reviewing our previous offer for flake graphite and wanted to check if the stated price is still valid for orders placed this month.\n\nRegards,\nMaterials team BIZ100",
+      "gold_evidence": [
+        {
+          "category": "follow_up",
+          "text": "Hi team, I am reviewing our previous offer for flake graphite and wanted to check if the stated price is still valid for orders placed this month.",
+          "start": 0,
+          "end": 146
+        },
+        {
+          "category": "pricing_discussion",
+          "text": "Hi team, I am reviewing our previous offer for flake graphite and wanted to check if the stated price is still valid for orders placed this month.",
+          "start": 0,
+          "end": 146
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP1592",
+          "customer_id": "BIZ100",
+          "date": "2026-11-17",
+          "category": "pricing_discussion",
+          "evidence": "Hi team, I am reviewing our previous offer for flake graphite and wanted to check if the stated price is still valid for orders placed this month.",
+          "start": 0,
+          "end": 146,
+          "products": [
+            "Flake graphite"
+          ],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP1594",
+      "expected": [
+        "follow_up",
+        "pricing_discussion",
+        "sample_request"
+      ],
+      "predicted": [
+        "pricing_discussion",
+        "sample_request"
+      ],
+      "subject": "Grade 57686 pricing and sample request",
+      "body": "Let's get back to our earlier price discussion regarding grade 57686; can you apply any discount to your existing 1120 offer, and also send over a new 3 kg sample for testing?\n\nRegards,\nMaterials team BIZ100",
+      "gold_evidence": [
+        {
+          "category": "sample_request",
+          "text": "Let's get back to our earlier price discussion regarding grade 57686; can you apply any discount to your existing 1120 offer, and also send over a new 3 kg sample for testing?",
+          "start": 0,
+          "end": 175
+        },
+        {
+          "category": "pricing_discussion",
+          "text": "Let's get back to our earlier price discussion regarding grade 57686; can you apply any discount to your existing 1120 offer, and also send over a new 3 kg sample for testing?",
+          "start": 0,
+          "end": 175
+        },
+        {
+          "category": "follow_up",
+          "text": "Let's get back to our earlier price discussion regarding grade 57686; can you apply any discount to your existing 1120 offer, and also send over a new 3 kg sample for testing?",
+          "start": 0,
+          "end": 175
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP1594",
+          "customer_id": "BIZ100",
+          "date": "2026-11-19",
+          "category": "pricing_discussion",
+          "evidence": "Let's get back to our earlier price discussion regarding grade 57686; can you apply any discount to your existing 1120 offer, and also send over a new 3 kg sample for testing?",
+          "start": 0,
+          "end": 175,
+          "products": [],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "3 kg",
+              "value": "3",
+              "unit": "kg",
+              "role": "sample",
+              "start": 151,
+              "end": 155
+            }
+          ],
+          "product_codes": [
+            {
+              "text": "grade 57686",
+              "start": 57,
+              "end": 68
+            }
+          ],
+          "price_mentions": [],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP1594",
+          "customer_id": "BIZ100",
+          "date": "2026-11-19",
+          "category": "sample_request",
+          "evidence": "Let's get back to our earlier price discussion regarding grade 57686; can you apply any discount to your existing 1120 offer, and also send over a new 3 kg sample for testing?",
+          "start": 0,
+          "end": 175,
+          "products": [],
+          "quantity": "3 kg",
+          "timing": null,
+          "quantity_mentions": [
+            {
+              "text": "3 kg",
+              "value": "3",
+              "unit": "kg",
+              "role": "sample",
+              "start": 151,
+              "end": 155
+            }
+          ],
+          "product_codes": [
+            {
+              "text": "grade 57686",
+              "start": 57,
+              "end": 68
+            }
+          ],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
+    },
+    {
+      "email_id": "CP1799",
+      "expected": [
+        "complaint"
+      ],
+      "predicted": [
+        "complaint",
+        "follow_up"
+      ],
+      "subject": "关于煅烧石油焦质量未解决的反馈",
+      "body": "由于交付的煅烧石油焦出现灰分超标和内衬破裂情况且问题仍未解决，我们需要进一步跟进处理。\n\n材料业务组 BIZ120",
+      "gold_evidence": [
+        {
+          "category": "complaint",
+          "text": "由于交付的煅烧石油焦出现灰分超标和内衬破裂情况且问题仍未解决，我们需要进一步跟进处理。",
+          "start": 0,
+          "end": 43
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP1799",
+          "customer_id": "BIZ120",
+          "date": "2026-11-16",
+          "category": "follow_up",
+          "evidence": "由于交付的煅烧石油焦出现灰分超标和内衬破裂情况且问题仍未解决，我们需要进一步跟进处理。",
+          "start": 0,
+          "end": 43,
+          "products": [
+            "Calcined petroleum coke"
+          ],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        },
+        {
+          "email_id": "CP1799",
+          "customer_id": "BIZ120",
+          "date": "2026-11-16",
+          "category": "complaint",
+          "evidence": "由于交付的煅烧石油焦出现灰分超标和内衬破裂情况且问题仍未解决，我们需要进一步跟进处理。",
+          "start": 0,
+          "end": 43,
+          "products": [
+            "Calcined petroleum coke"
+          ],
+          "quantity": null,
+          "timing": null,
+          "quantity_mentions": [],
+          "product_codes": [],
+          "price_mentions": [],
+          "trade_terms": []
+        }
+      ]
     }
   ]
 }

@@ -1,7 +1,7 @@
 /* Shared, DOM-free annotation validation. Offsets count Unicode code points. */
 (function (root) {
   'use strict';
-  const categories = ['product_interest', 'purchase_plan', 'follow_up', 'quote_request', 'order_placement', 'complaint', 'regular', 'junk'];
+  const categories = ['product_interest', 'purchase_plan', 'follow_up', 'quote_request', 'order_placement', 'complaint', 'pricing_discussion', 'sample_request', 'regular', 'junk'];
   const statuses = ['unannotated', 'draft', 'review', 'complete'];
   const eq = (a, b) => JSON.stringify(canonical(a)) === JSON.stringify(canonical(b));
   function canonical(v) {

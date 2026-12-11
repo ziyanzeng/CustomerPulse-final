@@ -1,0 +1,156 @@
+{
+  "INDUSTRIES": [
+    [
+      "brake_pads",
+      "brake pad manufacturing",
+      "刹车片制造",
+      "friction formulations",
+      "摩擦材料配方",
+      [
+        [
+          "flake graphite",
+          "鳞片石墨"
+        ],
+        [
+          "synthetic graphite",
+          "人造石墨"
+        ],
+        [
+          "graphite powder",
+          "石墨粉"
+        ]
+      ]
+    ],
+    [
+      "recarburizers",
+      "recarburizer blending",
+      "增碳剂加工",
+      "carbon additive blends",
+      "增碳剂配料",
+      [
+        [
+          "graphitized petroleum coke",
+          "石墨化石油焦"
+        ],
+        [
+          "calcined petroleum coke",
+          "煅烧石油焦"
+        ],
+        [
+          "carbon additive",
+          "增碳剂"
+        ]
+      ]
+    ],
+    [
+      "metal_smelting",
+      "metal smelting",
+      "金属冶炼",
+      "furnace carbon adjustment",
+      "炉内碳含量调整",
+      [
+        [
+          "graphitized petroleum coke",
+          "石墨化石油焦"
+        ],
+        [
+          "carbon additive",
+          "增碳剂"
+        ],
+        [
+          "synthetic graphite",
+          "人造石墨"
+        ]
+      ]
+    ],
+    [
+      "specialty_materials",
+      "specialty materials development",
+      "特种材料研发",
+      "conductive composite trials",
+      "导电复合材料试验",
+      [
+        [
+          "graphite powder",
+          "石墨粉"
+        ],
+        [
+          "flake graphite",
+          "鳞片石墨"
+        ],
+        [
+          "synthetic graphite",
+          "人造石墨"
+        ]
+      ]
+    ],
+    [
+      "drilling",
+      "drilling fluid preparation",
+      "钻井液配制",
+      "drilling fluid trials",
+      "钻井液试验",
+      [
+        [
+          "graphite powder",
+          "石墨粉"
+        ],
+        [
+          "flake graphite",
+          "鳞片石墨"
+        ],
+        [
+          "synthetic graphite",
+          "人造石墨"
+        ]
+      ]
+    ],
+    [
+      "foundry",
+      "iron foundry operations",
+      "铸造生产",
+      "cast iron production",
+      "铸铁生产",
+      [
+        [
+          "carbon additive",
+          "增碳剂"
+        ],
+        [
+          "graphitized petroleum coke",
+          "石墨化石油焦"
+        ],
+        [
+          "calcined petroleum coke",
+          "煅烧石油焦"
+        ]
+      ]
+    ]
+  ],
+  "PORTS": [
+    [
+      "Houston",
+      "休斯顿"
+    ],
+    [
+      "Rotterdam",
+      "鹿特丹"
+    ],
+    [
+      "Qingdao",
+      "青岛"
+    ],
+    [
+      "Singapore",
+      "新加坡"
+    ],
+    [
+      "San Francisco",
+      "旧金山"
+    ],
+    [
+      "Busan",
+      "釜山"
+    ]
+  ]
+}

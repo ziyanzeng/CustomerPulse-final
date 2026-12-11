@@ -1,0 +1,2949 @@
+{
+  "protocol": "Development regression probes, including user-reported failures. These informed development and are not unseen test data.",
+  "email_count": 23,
+  "exact_matches": {
+    "rules": 23,
+    "tfidf": 20,
+    "gemini": 23
+  },
+  "cases": [
+    {
+      "email_id": "reported-first-contact",
+      "expected": [
+        "product_interest"
+      ],
+      "methods": {
+        "rules": {
+          "predicted": [
+            "product_interest"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "reported-first-contact",
+              "customer_id": "PROBE-0",
+              "date": "2026-12-10",
+              "category": "product_interest",
+              "evidence": "I went through your website, and I was wondering do you sell calcium calcite by any chance?",
+              "start": 143,
+              "end": 234,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "tfidf": {
+          "predicted": [
+            "product_interest"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "reported-first-contact",
+              "customer_id": "PROBE-0",
+              "date": "2026-12-10",
+              "category": "product_interest",
+              "evidence": "I went through your website, and I was wondering do you sell calcium calcite by any chance?",
+              "start": 143,
+              "end": 234,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "gemini": {
+          "predicted": [
+            "product_interest"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "reported-first-contact",
+              "customer_id": "PROBE-0",
+              "date": "2026-12-10",
+              "category": "product_interest",
+              "evidence": "I went through your website, and I was wondering do you sell calcium calcite by any chance?",
+              "start": 143,
+              "end": 234,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "email_id": "carbon-first-contact",
+      "expected": [
+        "product_interest"
+      ],
+      "methods": {
+        "rules": {
+          "predicted": [
+            "product_interest"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "carbon-first-contact",
+              "customer_id": "PROBE-1",
+              "date": "2026-12-10",
+              "category": "product_interest",
+              "evidence": "Hello, we manufacture brake pads and are looking for a supplier of natural flake graphite.",
+              "start": 0,
+              "end": 90,
+              "products": [
+                "Flake graphite"
+              ],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            },
+            {
+              "email_id": "carbon-first-contact",
+              "customer_id": "PROBE-1",
+              "date": "2026-12-10",
+              "category": "product_interest",
+              "evidence": "Do you sell grades for friction materials?",
+              "start": 91,
+              "end": 133,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "tfidf": {
+          "predicted": [
+            "product_interest"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "carbon-first-contact",
+              "customer_id": "PROBE-1",
+              "date": "2026-12-10",
+              "category": "product_interest",
+              "evidence": "Do you sell grades for friction materials?",
+              "start": 91,
+              "end": 133,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "gemini": {
+          "predicted": [
+            "product_interest"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "carbon-first-contact",
+              "customer_id": "PROBE-1",
+              "date": "2026-12-10",
+              "category": "product_interest",
+              "evidence": "Do you sell grades for friction materials?",
+              "start": 91,
+              "end": 133,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "email_id": "carbon-first-contact-zh",
+      "expected": [
+        "product_interest"
+      ],
+      "methods": {
+        "rules": {
+          "predicted": [
+            "product_interest"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "carbon-first-contact-zh",
+              "customer_id": "PROBE-2",
+              "date": "2026-12-10",
+              "category": "product_interest",
+              "evidence": "您好，我们做钻井液材料，想了解贵司是否供应石墨粉？",
+              "start": 0,
+              "end": 25,
+              "products": [
+                "Graphite powder"
+              ],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "tfidf": {
+          "predicted": [
+            "product_interest"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "carbon-first-contact-zh",
+              "customer_id": "PROBE-2",
+              "date": "2026-12-10",
+              "category": "product_interest",
+              "evidence": "您好，我们做钻井液材料，想了解贵司是否供应石墨粉？",
+              "start": 0,
+              "end": 25,
+              "products": [
+                "Graphite powder"
+              ],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "gemini": {
+          "predicted": [
+            "product_interest"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "carbon-first-contact-zh",
+              "customer_id": "PROBE-2",
+              "date": "2026-12-10",
+              "category": "product_interest",
+              "evidence": "您好，我们做钻井液材料，想了解贵司是否供应石墨粉？",
+              "start": 0,
+              "end": 25,
+              "products": [
+                "Graphite powder"
+              ],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "email_id": "explicit-quote",
+      "expected": [
+        "quote_request"
+      ],
+      "methods": {
+        "rules": {
+          "predicted": [
+            "quote_request"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "explicit-quote",
+              "customer_id": "PROBE-3",
+              "date": "2026-12-10",
+              "category": "quote_request",
+              "evidence": "Please quote your delivered price for 25 tonnes of synthetic graphite to Houston.",
+              "start": 0,
+              "end": 81,
+              "products": [
+                "Synthetic graphite"
+              ],
+              "quantity": "25 tonnes",
+              "timing": null,
+              "quantity_mentions": [
+                {
+                  "text": "25 tonnes",
+                  "value": "25",
+                  "unit": "tonnes",
+                  "role": "material",
+                  "start": 38,
+                  "end": 47
+                }
+              ],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "tfidf": {
+          "predicted": [
+            "quote_request"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "explicit-quote",
+              "customer_id": "PROBE-3",
+              "date": "2026-12-10",
+              "category": "quote_request",
+              "evidence": "Please quote your delivered price for 25 tonnes of synthetic graphite to Houston.",
+              "start": 0,
+              "end": 81,
+              "products": [
+                "Synthetic graphite"
+              ],
+              "quantity": "25 tonnes",
+              "timing": null,
+              "quantity_mentions": [
+                {
+                  "text": "25 tonnes",
+                  "value": "25",
+                  "unit": "tonnes",
+                  "role": "material",
+                  "start": 38,
+                  "end": 47
+                }
+              ],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "gemini": {
+          "predicted": [
+            "quote_request"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "explicit-quote",
+              "customer_id": "PROBE-3",
+              "date": "2026-12-10",
+              "category": "quote_request",
+              "evidence": "Please quote your delivered price for 25 tonnes of synthetic graphite to Houston.",
+              "start": 0,
+              "end": 81,
+              "products": [
+                "Synthetic graphite"
+              ],
+              "quantity": "25 tonnes",
+              "timing": null,
+              "quantity_mentions": [
+                {
+                  "text": "25 tonnes",
+                  "value": "25",
+                  "unit": "tonnes",
+                  "role": "material",
+                  "start": 38,
+                  "end": 47
+                }
+              ],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "email_id": "explicit-quote-zh",
+      "expected": [
+        "quote_request"
+      ],
+      "methods": {
+        "rules": {
+          "predicted": [
+            "quote_request"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "explicit-quote-zh",
+              "customer_id": "PROBE-4",
+              "date": "2026-12-10",
+              "category": "quote_request",
+              "evidence": "请提供25吨增碳剂的到货报价，收货地为青岛。",
+              "start": 0,
+              "end": 22,
+              "products": [
+                "Carbon additive"
+              ],
+              "quantity": "25 吨",
+              "timing": null,
+              "quantity_mentions": [
+                {
+                  "text": "25吨",
+                  "value": "25",
+                  "unit": "吨",
+                  "role": "material",
+                  "start": 3,
+                  "end": 6
+                }
+              ],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "tfidf": {
+          "predicted": [
+            "quote_request"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "explicit-quote-zh",
+              "customer_id": "PROBE-4",
+              "date": "2026-12-10",
+              "category": "quote_request",
+              "evidence": "请提供25吨增碳剂的到货报价，收货地为青岛。",
+              "start": 0,
+              "end": 22,
+              "products": [
+                "Carbon additive"
+              ],
+              "quantity": "25 吨",
+              "timing": null,
+              "quantity_mentions": [
+                {
+                  "text": "25吨",
+                  "value": "25",
+                  "unit": "吨",
+                  "role": "material",
+                  "start": 3,
+                  "end": 6
+                }
+              ],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "gemini": {
+          "predicted": [
+            "quote_request"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "explicit-quote-zh",
+              "customer_id": "PROBE-4",
+              "date": "2026-12-10",
+              "category": "quote_request",
+              "evidence": "请提供25吨增碳剂的到货报价，收货地为青岛。",
+              "start": 0,
+              "end": 22,
+              "products": [
+                "Carbon additive"
+              ],
+              "quantity": "25 吨",
+              "timing": null,
+              "quantity_mentions": [
+                {
+                  "text": "25吨",
+                  "value": "25",
+                  "unit": "吨",
+                  "role": "material",
+                  "start": 3,
+                  "end": 6
+                }
+              ],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "email_id": "future-plan",
+      "expected": [
+        "purchase_plan"
+      ],
+      "methods": {
+        "rules": {
+          "predicted": [
+            "purchase_plan"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "future-plan",
+              "customer_id": "PROBE-5",
+              "date": "2026-12-10",
+              "category": "purchase_plan",
+              "evidence": "We have decided to purchase 50 tonnes of graphitized petroleum coke next quarter.",
+              "start": 0,
+              "end": 81,
+              "products": [
+                "Graphitized petroleum coke"
+              ],
+              "quantity": "50 tonnes",
+              "timing": "next quarter",
+              "quantity_mentions": [
+                {
+                  "text": "50 tonnes",
+                  "value": "50",
+                  "unit": "tonnes",
+                  "role": "material",
+                  "start": 28,
+                  "end": 37
+                }
+              ],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "tfidf": {
+          "predicted": [
+            "purchase_plan"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "future-plan",
+              "customer_id": "PROBE-5",
+              "date": "2026-12-10",
+              "category": "purchase_plan",
+              "evidence": "We have decided to purchase 50 tonnes of graphitized petroleum coke next quarter.",
+              "start": 0,
+              "end": 81,
+              "products": [
+                "Graphitized petroleum coke"
+              ],
+              "quantity": "50 tonnes",
+              "timing": "next quarter",
+              "quantity_mentions": [
+                {
+                  "text": "50 tonnes",
+                  "value": "50",
+                  "unit": "tonnes",
+                  "role": "material",
+                  "start": 28,
+                  "end": 37
+                }
+              ],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "gemini": {
+          "predicted": [
+            "purchase_plan"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "future-plan",
+              "customer_id": "PROBE-5",
+              "date": "2026-12-10",
+              "category": "purchase_plan",
+              "evidence": "We have decided to purchase 50 tonnes of graphitized petroleum coke next quarter.",
+              "start": 0,
+              "end": 81,
+              "products": [
+                "Graphitized petroleum coke"
+              ],
+              "quantity": "50 tonnes",
+              "timing": "next quarter",
+              "quantity_mentions": [
+                {
+                  "text": "50 tonnes",
+                  "value": "50",
+                  "unit": "tonnes",
+                  "role": "material",
+                  "start": 28,
+                  "end": 37
+                }
+              ],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "email_id": "firm-order",
+      "expected": [
+        "order_placement"
+      ],
+      "methods": {
+        "rules": {
+          "predicted": [
+            "order_placement"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "firm-order",
+              "customer_id": "PROBE-6",
+              "date": "2026-12-10",
+              "category": "order_placement",
+              "evidence": "We hereby place a firm order for 40 tonnes of flake graphite.",
+              "start": 0,
+              "end": 61,
+              "products": [
+                "Flake graphite"
+              ],
+              "quantity": "40 tonnes",
+              "timing": null,
+              "quantity_mentions": [
+                {
+                  "text": "40 tonnes",
+                  "value": "40",
+                  "unit": "tonnes",
+                  "role": "material",
+                  "start": 33,
+                  "end": 42
+                }
+              ],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "tfidf": {
+          "predicted": [
+            "order_placement"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "firm-order",
+              "customer_id": "PROBE-6",
+              "date": "2026-12-10",
+              "category": "order_placement",
+              "evidence": "We hereby place a firm order for 40 tonnes of flake graphite.",
+              "start": 0,
+              "end": 61,
+              "products": [
+                "Flake graphite"
+              ],
+              "quantity": "40 tonnes",
+              "timing": null,
+              "quantity_mentions": [
+                {
+                  "text": "40 tonnes",
+                  "value": "40",
+                  "unit": "tonnes",
+                  "role": "material",
+                  "start": 33,
+                  "end": 42
+                }
+              ],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "gemini": {
+          "predicted": [
+            "order_placement"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "firm-order",
+              "customer_id": "PROBE-6",
+              "date": "2026-12-10",
+              "category": "order_placement",
+              "evidence": "We hereby place a firm order for 40 tonnes of flake graphite.",
+              "start": 0,
+              "end": 61,
+              "products": [
+                "Flake graphite"
+              ],
+              "quantity": "40 tonnes",
+              "timing": null,
+              "quantity_mentions": [
+                {
+                  "text": "40 tonnes",
+                  "value": "40",
+                  "unit": "tonnes",
+                  "role": "material",
+                  "start": 33,
+                  "end": 42
+                }
+              ],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "email_id": "chasing-quote",
+      "expected": [
+        "follow_up"
+      ],
+      "methods": {
+        "rules": {
+          "predicted": [
+            "follow_up"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "chasing-quote",
+              "customer_id": "PROBE-7",
+              "date": "2026-12-10",
+              "category": "follow_up",
+              "evidence": "Following up on our previous email: can you update us on the graphite quotation requested last week?",
+              "start": 0,
+              "end": 100,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "tfidf": {
+          "predicted": [
+            "follow_up"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "chasing-quote",
+              "customer_id": "PROBE-7",
+              "date": "2026-12-10",
+              "category": "follow_up",
+              "evidence": "Following up on our previous email: can you update us on the graphite quotation requested last week?",
+              "start": 0,
+              "end": 100,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "gemini": {
+          "predicted": [
+            "follow_up"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "chasing-quote",
+              "customer_id": "PROBE-7",
+              "date": "2026-12-10",
+              "category": "follow_up",
+              "evidence": "Following up on our previous email: can you update us on the graphite quotation requested last week?",
+              "start": 0,
+              "end": 100,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "email_id": "unresolved-quality",
+      "expected": [
+        "complaint"
+      ],
+      "methods": {
+        "rules": {
+          "predicted": [
+            "complaint"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "unresolved-quality",
+              "customer_id": "PROBE-8",
+              "date": "2026-12-10",
+              "category": "complaint",
+              "evidence": "The delivered graphite powder is out of specification and the quality issue remains unresolved.",
+              "start": 0,
+              "end": 95,
+              "products": [
+                "Graphite powder"
+              ],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "tfidf": {
+          "predicted": [
+            "complaint"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "unresolved-quality",
+              "customer_id": "PROBE-8",
+              "date": "2026-12-10",
+              "category": "complaint",
+              "evidence": "The delivered graphite powder is out of specification and the quality issue remains unresolved.",
+              "start": 0,
+              "end": 95,
+              "products": [
+                "Graphite powder"
+              ],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "gemini": {
+          "predicted": [
+            "complaint"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "unresolved-quality",
+              "customer_id": "PROBE-8",
+              "date": "2026-12-10",
+              "category": "complaint",
+              "evidence": "The delivered graphite powder is out of specification and the quality issue remains unresolved.",
+              "start": 0,
+              "end": 95,
+              "products": [
+                "Graphite powder"
+              ],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "email_id": "closed-quality",
+      "expected": [
+        "regular"
+      ],
+      "methods": {
+        "rules": {
+          "predicted": [
+            "regular"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "closed-quality",
+              "customer_id": "PROBE-9",
+              "date": "2026-12-10",
+              "category": "regular",
+              "evidence": "Our former complaint about graphite powder has been fully resolved; this is only an acknowledgment.",
+              "start": 0,
+              "end": 99,
+              "products": [
+                "Graphite powder"
+              ],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "tfidf": {
+          "predicted": [
+            "regular"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "closed-quality",
+              "customer_id": "PROBE-9",
+              "date": "2026-12-10",
+              "category": "regular",
+              "evidence": "Our former complaint about graphite powder has been fully resolved; this is only an acknowledgment.",
+              "start": 0,
+              "end": 99,
+              "products": [
+                "Graphite powder"
+              ],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "gemini": {
+          "predicted": [
+            "regular"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "closed-quality",
+              "customer_id": "PROBE-9",
+              "date": "2026-12-10",
+              "category": "regular",
+              "evidence": "Our former complaint about graphite powder has been fully resolved; this is only an acknowledgment.",
+              "start": 0,
+              "end": 99,
+              "products": [
+                "Graphite powder"
+              ],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "email_id": "fraudulent-prize",
+      "expected": [
+        "junk"
+      ],
+      "methods": {
+        "rules": {
+          "predicted": [
+            "junk"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "fraudulent-prize",
+              "customer_id": "PROBE-10",
+              "date": "2026-12-10",
+              "category": "junk",
+              "evidence": "Congratulations, lottery winner: send your bank password and an advance fee to claim your cash prize.",
+              "start": 0,
+              "end": 101,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "tfidf": {
+          "predicted": [
+            "junk"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "fraudulent-prize",
+              "customer_id": "PROBE-10",
+              "date": "2026-12-10",
+              "category": "junk",
+              "evidence": "Congratulations, lottery winner: send your bank password and an advance fee to claim your cash prize.",
+              "start": 0,
+              "end": 101,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "gemini": {
+          "predicted": [
+            "junk"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "fraudulent-prize",
+              "customer_id": "PROBE-10",
+              "date": "2026-12-10",
+              "category": "junk",
+              "evidence": "Congratulations, lottery winner: send your bank password and an advance fee to claim your cash prize.",
+              "start": 0,
+              "end": 101,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "email_id": "real-multi-intent",
+      "expected": [
+        "purchase_plan",
+        "quote_request"
+      ],
+      "methods": {
+        "rules": {
+          "predicted": [
+            "purchase_plan",
+            "quote_request"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "real-multi-intent",
+              "customer_id": "PROBE-11",
+              "date": "2026-12-10",
+              "category": "purchase_plan",
+              "evidence": "We plan to buy 25 tonnes of calcined petroleum coke next month.",
+              "start": 0,
+              "end": 63,
+              "products": [
+                "Calcined petroleum coke"
+              ],
+              "quantity": "25 tonnes",
+              "timing": "next month",
+              "quantity_mentions": [
+                {
+                  "text": "25 tonnes",
+                  "value": "25",
+                  "unit": "tonnes",
+                  "role": "material",
+                  "start": 15,
+                  "end": 24
+                }
+              ],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            },
+            {
+              "email_id": "real-multi-intent",
+              "customer_id": "PROBE-11",
+              "date": "2026-12-10",
+              "category": "quote_request",
+              "evidence": "Please send a written quotation for that quantity.",
+              "start": 64,
+              "end": 114,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "tfidf": {
+          "predicted": [
+            "purchase_plan",
+            "quote_request"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "real-multi-intent",
+              "customer_id": "PROBE-11",
+              "date": "2026-12-10",
+              "category": "purchase_plan",
+              "evidence": "We plan to buy 25 tonnes of calcined petroleum coke next month.",
+              "start": 0,
+              "end": 63,
+              "products": [
+                "Calcined petroleum coke"
+              ],
+              "quantity": "25 tonnes",
+              "timing": "next month",
+              "quantity_mentions": [
+                {
+                  "text": "25 tonnes",
+                  "value": "25",
+                  "unit": "tonnes",
+                  "role": "material",
+                  "start": 15,
+                  "end": 24
+                }
+              ],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            },
+            {
+              "email_id": "real-multi-intent",
+              "customer_id": "PROBE-11",
+              "date": "2026-12-10",
+              "category": "quote_request",
+              "evidence": "Please send a written quotation for that quantity.",
+              "start": 64,
+              "end": 114,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "gemini": {
+          "predicted": [
+            "purchase_plan",
+            "quote_request"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "real-multi-intent",
+              "customer_id": "PROBE-11",
+              "date": "2026-12-10",
+              "category": "purchase_plan",
+              "evidence": "We plan to buy 25 tonnes of calcined petroleum coke next month.",
+              "start": 0,
+              "end": 63,
+              "products": [
+                "Calcined petroleum coke"
+              ],
+              "quantity": "25 tonnes",
+              "timing": "next month",
+              "quantity_mentions": [
+                {
+                  "text": "25 tonnes",
+                  "value": "25",
+                  "unit": "tonnes",
+                  "role": "material",
+                  "start": 15,
+                  "end": 24
+                }
+              ],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            },
+            {
+              "email_id": "real-multi-intent",
+              "customer_id": "PROBE-11",
+              "date": "2026-12-10",
+              "category": "quote_request",
+              "evidence": "Please send a written quotation for that quantity.",
+              "start": 64,
+              "end": 114,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "email_id": "USER-PRICE-SAMPLE",
+      "expected": [
+        "follow_up",
+        "pricing_discussion",
+        "purchase_plan",
+        "sample_request"
+      ],
+      "methods": {
+        "rules": {
+          "predicted": [
+            "follow_up",
+            "pricing_discussion",
+            "purchase_plan",
+            "sample_request"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "USER-PRICE-SAMPLE",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "follow_up",
+              "evidence": "I am writing to catch up on the price about product 45007 we discussed in our previous emails.",
+              "start": 8,
+              "end": 102,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [
+                {
+                  "text": "product 45007",
+                  "start": 52,
+                  "end": 65
+                }
+              ],
+              "price_mentions": [],
+              "trade_terms": []
+            },
+            {
+              "email_id": "USER-PRICE-SAMPLE",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "pricing_discussion",
+              "evidence": "I am writing to catch up on the price about product 45007 we discussed in our previous emails.",
+              "start": 8,
+              "end": 102,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [
+                {
+                  "text": "product 45007",
+                  "start": 52,
+                  "end": 65
+                }
+              ],
+              "price_mentions": [],
+              "trade_terms": []
+            },
+            {
+              "email_id": "USER-PRICE-SAMPLE",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "purchase_plan",
+              "evidence": "We are planning to buy 10 tons a month, and we saw in your last email the price was 100dolars per ton CIF, that's a good start to be honest.",
+              "start": 179,
+              "end": 319,
+              "products": [],
+              "quantity": "10 tons",
+              "timing": null,
+              "quantity_mentions": [
+                {
+                  "text": "10 tons",
+                  "value": "10",
+                  "unit": "tons",
+                  "role": "material",
+                  "start": 202,
+                  "end": 209
+                }
+              ],
+              "product_codes": [],
+              "price_mentions": [
+                {
+                  "text": "100dolars per ton",
+                  "start": 263,
+                  "end": 280
+                }
+              ],
+              "trade_terms": [
+                {
+                  "text": "CIF",
+                  "start": 281,
+                  "end": 284
+                }
+              ]
+            },
+            {
+              "email_id": "USER-PRICE-SAMPLE",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "pricing_discussion",
+              "evidence": "We are planning to buy 10 tons a month, and we saw in your last email the price was 100dolars per ton CIF, that's a good start to be honest.",
+              "start": 179,
+              "end": 319,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [
+                {
+                  "text": "10 tons",
+                  "value": "10",
+                  "unit": "tons",
+                  "role": "material",
+                  "start": 202,
+                  "end": 209
+                }
+              ],
+              "product_codes": [],
+              "price_mentions": [
+                {
+                  "text": "100dolars per ton",
+                  "start": 263,
+                  "end": 280
+                }
+              ],
+              "trade_terms": [
+                {
+                  "text": "CIF",
+                  "start": 281,
+                  "end": 284
+                }
+              ]
+            },
+            {
+              "email_id": "USER-PRICE-SAMPLE",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "sample_request",
+              "evidence": "Can you send us a sample of 2kg over so we can quickly check if your product actually fits our requirements?",
+              "start": 320,
+              "end": 428,
+              "products": [],
+              "quantity": "2 kg",
+              "timing": null,
+              "quantity_mentions": [
+                {
+                  "text": "2kg",
+                  "value": "2",
+                  "unit": "kg",
+                  "role": "sample",
+                  "start": 348,
+                  "end": 351
+                }
+              ],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "tfidf": {
+          "predicted": [
+            "follow_up",
+            "pricing_discussion",
+            "purchase_plan",
+            "sample_request"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "USER-PRICE-SAMPLE",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "follow_up",
+              "evidence": "I am writing to catch up on the price about product 45007 we discussed in our previous emails.",
+              "start": 8,
+              "end": 102,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [
+                {
+                  "text": "product 45007",
+                  "start": 52,
+                  "end": 65
+                }
+              ],
+              "price_mentions": [],
+              "trade_terms": []
+            },
+            {
+              "email_id": "USER-PRICE-SAMPLE",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "purchase_plan",
+              "evidence": "We are planning to buy 10 tons a month, and we saw in your last email the price was 100dolars per ton CIF, that's a good start to be honest.",
+              "start": 179,
+              "end": 319,
+              "products": [],
+              "quantity": "10 tons",
+              "timing": null,
+              "quantity_mentions": [
+                {
+                  "text": "10 tons",
+                  "value": "10",
+                  "unit": "tons",
+                  "role": "material",
+                  "start": 202,
+                  "end": 209
+                }
+              ],
+              "product_codes": [],
+              "price_mentions": [
+                {
+                  "text": "100dolars per ton",
+                  "start": 263,
+                  "end": 280
+                }
+              ],
+              "trade_terms": [
+                {
+                  "text": "CIF",
+                  "start": 281,
+                  "end": 284
+                }
+              ]
+            },
+            {
+              "email_id": "USER-PRICE-SAMPLE",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "pricing_discussion",
+              "evidence": "We are planning to buy 10 tons a month, and we saw in your last email the price was 100dolars per ton CIF, that's a good start to be honest.",
+              "start": 179,
+              "end": 319,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [
+                {
+                  "text": "10 tons",
+                  "value": "10",
+                  "unit": "tons",
+                  "role": "material",
+                  "start": 202,
+                  "end": 209
+                }
+              ],
+              "product_codes": [],
+              "price_mentions": [
+                {
+                  "text": "100dolars per ton",
+                  "start": 263,
+                  "end": 280
+                }
+              ],
+              "trade_terms": [
+                {
+                  "text": "CIF",
+                  "start": 281,
+                  "end": 284
+                }
+              ]
+            },
+            {
+              "email_id": "USER-PRICE-SAMPLE",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "sample_request",
+              "evidence": "Can you send us a sample of 2kg over so we can quickly check if your product actually fits our requirements?",
+              "start": 320,
+              "end": 428,
+              "products": [],
+              "quantity": "2 kg",
+              "timing": null,
+              "quantity_mentions": [
+                {
+                  "text": "2kg",
+                  "value": "2",
+                  "unit": "kg",
+                  "role": "sample",
+                  "start": 348,
+                  "end": 351
+                }
+              ],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "gemini": {
+          "predicted": [
+            "follow_up",
+            "pricing_discussion",
+            "purchase_plan",
+            "sample_request"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "USER-PRICE-SAMPLE",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "follow_up",
+              "evidence": "I am writing to catch up on the price about product 45007 we discussed in our previous emails.",
+              "start": 8,
+              "end": 102,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [
+                {
+                  "text": "product 45007",
+                  "start": 52,
+                  "end": 65
+                }
+              ],
+              "price_mentions": [],
+              "trade_terms": []
+            },
+            {
+              "email_id": "USER-PRICE-SAMPLE",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "purchase_plan",
+              "evidence": "We are planning to buy 10 tons a month, and we saw in your last email the price was 100dolars per ton CIF, that's a good start to be honest.",
+              "start": 179,
+              "end": 319,
+              "products": [],
+              "quantity": "10 tons",
+              "timing": null,
+              "quantity_mentions": [
+                {
+                  "text": "10 tons",
+                  "value": "10",
+                  "unit": "tons",
+                  "role": "material",
+                  "start": 202,
+                  "end": 209
+                }
+              ],
+              "product_codes": [],
+              "price_mentions": [
+                {
+                  "text": "100dolars per ton",
+                  "start": 263,
+                  "end": 280
+                }
+              ],
+              "trade_terms": [
+                {
+                  "text": "CIF",
+                  "start": 281,
+                  "end": 284
+                }
+              ]
+            },
+            {
+              "email_id": "USER-PRICE-SAMPLE",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "pricing_discussion",
+              "evidence": "We are planning to buy 10 tons a month, and we saw in your last email the price was 100dolars per ton CIF, that's a good start to be honest.",
+              "start": 179,
+              "end": 319,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [
+                {
+                  "text": "10 tons",
+                  "value": "10",
+                  "unit": "tons",
+                  "role": "material",
+                  "start": 202,
+                  "end": 209
+                }
+              ],
+              "product_codes": [],
+              "price_mentions": [
+                {
+                  "text": "100dolars per ton",
+                  "start": 263,
+                  "end": 280
+                }
+              ],
+              "trade_terms": [
+                {
+                  "text": "CIF",
+                  "start": 281,
+                  "end": 284
+                }
+              ]
+            },
+            {
+              "email_id": "USER-PRICE-SAMPLE",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "sample_request",
+              "evidence": "Can you send us a sample of 2kg over so we can quickly check if your product actually fits our requirements?",
+              "start": 320,
+              "end": 428,
+              "products": [],
+              "quantity": "2 kg",
+              "timing": null,
+              "quantity_mentions": [
+                {
+                  "text": "2kg",
+                  "value": "2",
+                  "unit": "kg",
+                  "role": "sample",
+                  "start": 348,
+                  "end": 351
+                }
+              ],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "email_id": "ZH-PRICE-SAMPLE",
+      "expected": [
+        "follow_up",
+        "pricing_discussion",
+        "purchase_plan",
+        "sample_request"
+      ],
+      "methods": {
+        "rules": {
+          "predicted": [
+            "follow_up",
+            "pricing_discussion",
+            "purchase_plan",
+            "sample_request"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "ZH-PRICE-SAMPLE",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "follow_up",
+              "evidence": "继续此前关于牌号X82的价格讨论，上一轮每吨880美元CIF报价是个好的起点。",
+              "start": 0,
+              "end": 39,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [
+                {
+                  "text": "牌号X82",
+                  "start": 6,
+                  "end": 11
+                }
+              ],
+              "price_mentions": [
+                {
+                  "text": "880美元",
+                  "start": 22,
+                  "end": 27
+                }
+              ],
+              "trade_terms": []
+            },
+            {
+              "email_id": "ZH-PRICE-SAMPLE",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "pricing_discussion",
+              "evidence": "继续此前关于牌号X82的价格讨论，上一轮每吨880美元CIF报价是个好的起点。",
+              "start": 0,
+              "end": 39,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [
+                {
+                  "text": "牌号X82",
+                  "start": 6,
+                  "end": 11
+                }
+              ],
+              "price_mentions": [
+                {
+                  "text": "880美元",
+                  "start": 22,
+                  "end": 27
+                }
+              ],
+              "trade_terms": []
+            },
+            {
+              "email_id": "ZH-PRICE-SAMPLE",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "purchase_plan",
+              "evidence": "我们计划每月采购20吨，前提是测试通过。",
+              "start": 39,
+              "end": 59,
+              "products": [],
+              "quantity": "20 吨",
+              "timing": "每月",
+              "quantity_mentions": [
+                {
+                  "text": "20吨",
+                  "value": "20",
+                  "unit": "吨",
+                  "role": "material",
+                  "start": 47,
+                  "end": 50
+                }
+              ],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            },
+            {
+              "email_id": "ZH-PRICE-SAMPLE",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "sample_request",
+              "evidence": "请寄送2公斤样品用于实验室试验。",
+              "start": 59,
+              "end": 75,
+              "products": [],
+              "quantity": "2 公斤",
+              "timing": null,
+              "quantity_mentions": [
+                {
+                  "text": "2公斤",
+                  "value": "2",
+                  "unit": "公斤",
+                  "role": "sample",
+                  "start": 62,
+                  "end": 65
+                }
+              ],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "tfidf": {
+          "predicted": [
+            "follow_up",
+            "pricing_discussion",
+            "purchase_plan",
+            "sample_request"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "ZH-PRICE-SAMPLE",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "follow_up",
+              "evidence": "继续此前关于牌号X82的价格讨论，上一轮每吨880美元CIF报价是个好的起点。",
+              "start": 0,
+              "end": 39,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [
+                {
+                  "text": "牌号X82",
+                  "start": 6,
+                  "end": 11
+                }
+              ],
+              "price_mentions": [
+                {
+                  "text": "880美元",
+                  "start": 22,
+                  "end": 27
+                }
+              ],
+              "trade_terms": []
+            },
+            {
+              "email_id": "ZH-PRICE-SAMPLE",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "pricing_discussion",
+              "evidence": "继续此前关于牌号X82的价格讨论，上一轮每吨880美元CIF报价是个好的起点。",
+              "start": 0,
+              "end": 39,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [
+                {
+                  "text": "牌号X82",
+                  "start": 6,
+                  "end": 11
+                }
+              ],
+              "price_mentions": [
+                {
+                  "text": "880美元",
+                  "start": 22,
+                  "end": 27
+                }
+              ],
+              "trade_terms": []
+            },
+            {
+              "email_id": "ZH-PRICE-SAMPLE",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "purchase_plan",
+              "evidence": "我们计划每月采购20吨，前提是测试通过。",
+              "start": 39,
+              "end": 59,
+              "products": [],
+              "quantity": "20 吨",
+              "timing": "每月",
+              "quantity_mentions": [
+                {
+                  "text": "20吨",
+                  "value": "20",
+                  "unit": "吨",
+                  "role": "material",
+                  "start": 47,
+                  "end": 50
+                }
+              ],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            },
+            {
+              "email_id": "ZH-PRICE-SAMPLE",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "sample_request",
+              "evidence": "请寄送2公斤样品用于实验室试验。",
+              "start": 59,
+              "end": 75,
+              "products": [],
+              "quantity": "2 公斤",
+              "timing": null,
+              "quantity_mentions": [
+                {
+                  "text": "2公斤",
+                  "value": "2",
+                  "unit": "公斤",
+                  "role": "sample",
+                  "start": 62,
+                  "end": 65
+                }
+              ],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "gemini": {
+          "predicted": [
+            "follow_up",
+            "pricing_discussion",
+            "purchase_plan",
+            "sample_request"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "ZH-PRICE-SAMPLE",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "follow_up",
+              "evidence": "继续此前关于牌号X82的价格讨论，上一轮每吨880美元CIF报价是个好的起点。",
+              "start": 0,
+              "end": 39,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [
+                {
+                  "text": "牌号X82",
+                  "start": 6,
+                  "end": 11
+                }
+              ],
+              "price_mentions": [
+                {
+                  "text": "880美元",
+                  "start": 22,
+                  "end": 27
+                }
+              ],
+              "trade_terms": []
+            },
+            {
+              "email_id": "ZH-PRICE-SAMPLE",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "pricing_discussion",
+              "evidence": "继续此前关于牌号X82的价格讨论，上一轮每吨880美元CIF报价是个好的起点。",
+              "start": 0,
+              "end": 39,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [
+                {
+                  "text": "牌号X82",
+                  "start": 6,
+                  "end": 11
+                }
+              ],
+              "price_mentions": [
+                {
+                  "text": "880美元",
+                  "start": 22,
+                  "end": 27
+                }
+              ],
+              "trade_terms": []
+            },
+            {
+              "email_id": "ZH-PRICE-SAMPLE",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "purchase_plan",
+              "evidence": "我们计划每月采购20吨，前提是测试通过。",
+              "start": 39,
+              "end": 59,
+              "products": [],
+              "quantity": "20 吨",
+              "timing": "每月",
+              "quantity_mentions": [
+                {
+                  "text": "20吨",
+                  "value": "20",
+                  "unit": "吨",
+                  "role": "material",
+                  "start": 47,
+                  "end": 50
+                }
+              ],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            },
+            {
+              "email_id": "ZH-PRICE-SAMPLE",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "sample_request",
+              "evidence": "请寄送2公斤样品用于实验室试验。",
+              "start": 59,
+              "end": 75,
+              "products": [],
+              "quantity": "2 公斤",
+              "timing": null,
+              "quantity_mentions": [
+                {
+                  "text": "2公斤",
+                  "value": "2",
+                  "unit": "公斤",
+                  "role": "sample",
+                  "start": 62,
+                  "end": 65
+                }
+              ],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "email_id": "SAMPLE-ONLY",
+      "expected": [
+        "sample_request"
+      ],
+      "methods": {
+        "rules": {
+          "predicted": [
+            "sample_request"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "SAMPLE-ONLY",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "sample_request",
+              "evidence": "Could you send a 1.5 kg sample of grade K91 for testing?",
+              "start": 0,
+              "end": 56,
+              "products": [],
+              "quantity": "1.5 kg",
+              "timing": null,
+              "quantity_mentions": [
+                {
+                  "text": "1.5 kg",
+                  "value": "1.5",
+                  "unit": "kg",
+                  "role": "sample",
+                  "start": 17,
+                  "end": 23
+                }
+              ],
+              "product_codes": [
+                {
+                  "text": "grade K91",
+                  "start": 34,
+                  "end": 43
+                }
+              ],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "tfidf": {
+          "predicted": [
+            "quote_request",
+            "sample_request"
+          ],
+          "exact_match": false,
+          "findings": [
+            {
+              "email_id": "SAMPLE-ONLY",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "quote_request",
+              "evidence": "Could you send a 1.5 kg sample of grade K91 for testing?",
+              "start": 0,
+              "end": 56,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [
+                {
+                  "text": "1.5 kg",
+                  "value": "1.5",
+                  "unit": "kg",
+                  "role": "sample",
+                  "start": 17,
+                  "end": 23
+                }
+              ],
+              "product_codes": [
+                {
+                  "text": "grade K91",
+                  "start": 34,
+                  "end": 43
+                }
+              ],
+              "price_mentions": [],
+              "trade_terms": []
+            },
+            {
+              "email_id": "SAMPLE-ONLY",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "sample_request",
+              "evidence": "Could you send a 1.5 kg sample of grade K91 for testing?",
+              "start": 0,
+              "end": 56,
+              "products": [],
+              "quantity": "1.5 kg",
+              "timing": null,
+              "quantity_mentions": [
+                {
+                  "text": "1.5 kg",
+                  "value": "1.5",
+                  "unit": "kg",
+                  "role": "sample",
+                  "start": 17,
+                  "end": 23
+                }
+              ],
+              "product_codes": [
+                {
+                  "text": "grade K91",
+                  "start": 34,
+                  "end": 43
+                }
+              ],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "gemini": {
+          "predicted": [
+            "sample_request"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "SAMPLE-ONLY",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "sample_request",
+              "evidence": "Could you send a 1.5 kg sample of grade K91 for testing?",
+              "start": 0,
+              "end": 56,
+              "products": [],
+              "quantity": "1.5 kg",
+              "timing": null,
+              "quantity_mentions": [
+                {
+                  "text": "1.5 kg",
+                  "value": "1.5",
+                  "unit": "kg",
+                  "role": "sample",
+                  "start": 17,
+                  "end": 23
+                }
+              ],
+              "product_codes": [
+                {
+                  "text": "grade K91",
+                  "start": 34,
+                  "end": 43
+                }
+              ],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "email_id": "SAMPLE-CHASE",
+      "expected": [
+        "follow_up"
+      ],
+      "methods": {
+        "rules": {
+          "predicted": [
+            "follow_up"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "SAMPLE-CHASE",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "follow_up",
+              "evidence": "Any update on the sample requested last week?",
+              "start": 0,
+              "end": 45,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "tfidf": {
+          "predicted": [
+            "follow_up"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "SAMPLE-CHASE",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "follow_up",
+              "evidence": "Any update on the sample requested last week?",
+              "start": 0,
+              "end": 45,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "gemini": {
+          "predicted": [
+            "follow_up"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "SAMPLE-CHASE",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "follow_up",
+              "evidence": "Any update on the sample requested last week?",
+              "start": 0,
+              "end": 45,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "email_id": "PRICE-ONLY",
+      "expected": [
+        "pricing_discussion"
+      ],
+      "methods": {
+        "rules": {
+          "predicted": [
+            "pricing_discussion"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "PRICE-ONLY",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "pricing_discussion",
+              "evidence": "Could you reduce your previous price of 900 dollars per ton?",
+              "start": 0,
+              "end": 60,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [
+                {
+                  "text": "900 dollars per ton",
+                  "start": 40,
+                  "end": 59
+                }
+              ],
+              "trade_terms": []
+            }
+          ]
+        },
+        "tfidf": {
+          "predicted": [
+            "pricing_discussion",
+            "quote_request"
+          ],
+          "exact_match": false,
+          "findings": [
+            {
+              "email_id": "PRICE-ONLY",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "quote_request",
+              "evidence": "Could you reduce your previous price of 900 dollars per ton?",
+              "start": 0,
+              "end": 60,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [
+                {
+                  "text": "900 dollars per ton",
+                  "start": 40,
+                  "end": 59
+                }
+              ],
+              "trade_terms": []
+            },
+            {
+              "email_id": "PRICE-ONLY",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "pricing_discussion",
+              "evidence": "Could you reduce your previous price of 900 dollars per ton?",
+              "start": 0,
+              "end": 60,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [
+                {
+                  "text": "900 dollars per ton",
+                  "start": 40,
+                  "end": 59
+                }
+              ],
+              "trade_terms": []
+            }
+          ]
+        },
+        "gemini": {
+          "predicted": [
+            "pricing_discussion"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "PRICE-ONLY",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "pricing_discussion",
+              "evidence": "Could you reduce your previous price of 900 dollars per ton?",
+              "start": 0,
+              "end": 60,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [
+                {
+                  "text": "900 dollars per ton",
+                  "start": 40,
+                  "end": 59
+                }
+              ],
+              "trade_terms": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "email_id": "QUOTE-REVISED",
+      "expected": [
+        "pricing_discussion",
+        "quote_request"
+      ],
+      "methods": {
+        "rules": {
+          "predicted": [
+            "pricing_discussion",
+            "quote_request"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "QUOTE-REVISED",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "quote_request",
+              "evidence": "Could you reduce the previous price and send a revised quotation?",
+              "start": 0,
+              "end": 65,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            },
+            {
+              "email_id": "QUOTE-REVISED",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "pricing_discussion",
+              "evidence": "Could you reduce the previous price and send a revised quotation?",
+              "start": 0,
+              "end": 65,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "tfidf": {
+          "predicted": [
+            "follow_up",
+            "pricing_discussion",
+            "quote_request"
+          ],
+          "exact_match": false,
+          "findings": [
+            {
+              "email_id": "QUOTE-REVISED",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "follow_up",
+              "evidence": "Could you reduce the previous price and send a revised quotation?",
+              "start": 0,
+              "end": 65,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            },
+            {
+              "email_id": "QUOTE-REVISED",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "quote_request",
+              "evidence": "Could you reduce the previous price and send a revised quotation?",
+              "start": 0,
+              "end": 65,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            },
+            {
+              "email_id": "QUOTE-REVISED",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "pricing_discussion",
+              "evidence": "Could you reduce the previous price and send a revised quotation?",
+              "start": 0,
+              "end": 65,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "gemini": {
+          "predicted": [
+            "pricing_discussion",
+            "quote_request"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "QUOTE-REVISED",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "quote_request",
+              "evidence": "Could you reduce the previous price and send a revised quotation?",
+              "start": 0,
+              "end": 65,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            },
+            {
+              "email_id": "QUOTE-REVISED",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "pricing_discussion",
+              "evidence": "Could you reduce the previous price and send a revised quotation?",
+              "start": 0,
+              "end": 65,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "email_id": "QUOTE-HISTORY",
+      "expected": [
+        "regular"
+      ],
+      "methods": {
+        "rules": {
+          "predicted": [
+            "regular"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "QUOTE-HISTORY",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "regular",
+              "evidence": "For your records, the request has been cancelled.",
+              "start": 0,
+              "end": 49,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "tfidf": {
+          "predicted": [
+            "regular"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "QUOTE-HISTORY",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "regular",
+              "evidence": "For your records, the request has been cancelled.",
+              "start": 0,
+              "end": 49,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "gemini": {
+          "predicted": [
+            "regular"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "QUOTE-HISTORY",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "regular",
+              "evidence": "For your records, the request has been cancelled.",
+              "start": 0,
+              "end": 49,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "email_id": "SCAM-WARNING",
+      "expected": [
+        "regular"
+      ],
+      "methods": {
+        "rules": {
+          "predicted": [
+            "regular"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "SCAM-WARNING",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "regular",
+              "evidence": "Please ignore the quoted scam below.",
+              "start": 0,
+              "end": 36,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "tfidf": {
+          "predicted": [
+            "regular"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "SCAM-WARNING",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "regular",
+              "evidence": "Please ignore the quoted scam below.",
+              "start": 0,
+              "end": 36,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "gemini": {
+          "predicted": [
+            "regular"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "SCAM-WARNING",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "regular",
+              "evidence": "Please ignore the quoted scam below.",
+              "start": 0,
+              "end": 36,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "email_id": "SAMPLE-RECEIVED",
+      "expected": [
+        "regular"
+      ],
+      "methods": {
+        "rules": {
+          "predicted": [
+            "regular"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "SAMPLE-RECEIVED",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "regular",
+              "evidence": "The sample has already arrived; no new sample is needed.",
+              "start": 0,
+              "end": 56,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "tfidf": {
+          "predicted": [
+            "regular"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "SAMPLE-RECEIVED",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "regular",
+              "evidence": "The sample has already arrived; no new sample is needed.",
+              "start": 0,
+              "end": 56,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "gemini": {
+          "predicted": [
+            "regular"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "SAMPLE-RECEIVED",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "regular",
+              "evidence": "The sample has already arrived; no new sample is needed.",
+              "start": 0,
+              "end": 56,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "email_id": "TENTATIVE-PLAN",
+      "expected": [
+        "purchase_plan"
+      ],
+      "methods": {
+        "rules": {
+          "predicted": [
+            "purchase_plan"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "TENTATIVE-PLAN",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "purchase_plan",
+              "evidence": "We plan to purchase 40 tonnes if the tests pass.",
+              "start": 0,
+              "end": 48,
+              "products": [],
+              "quantity": "40 tonnes",
+              "timing": null,
+              "quantity_mentions": [
+                {
+                  "text": "40 tonnes",
+                  "value": "40",
+                  "unit": "tonnes",
+                  "role": "material",
+                  "start": 20,
+                  "end": 29
+                }
+              ],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "tfidf": {
+          "predicted": [
+            "purchase_plan"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "TENTATIVE-PLAN",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "purchase_plan",
+              "evidence": "We plan to purchase 40 tonnes if the tests pass.",
+              "start": 0,
+              "end": 48,
+              "products": [],
+              "quantity": "40 tonnes",
+              "timing": null,
+              "quantity_mentions": [
+                {
+                  "text": "40 tonnes",
+                  "value": "40",
+                  "unit": "tonnes",
+                  "role": "material",
+                  "start": 20,
+                  "end": 29
+                }
+              ],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "gemini": {
+          "predicted": [
+            "purchase_plan"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "TENTATIVE-PLAN",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "purchase_plan",
+              "evidence": "We plan to purchase 40 tonnes if the tests pass.",
+              "start": 0,
+              "end": 48,
+              "products": [],
+              "quantity": "40 tonnes",
+              "timing": null,
+              "quantity_mentions": [
+                {
+                  "text": "40 tonnes",
+                  "value": "40",
+                  "unit": "tonnes",
+                  "role": "material",
+                  "start": 20,
+                  "end": 29
+                }
+              ],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "email_id": "HYPOTHETICAL-PLAN",
+      "expected": [
+        "regular"
+      ],
+      "methods": {
+        "rules": {
+          "predicted": [
+            "regular"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "HYPOTHETICAL-PLAN",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "regular",
+              "evidence": "We might consider graphite someday; no sourcing decision has been made.",
+              "start": 0,
+              "end": 71,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "tfidf": {
+          "predicted": [
+            "regular"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "HYPOTHETICAL-PLAN",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "regular",
+              "evidence": "We might consider graphite someday; no sourcing decision has been made.",
+              "start": 0,
+              "end": 71,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        },
+        "gemini": {
+          "predicted": [
+            "regular"
+          ],
+          "exact_match": true,
+          "findings": [
+            {
+              "email_id": "HYPOTHETICAL-PLAN",
+              "customer_id": "DEVELOPMENT",
+              "date": "2026-12-10",
+              "category": "regular",
+              "evidence": "We might consider graphite someday; no sourcing decision has been made.",
+              "start": 0,
+              "end": 71,
+              "products": [],
+              "quantity": null,
+              "timing": null,
+              "quantity_mentions": [],
+              "product_codes": [],
+              "price_mentions": [],
+              "trade_terms": []
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

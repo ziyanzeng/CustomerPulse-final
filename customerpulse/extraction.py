@@ -4,7 +4,7 @@ from pathlib import Path
 from importlib.resources import files
 from collections.abc import Mapping
 from copy import deepcopy
-from .preprocessing import sentences
+from .preprocessing import active_sentences
 from .schemas import Finding
 
 
@@ -45,11 +45,26 @@ def make_finding(email, category, evidence, start, end, rules=None):
     products = tuple(p for p, aliases in rules["products"].items()
                      if any(re.search(alias_pattern(a), evidence, re.I) for a in aliases))
     product_words = "|".join(re.escape(a) for aliases in rules["products"].values() for a in aliases)
-    quantity = re.search(r"(?<!\d)(\d+(?:\.\d+)?)\s*[-–]?\s*(?:个\s*)?(?:(?:" + product_words + r")\s*)?((?:metric\s+)?tonnes?\b|tons?\b|kg\b|kilograms?\b|MT\b|公吨|吨|公斤|千克|units?\b|licenses?\b|seats?\b|个席位|个许可|份许可|套|台|席位|许可证)", evidence, re.I)
+    quantity_pattern = r"(?<!\d)(\d+(?:\.\d+)?)\s*[-–]?\s*(?:个\s*)?(?:(?:" + product_words + r")\s*)?((?:metric\s+)?tonnes?\b|tons?\b|kg\b|kilograms?\b|kilos?\b|grams?\b|g\b|MT\b|公吨|吨|公斤|千克|克|units?\b|licenses?\b|seats?\b|个席位|个许可|份许可|套|台|席位|许可证)"
+    quantities = []
+    for match in re.finditer(quantity_pattern, evidence, re.I):
+        vicinity = evidence[max(0, match.start()-40):min(len(evidence), match.end()+30)]
+        small_unit = bool(re.fullmatch(r'kg|kilograms?|kilos?|grams?|g|公斤|千克|克', match.group(2), re.I))
+        sample = small_unit and re.search(r'sampl|trial|testing|laboratory|\blab\b|样品|试样|小样|试验|测试|实验', vicinity, re.I)
+        role = 'sample' if sample else 'material'
+        quantities.append(dict(text=match.group(),value=match.group(1),unit=match.group(2),role=role,start=start+match.start(),end=start+match.end()))
+    wanted = 'sample' if category == 'sample_request' else 'material'
+    quantity = next((q for q in quantities if q['role'] == wanted), None)
+    def mentions(pattern):
+        return tuple(dict(text=m.group(),start=start+m.start(),end=start+m.end()) for m in re.finditer(pattern,evidence,re.I))
+    codes = mentions(r'\b(?:product|grade|material|code)\s*(?:no\.?\s*)?[#:]?\s*[A-Z]*\d[A-Z0-9-]*\b|(?:牌号|产品编号|产品编码|型号)\s*[A-Za-z0-9-]+')
+    prices = mentions(r'(?:[$€£¥]\s*\d+(?:[.,]\d+)*)|(?:\d+(?:[.,]\d+)*\s*(?:dollars?|dolars?|USD|EUR|RMB|美元|元|欧元)(?:\s*(?:per\s+ton(?:ne)?|/\s*(?:ton(?:ne)?|MT)|每吨|/吨))?)')
+    terms = mentions(r'\b(?:CIF|FOB|CFR|EXW|DAP|DDP|FCA)\b')
     timing = re.search(r"\b(?:next (?:week|month|quarter)|this (?:week|month|quarter)|Q[1-4](?: \d{4})?)\b|\d{4}-\d{2}-\d{2}|\b(?:per month|monthly|in \d+ (?:days?|weeks?|months?)|\d+-month(?: basis)?)\b|每月|\d+个月|(?:下|本|这)(?:周|个月|月|季度)|明年(?:第?[一二三四1-4]季度)?|\d{4}年(?:第?[一二三四1-4]季度)?|周[一二三四五六日天](?:前)?", evidence, re.I)
     return Finding(email.email_id, email.customer_id, email.date, category, evidence, start, end, products,
-                   f"{quantity.group(1)} {quantity.group(2)}" if quantity and category in ("purchase_plan", "order_placement", "quote_request") else None,
-                   timing.group() if timing and category in ("purchase_plan", "follow_up", "order_placement", "quote_request") else None)
+                   f"{quantity['value']} {quantity['unit']}" if quantity and category in ("purchase_plan", "order_placement", "quote_request", "sample_request") else None,
+                   timing.group() if timing and category in ("purchase_plan", "follow_up", "order_placement", "quote_request", "sample_request") else None,
+                   tuple(quantities), codes, prices, terms)
 
 
 def analyze(emails, rules=None, *, method='rules', model=None):
@@ -65,7 +80,7 @@ def analyze(emails, rules=None, *, method='rules', model=None):
         rules = load_rules()
     findings = []
     for email in emails:
-        for evidence, start, end in sentences(email.body):
+        for evidence, start, end in active_sentences(email.body):
             for category, spec in rules["categories"].items():
                 if not any(re.search(p, evidence, re.I) for p in spec["patterns"]):
                     continue
@@ -83,9 +98,10 @@ def normalize_findings(emails, findings, rules=None, *, regular_fallback=False):
         junk=[f for f in mine if f.category == 'junk']
         business=[f for f in mine if f.category not in ('regular','junk')]
         regular=[f for f in mine if f.category == 'regular']
-        chosen=junk or business or regular
+        # Positive business evidence must not be erased by an incidental junk hit.
+        chosen=business or junk or regular
         if not chosen and regular_fallback:
-            spans=list(sentences(email.body))
+            spans=list(active_sentences(email.body))
             if spans:
                 text,start,end=max(spans,key=lambda s:len(s[0]))
                 chosen=[make_finding(email,'regular',text,start,end,rules)]

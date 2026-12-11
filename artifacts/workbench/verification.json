@@ -1,22 +1,27 @@
 {
-  "python_tests": 86,
+  "python_tests": 94,
   "javascript_tests": 9,
   "python_status": "passed",
   "javascript_status": "passed",
-  "dataset_version": "4.0.1",
-  "dataset_fingerprint": "369b71215152e122e100a497eb83f7927893cc004d9838ec41758fa156f31650",
+  "dataset_version": "5.0.0",
+  "dataset_fingerprint": "33a582ca5e65a659f46d1ee380d00f5260ef7f863b0c912ef2e53ccb0612fe58",
   "checks": [
-    "Every category represented equally in English and Chinese within train/validation/test",
-    "Disjoint customer/scenario groups",
-    "86 Python tests, including SDK/CLI/UI parity and initial inquiry regressions",
-    "9 offline annotator DOM tests",
-    "Clean rules-only wheel install outside source tree",
-    "Chrome: independent Live Run buttons preserve other results",
-    "Chrome: reported mineral inquiry yields product_interest only in all three methods",
-    "Chrome: independent Rules dataset button preserves TF-IDF and Gemini cards"
+    "Disjoint customer groups and paired language variants; zero exact-current-text duplicates across splits",
+    "Training-only vocabulary, weights and derived contrasts; stale models/annotations/split runs rejected",
+    "Exact Unicode evidence including emoji, decimals, repeats and quoted-history exclusion",
+    "SDK, CLI and UI agreement; independent method buttons; last live input survives page navigation",
+    "Isolated core wheel installation outside the repository; installed CLI and Chinese sample extraction passed",
+    "Chrome: actual user price/sample email returns four supported categories in all three cards; independent TF-IDF rerun preserves other cards",
+    "94 Python tests and 9 offline annotator DOM tests; export/import, compact autosave and storage failures covered"
   ],
   "limitations": [
-    "Offline file URL workflow covered by DOM tests; no new direct file URL browser round trip claimed",
-    "No independent semantic adjudication of synthetic reference spans"
-  ]
+    "Offline file URL workflow covered by DOM tests; no new direct file URL Chrome round trip claimed",
+    "Independent semantic adjudication pending",
+    "Three short TF-IDF development probes still have extra labels; retained in live-regressions.json"
+  ],
+  "installed_wheel": {
+    "package_version": "3.0.0",
+    "rules_sdk": "passed",
+    "dependencies": "None; isolated core install"
+  }
 }

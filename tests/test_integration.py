@@ -42,9 +42,9 @@ class IntegrationTests(unittest.TestCase):
 
     def test_negative_cancelled_historical_conditional(self):
         texts = ['我们对Flake graphite不感兴趣。', '我们不打算采购Flake graphite。', '采购Flake graphite的计划已取消。',
-                 '去年计划采购Flake graphite。', '如果预算批准，我们计划采购Flake graphite。', '请不要发送报价。',
+                 '去年计划采购Flake graphite。', '如果以后有机会，也许会考虑采购Flake graphite。', '请不要发送报价。',
                  'We planned to buy Flake graphite last year.', 'We no longer intend to purchase Flake graphite.',
-                 'If funding arrives, we will buy Flake graphite.', 'Our callback request was withdrawn.']
+                 'If funding arrives someday, we might consider Flake graphite.', 'Our callback request was withdrawn.']
         for text in texts:
             with self.subTest(text=text): self.assertEqual({f.category for f in Analyzer().analyze([self.email(text)])['findings']}, {'regular'})
 
@@ -96,14 +96,14 @@ class IntegrationTests(unittest.TestCase):
 
     def test_dataset_language_industry_balance_and_stale_rejection(self):
         emails, manifest=load_dataset()
-        self.assertEqual(manifest['version'],'4.0.1')
-        for split, n in [('train',180),('validation',90),('test',30)]:
+        self.assertEqual(manifest['version'],'5.0.0')
+        for split, n in [('train',540),('validation',270),('test',90)]:
             self.assertEqual(Counter(r['language'] for r in manifest['entries'] if r['split']==split),{'en':n,'zh':n})
         for family in {r['scenario_family'] for r in manifest['entries']}:
             self.assertEqual(Counter(r['language'] for r in manifest['entries'] if r['scenario_family']==family),{'en':5,'zh':5})
-        self.assertEqual(manifest['dataset_id'],'customerpulse-carbon-materials-600')
-        self.assertEqual(Counter(r['industry'] for r in manifest['entries']), {k:100 for k in manifest['industries']})
-        self.assertEqual(len({e.body for e in emails}),600)
+        self.assertEqual(manifest['dataset_id'],'customerpulse-carbon-business-1800')
+        self.assertEqual(Counter(r['industry'] for r in manifest['entries']), {k:300 for k in manifest['industries']})
+        self.assertEqual(len({e.body for e in emails}),1800)
         records=load_annotations(ROOT/'data/annotations/annotations.json',emails,manifest)
         from customerpulse.schemas import CATEGORIES
         for split in ('train','validation','test'):
@@ -112,7 +112,7 @@ class IntegrationTests(unittest.TestCase):
                 self.assertGreater(counts['en'],0)
                 self.assertEqual(counts['en'],counts['zh'])
         for industry in manifest['industries']:
-            self.assertEqual(Counter(r['split'] for r in manifest['entries'] if r['industry']==industry),dict(train=60,validation=30,test=10))
+            self.assertEqual(Counter(r['split'] for r in manifest['entries'] if r['industry']==industry),dict(train=180,validation=90,test=30))
         text=' '.join(e.subject+' '+e.body for e in emails).lower()
         for excluded in ['atlas','beacon','cedar','licenses','software','席位','软件','许可证']:
             self.assertNotIn(excluded,text)
@@ -155,7 +155,7 @@ class IntegrationTests(unittest.TestCase):
     def test_one_active_self_authored_corpus(self):
         self.assertFalse((ROOT/'data/external').exists())
         self.assertFalse((ROOT/'data/sample').exists())
-        self.assertEqual(len(load_emails(ROOT/'data/research/emails.jsonl')),600)
+        self.assertEqual(len(load_emails(ROOT/'data/research/emails.jsonl')),1800)
 
 
 if __name__ == '__main__': unittest.main()

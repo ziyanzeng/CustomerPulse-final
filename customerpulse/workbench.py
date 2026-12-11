@@ -18,7 +18,7 @@ from .annotations import load_dataset, load_annotations, dataset_identity, finge
 from .artifacts import write_json
 from .classifier import TrainingConfig, load_model, save_model, train_model, training_digest, predict_probabilities, findings_from_probabilities, validate_threshold
 from .evaluation import score
-from .extraction import load_rules, analyze
+from .extraction import load_rules, analyze, make_finding, normalize_findings
 from .llm import LLMConfig, LLMEngine, PROTOCOL
 from .schemas import CATEGORIES, Finding
 
@@ -155,27 +155,18 @@ class Workspace:
         emails = self.select('validation')
         rows, probabilities = predict_probabilities(emails, model)
         started = time.perf_counter()
+        from .tuning import email_probabilities, normalize_predictions, matrix_metrics, select_thresholds
+        import numpy as np
+        pooled = email_probabilities(emails, rows, probabilities)
+        expected = np.array([[c in self.records[e.email_id]['labels'] for c in CATEGORIES] for e in emails])
         thresholds = deepcopy(settings['tfidf']['thresholds'])
-        trials = []
-        def measure(candidate):
-            findings = findings_from_probabilities(emails,rows,probabilities,candidate,settings['rules'])
-            metric = metric_report(emails,self.records,findings)
-            return (metric['macro_f1'],metric['micro_f1'])
-        before = best = measure(thresholds)
-        for sweep in range(2):
-            changed = False
-            for category in CATEGORIES:
-                for value in (0.15,0.2,0.25,0.3,0.35,0.4,0.45,0.5,0.6,0.7):
-                    candidate = dict(thresholds,**{category:value})
-                    rank = measure(candidate)
-                    trials.append(dict(sweep=sweep,category=category,threshold=value,macro_f1=rank[0],micro_f1=rank[1]))
-                    if rank > best:
-                        thresholds,best = candidate,rank
-                        changed = True
-            if not changed:
-                break
+        original = matrix_metrics(expected, normalize_predictions(pooled, thresholds))
+        before = (original['macro_f1'], original['micro_f1'])
+        thresholds, metric, count = select_thresholds(pooled, expected, initial=thresholds, fine=True)
+        best = (metric['macro_f1'], metric['micro_f1'])
+        trials = [dict(evaluations=count, macro_f1=best[0], micro_f1=best[1])]
         settings['tfidf']['thresholds'] = thresholds
-        report = dict(selection='Validation macro-F1 then micro-F1; two coordinate passes, fixed weights.',
+        report = dict(selection='Validation macro-F1 then micro-F1; multi-start coordinate search, fixed weights.',
                       before=before,after=best,thresholds=thresholds,trials=trials,
                       elapsed_seconds=round(time.perf_counter()-started,4),
                       dataset=dataset_identity(self.manifest),reference_digest=self.reference_digest,
@@ -222,7 +213,16 @@ class Workspace:
                     try:
                         if cache.exists() and not fresh:
                             saved = read_json(cache)
-                            batch_findings = [Finding(**f) for f in saved['findings']]
+                            sources={e.email_id:e for e in batch}
+                            batch_findings=[]
+                            for f in saved['findings']:
+                                source=sources.get(f['email_id'])
+                                if source is None or source.body[f['start']:f['end']]!=f['evidence'] or f['category'] not in CATEGORIES:
+                                    raise ValueError('Cached evidence no longer matches its source; run fresh analysis')
+                                # Provider categories may be cached; source fields always
+                                # use the current shared extraction implementation.
+                                batch_findings.append(make_finding(source,f['category'],f['evidence'],f['start'],f['end'],settings['rules']))
+                            batch_findings=normalize_findings(batch,batch_findings,settings['rules'])
                             info['cache_hits'] += len(batch)
                         else:
                             batch_findings = engine.analyze(batch)
@@ -270,7 +270,7 @@ class Workspace:
         settings = validate_settings(settings)
         emails = self.select(split)
         run = dict(run_id=new_id(), created_at=datetime.now(timezone.utc).isoformat(), dataset=dataset_identity(self.manifest),
-                   reference_digest=self.reference_digest, split=split, email_ids=[e.email_id for e in emails],
+                   reference_digest=self.reference_digest, split_digest=fingerprint(self.manifest['entries']), split=split, email_ids=[e.email_id for e in emails],
                    configuration=settings, configuration_digest=fingerprint(settings), methods={},
                    limitation=self.manifest.get('limitation','Synthetic single-reference benchmark; no independent adjudication.'))
         for method in methods:
@@ -286,7 +286,7 @@ class Workspace:
         paths = list((self.root/'artifacts/workbench/runs').glob('*.json')) + list((self.store/'runs').glob('*.json'))
         unique = {p.stem:read_json(p) for p in paths if p.is_file()}
         runs = sorted(unique.values(),key=lambda r:(r.get('created_at',''),r['run_id']),reverse=True)
-        return [r for r in runs if r['dataset'] == dataset_identity(self.manifest) and r['reference_digest'] == self.reference_digest]
+        return [r for r in runs if r['dataset'] == dataset_identity(self.manifest) and r['reference_digest'] == self.reference_digest and r.get('split_digest') == fingerprint(self.manifest['entries'])]
 
     def latest_comparison(self, split='validation', runs=None):
         """Combine saved outputs for matching input coverage, retaining each run's provenance."""
@@ -296,7 +296,8 @@ class Workspace:
                     split=split,email_ids=[e.email_id for e in emails],methods={},method_sources={})
         for method in METHODS:
             source=next((r for r in history if method in r['methods'] and required<=set(r['email_ids'])
-                         and r['dataset']==result['dataset'] and r['reference_digest']==self.reference_digest),None)
+                         and r['dataset']==result['dataset'] and r['reference_digest']==self.reference_digest
+                         and r.get('split_digest')==fingerprint(self.manifest['entries'])),None)
             if source is None:continue
             output=deepcopy(source['methods'][method])
             output['findings']=[f for f in output['findings'] if f['email_id'] in required]
@@ -313,7 +314,7 @@ class Workspace:
     def leaderboard(self, runs=None):
         rows=[]
         for run in self.history() if runs is None else runs:
-            if run['dataset'] != dataset_identity(self.manifest) or run['reference_digest'] != self.reference_digest:
+            if run['dataset'] != dataset_identity(self.manifest) or run['reference_digest'] != self.reference_digest or run.get('split_digest') != fingerprint(self.manifest['entries']):
                 continue
             for method, result in run['methods'].items():
                 metric = result['metrics'].get('validation')

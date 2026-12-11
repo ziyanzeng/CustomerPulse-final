@@ -9,7 +9,7 @@ from .data_io import ROOT, load_emails
 from .preprocessing import sentences
 from .schemas import CATEGORIES
 
-SCHEMA_VERSION = 1
+SCHEMA_VERSION = 2
 STATUSES = ('unannotated', 'draft', 'review', 'complete')
 
 
@@ -105,6 +105,8 @@ def validate_document(doc, emails, manifest):
             raise ValueError(f'Invalid status or labels: {eid}')
         if not isinstance(row.get('notes'), str) or type(row.get('no_need')) is not bool or not isinstance(evidence, list):
             raise ValueError(f'Invalid notes, no_need or evidence: {eid}')
+        if any(c in labels for c in ('regular','junk')) and len(labels) != 1:
+            raise ValueError(f'Regular and junk must be exclusive: {eid}')
         if row['no_need'] and labels:
             raise ValueError(f'No-need conflicts with positive labels: {eid}')
         allowed = {(s, a, b) for s, a, b in sentences(originals[eid]['body'])}

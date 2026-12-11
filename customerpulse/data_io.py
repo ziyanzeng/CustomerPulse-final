@@ -73,4 +73,4 @@ def load_emails(source) -> list[Email]:
 
 
 def load_customers():
-    return json.loads((ROOT / "data/sample/customers.json").read_text())
+    return json.loads((ROOT / "tests/fixtures/original-demo/customers.json").read_text())

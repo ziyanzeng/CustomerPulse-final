@@ -20,7 +20,7 @@ class AnalysisConfig:
     rules: Mapping | str | Path | None = None
     product_aliases: Mapping[str, list[str]] | None = None
     model_path: str | Path | None = None
-    threshold: float | None = None
+    threshold: float | Mapping[str, float] | None = None
     llm: Mapping | None = None
 
     @classmethod
@@ -48,8 +48,9 @@ class Analyzer:
         self.config = config or AnalysisConfig()
         if self.config.method not in ("rules", "tfidf", "llm"):
             raise ValueError("method must be rules, tfidf or llm")
-        if self.config.threshold is not None and (type(self.config.threshold) not in (int, float) or not 0 < self.config.threshold < 1):
-            raise ValueError('threshold must be a number strictly between 0 and 1')
+        if self.config.threshold is not None:
+            from .classifier import validate_threshold
+            validate_threshold(self.config.threshold)
         self.model = None
         if self.config.method == "tfidf":
             if self.config.model_path is None:

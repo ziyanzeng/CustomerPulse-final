@@ -6,7 +6,7 @@ from customerpulse.evaluation import evaluate
 
 class PipelineTests(unittest.TestCase):
     def setUp(self):
-        self.emails = load_emails(ROOT / 'data/sample/emails.jsonl')
+        self.emails = load_emails(ROOT / 'tests/fixtures/original-demo/emails.jsonl')
 
     def test_customer_and_date_isolation(self):
         result = run_pipeline(self.emails, ['C001'], '2026-10-02', '2026-10-03')
@@ -23,11 +23,11 @@ class PipelineTests(unittest.TestCase):
 
     def test_neutral_email(self):
         result = run_pipeline([self.emails[8]])
-        self.assertEqual(result['findings'], [])
-        self.assertTrue(all(not values for values in result['summaries'][0].sections.values()))
+        self.assertEqual({f.category for f in result['findings']}, {'regular'})
+        self.assertTrue(result['summaries'][0].sections['regular'])
 
     def test_evaluation_and_reference_integrity(self):
-        result = evaluate(self.emails, ROOT / 'data/annotations/labels.jsonl')
+        result = evaluate(self.emails, ROOT / 'tests/fixtures/original-labels.jsonl')
         self.assertEqual(result['email_count'], 30)
         self.assertIn('E021', {row['email_id'] for row in result['errors']})
         self.assertGreater(result['macro_f1'], 0)

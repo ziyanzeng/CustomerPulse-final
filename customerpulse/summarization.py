@@ -12,8 +12,8 @@ def summarize(emails, findings):
 
 def describe(finding):
     products = ", ".join(finding.products) or "Not mentioned"
-    if finding.category == "purchase_plan":
+    if finding.category in ("purchase_plan", "order_placement", "quote_request"):
         return f"Product: {products} · Quantity: {finding.quantity or 'Not mentioned'} · Timing: {finding.timing or 'Not mentioned'}"
     if finding.category == "follow_up":
         return f"Request: {finding.evidence} · Timing: {finding.timing or 'Not mentioned'}"
-    return f"Product: {products} · Interest: {finding.evidence}"
+    return f"Product: {products} · Evidence: {finding.evidence}"

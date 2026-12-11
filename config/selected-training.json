@@ -1,0 +1,10 @@
+{
+  "C": 1.0,
+  "word_max_ngram": 2,
+  "char_min_ngram": 2,
+  "char_max_ngram": 4,
+  "min_df": 1,
+  "word_max_features": 20000,
+  "char_max_features": 30000,
+  "class_weight": "balanced"
+}

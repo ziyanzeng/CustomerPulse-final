@@ -3,11 +3,11 @@
   const corpus = JSON.parse(document.getElementById('corpus').textContent);
   const {validate, categories} = AnnotationCore;
   const $ = id => document.getElementById(id);
-  const names = {product_interest:'Product interest', purchase_plan:'Purchase plan', follow_up:'Follow-up request'};
-  const hints = {product_interest:'Current interest in learning about or evaluating a product', purchase_plan:'Explicit future purchase intent', follow_up:'Request for a reply, information, demo, or next action'};
+  const names = {product_interest:'Product interest', purchase_plan:'Purchase plan', follow_up:'Follow-up request', quote_request:'Quote request', order_placement:'Order placement', complaint:'Complaint', regular:'Regular', junk:'Junk'};
+  const hints = {product_interest:'Current interest in learning about or evaluating a product', purchase_plan:'Explicit future purchase intent', follow_up:'Request for a reply, update or demo; quoting or ordering alone is not follow-up', quote_request:'Request for pricing or a commercial offer', order_placement:'Firm order placed or authorized now', complaint:'Current unresolved product or service grievance', regular:'Routine correspondence with no other intent; exclusive', junk:'Unsolicited spam, prize scams or credential theft; exclusive'};
   const stateNames = {unannotated:'Unannotated', draft:'Draft', review:'Needs review', complete:'Complete'};
-  const key = 'customerpulse-annotations-v2-' + corpus.dataset.fingerprint;
-  let doc = {schema_version:1, dataset:corpus.dataset, emails:corpus.emails, annotations:corpus.emails.map(e => ({email_id:e.email_id,status:'unannotated',labels:[],evidence:[],notes:'',no_need:false}))};
+  const key = 'customerpulse-annotations-v3-' + corpus.dataset.fingerprint;
+  let doc = {schema_version:2, dataset:corpus.dataset, emails:corpus.emails, annotations:corpus.emails.map(e => ({email_id:e.email_id,status:'unannotated',labels:[],evidence:[],notes:'',no_need:false}))};
   let index = 0, dirtyWithoutBackup = false, storageOK = true;
   function notice(message) { $('notice').textContent = message; $('notice').hidden = !message; }
   try {
@@ -22,6 +22,12 @@
     dirtyWithoutBackup = true;
     try { localStorage.setItem(key,JSON.stringify(doc)); storageOK = true; $('save-status').textContent = 'Saved in this browser at ' + new Date().toLocaleTimeString(); }
     catch (err) { storageOK = false; $('save-status').textContent = 'Autosave failed. Export JSON.'; notice('Browser save failed: ' + err.message + '. Current edits remain on this page. Export a backup now.'); }
+  }
+  function selectCategory(row, cat) {
+    row.no_need=false;
+    if (['regular','junk'].includes(cat)) { row.labels=row.labels.filter(c=>c===cat);row.evidence=row.evidence.filter(e=>e.category===cat); }
+    else { row.labels=row.labels.filter(c=>!['regular','junk'].includes(c));row.evidence=row.evidence.filter(e=>!['regular','junk'].includes(e.category)); }
+    if (!row.labels.includes(cat)) row.labels.push(cat);
   }
   function edited() { current().status='draft'; save(); render(); }
   function filtered() {
@@ -53,7 +59,7 @@
         const cat=$('active-category').value, row=current();
         const pos=row.evidence.findIndex(v=>v.category===cat && v.start===s.start && v.end===s.end);
         if(pos>=0) row.evidence.splice(pos,1);
-        else { row.no_need=false; if(!row.labels.includes(cat)) row.labels.push(cat); row.evidence.push({category:cat,text:s.text,start:s.start,end:s.end}); }
+        else { selectCategory(row,cat); row.evidence.push({category:cat,text:s.text,start:s.start,end:s.end}); }
         edited();
       });
       $('body').append(b); end=s.end;
@@ -74,11 +80,13 @@
       box.append(remove,element('strong',names[ev.category]),element('blockquote',ev.text),element('small',`Source characters [${ev.start}, ${ev.end})`)); $('evidence').append(box);
     }
   }
+  $('active-category').replaceChildren();
+  for(const cat of categories) { const option=element('option',names[cat]);option.value=cat;$('active-category').append(option); }
   for(const cat of categories) {
     const label=element('label',undefined,'label-card'), checkbox=document.createElement('input'); checkbox.type='checkbox'; checkbox.id='label-'+cat;
     label.append(checkbox,document.createTextNode(names[cat]),element('small',hints[cat])); $('labels').append(label);
     checkbox.addEventListener('change',()=>{
-      const r=current(); if(checkbox.checked){r.no_need=false;r.labels.push(cat);$('active-category').value=cat;}
+      const r=current(); if(checkbox.checked){selectCategory(r,cat);$('active-category').value=cat;}
       else {r.labels=r.labels.filter(c=>c!==cat);r.evidence=r.evidence.filter(ev=>ev.category!==cat);} edited();
     });
   }

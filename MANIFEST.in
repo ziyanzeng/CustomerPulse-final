@@ -1,8 +1,8 @@
 include app.py README.md requirements.txt requirements-lock.txt package.json package-lock.json Start-CustomerPulse.command
 recursive-include customerpulse *.py *.json
-recursive-include config *.json
-recursive-include tools *.py *.html *.css *.js
-recursive-include tests *.py *.cjs
+recursive-include config *.json *.txt
+recursive-include tools *.py *.html *.css *.js *.json
+recursive-include tests *.py *.cjs *.json *.jsonl
 recursive-include data *.json *.jsonl *.txt *.md
 recursive-include artifacts *.json *.joblib
-include docs/technical-handbook.md docs/annotation-guide.md docs/verification.md
+recursive-include docs *.md

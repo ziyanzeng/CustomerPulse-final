@@ -18,7 +18,7 @@ def score(expected, predicted):
         recall = tp / (tp + fn) if tp + fn else 0.0
         metrics[category] = {"precision": precision, "recall": recall,
                              "f1": 2 * precision * recall / (precision + recall) if precision + recall else 0.0,
-                             "tp": tp, "fp": fp, "fn": fn}
+                             "tp": tp, "fp": fp, "fn": fn, "support": tp + fn}
     errors = [{"email_id": k, "expected": sorted(expected[k]), "predicted": sorted(predicted[k])}
               for k in expected if set(expected[k]) != set(predicted[k])]
     tp, fp, fn = (sum(m[k] for m in metrics.values()) for k in ('tp', 'fp', 'fn'))
@@ -27,6 +27,7 @@ def score(expected, predicted):
             "micro_precision": micro_p, "micro_recall": micro_r,
             "micro_f1": 2 * tp / (2 * tp + fp + fn) if 2 * tp + fp + fn else 0.0,
             "email_count": len(expected), "errors": errors,
+            "exact_match_accuracy": (len(expected)-len(errors))/len(expected) if expected else 0.0,
             "limitation": "Small synthetic development set; not a held-out generalization estimate."}
 
 
@@ -61,8 +62,8 @@ def evaluate(emails, annotation_path):
 
 def main():
     parser = argparse.ArgumentParser(description="Evaluate the rule baseline on annotated JSONL")
-    parser.add_argument("--emails", type=Path, default=ROOT / "data/sample/emails.jsonl")
-    parser.add_argument("--labels", type=Path, default=ROOT / "data/annotations/labels.jsonl")
+    parser.add_argument("--emails", type=Path, default=ROOT / "data/research/emails.jsonl")
+    parser.add_argument("--labels", type=Path, default=ROOT / "data/annotations/annotations.json")
     parser.add_argument("--output", type=Path, default=ROOT / "outputs/evaluation.json")
     args = parser.parse_args()
     result = evaluate(load_emails(args.emails), args.labels)

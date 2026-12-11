@@ -1,38 +1,68 @@
-from datetime import date
-from pathlib import Path
+import tempfile
 import unittest
 from unittest.mock import patch
 from streamlit.testing.v1 import AppTest
+from customerpulse.data_io import ROOT
+from customerpulse.llm import RemoteProvider
+from customerpulse.workbench import defaults
+from test_workbench import temporary_workspace, fake_completion
+
 
 class AppTests(unittest.TestCase):
+    def setUp(self):
+        self.temp=tempfile.TemporaryDirectory();self.addCleanup(self.temp.cleanup)
+        self.workspace=temporary_workspace(self.temp.name)
+        self.settings,_=self.workspace.train(defaults())
+        p=patch('customerpulse.workbench.Workspace',return_value=self.workspace);p.start();self.addCleanup(p.stop)
+        p=patch.object(RemoteProvider,'complete',fake_completion);p.start();self.addCleanup(p.stop)
+
     def app(self):
-        return AppTest.from_file(str(Path(__file__).resolve().parents[1] / 'app.py')).run(timeout=30)
+        return AppTest.from_file(str(ROOT/'app.py')).run(timeout=30)
 
-    def test_default_and_filtered_metrics(self):
-        app = self.app()
-        self.assertFalse(app.exception)
-        self.assertEqual([m.value for m in app.metric][:2], ['30','6'])
-        app.multiselect[0].set_value(['C001']).run()
-        app.date_input[0].set_value(date(2026,10,2))
-        app.date_input[1].set_value(date(2026,10,3)).run()
-        self.assertFalse(app.exception)
-        self.assertEqual([m.value for m in app.metric][:2], ['2','1'])
-        app.text_input[0].set_value('no such phrase').run()
-        self.assertTrue(any('No emails contain' in x.value for x in app.info))
+    def section(self,app,name):
+        return next(r for r in app.radio if r.label=='Section').set_value(name).run(timeout=30)
 
-    def test_empty_and_reversed_filters(self):
-        app = self.app()
-        app.multiselect[0].set_value([]).run()
+    def test_two_entry_pages_and_full_benchmark(self):
+        app=self.app()
         self.assertFalse(app.exception)
-        self.assertTrue(any('No emails match' in x.value for x in app.info))
-        app.date_input[0].set_value(date(2026,11,1)).run()
-        self.assertTrue(any('From must' in x.value for x in app.error))
+        pages=next(r for r in app.radio if r.label=='Workspace')
+        self.assertEqual(pages.options,['Run on existing dataset','Live Run'])
+        next(b for b in app.button if b.key=='benchmark_run').click().run(timeout=30)
+        self.assertFalse(app.exception)
+        self.assertEqual(len(app.metric),3)
+        self.assertTrue(self.workspace.history())
+        next(c for c in app.checkbox if c.label=='Show only errors or failed analyses').uncheck().run()
+        next(t for t in app.text_input if t.key=='benchmark_search').set_value('no-such-email').run()
+        self.assertTrue(any('No emails match' in m.value for m in app.info))
 
-    def test_untrained_classifier_has_clear_recovery(self):
-        app = self.app()
-        with patch('customerpulse.classifier.load_model', side_effect=ValueError('Classifier is not trained. Train first or use rules.')):
-            app.selectbox[0].set_value('TF-IDF classifier').run(timeout=30)
+    def test_live_input_runs_three_methods_and_preserves_source(self):
+        app=self.app();next(r for r in app.radio if r.label=='Workspace').set_value('Live Run').run()
+        next(t for t in app.text_input if t.label=='Subject (optional)').set_value('New order and complaint')
+        app.text_area[0].set_value('We hereby place an order for 12 Atlas seats. Atlas is broken. 请回复。')
+        next(b for b in app.button if b.label=='Run').click().run(timeout=30)
         self.assertFalse(app.exception)
-        self.assertTrue(any('not trained' in x.value for x in app.warning))
-        app.selectbox[0].set_value('Rules').run()
-        self.assertEqual(app.metric[0].value, '30')
+        self.assertEqual(set(app.session_state['live_result']['methods']),{'rules','tfidf','gemini'})
+        self.assertEqual(len(app.metric),0)
+        self.assertTrue(any('Order Placement' in m.value for m in app.markdown))
+
+    def test_tuning_pages_and_retrain_feedback(self):
+        app=self.app()
+        self.section(app,'TF-IDF tuning')
+        self.assertEqual(len(app.slider),8)
+        next(n for n in app.number_input if n.label.startswith('C ·')).set_value(10.0)
+        next(b for b in app.button if b.label=='Save parameters and retrain').click().run(timeout=30)
+        self.assertFalse(app.exception)
+        self.assertEqual(self.workspace.settings()['tfidf']['training']['C'],10)
+        self.assertTrue(any('Training completed' in m.value for m in app.success))
+        self.section(app,'Rules tuning');self.assertFalse(app.exception)
+        self.section(app,'Gemini tuning');self.assertFalse(app.exception)
+        self.assertTrue(any(t.label=='Classification instructions' for t in app.text_area))
+
+    def test_missing_model_keeps_rules_and_gemini_usable(self):
+        s=self.workspace.settings();s['tfidf']['model_path']='missing.joblib';self.workspace.save_settings(s)
+        app=self.app();next(b for b in app.button if b.key=='benchmark_run').click().run(timeout=30)
+        self.assertFalse(app.exception)
+        self.assertTrue(any('not trained' in e.value for e in app.error))
+        run=self.workspace.history()[0]
+        self.assertEqual(run['methods']['rules']['coverage'],1)
+        self.assertEqual(run['methods']['tfidf']['coverage'],0)

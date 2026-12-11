@@ -34,7 +34,7 @@ class IntegrationTests(unittest.TestCase):
     def test_chinese_multilabel_and_explicit_fields(self):
         e = self.email('我们对Atlas很感兴趣。我们计划下个月购买20个Atlas席位。请下周发送报价。')
         result = Analyzer().analyze([e])
-        self.assertEqual({f.category for f in result['findings']}, {'product_interest','purchase_plan','follow_up'})
+        self.assertEqual({f.category for f in result['findings']}, {'product_interest','purchase_plan','quote_request'})
         purchase = next(f for f in result['findings'] if f.category == 'purchase_plan')
         self.assertEqual((purchase.products, purchase.quantity, purchase.timing), (('Atlas',), '20 席位', '下个月'))
         self.assertTrue(all(e.body[f.start:f.end] == f.evidence for f in result['findings']))
@@ -46,7 +46,7 @@ class IntegrationTests(unittest.TestCase):
                  'We planned to buy Atlas last year.', 'We no longer intend to purchase Atlas.',
                  'If funding arrives, we will buy Atlas.', 'Our callback request was withdrawn.']
         for text in texts:
-            with self.subTest(text=text): self.assertEqual(Analyzer().analyze([self.email(text)])['findings'], [])
+            with self.subTest(text=text): self.assertEqual({f.category for f in Analyzer().analyze([self.email(text)])['findings']}, {'regular'})
 
     def test_external_aliases_configuration_roundtrip(self):
         original = AnalysisConfig(product_aliases={'InventoryPro':['库存通','InventoryPro']})
@@ -96,14 +96,14 @@ class IntegrationTests(unittest.TestCase):
 
     def test_dataset_language_balance_and_preserved_legacy(self):
         emails, manifest=load_dataset()
-        self.assertEqual(manifest['version'],'2.0.0')
-        for split, n in [('train',90),('validation',30),('test',30)]:
+        self.assertEqual(manifest['version'],'3.0.0')
+        for split, n in [('train',180),('validation',90),('test',30)]:
             self.assertEqual(Counter(r['language'] for r in manifest['entries'] if r['split']==split),{'en':n,'zh':n})
         for family in {r['scenario_family'] for r in manifest['entries']}:
             self.assertEqual(Counter(r['language'] for r in manifest['entries'] if r['scenario_family']==family),{'en':5,'zh':5})
-        legacy, _=load_dataset(ROOT/'data/legacy/english-v1')
-        self.assertEqual(len(legacy),300)
-        with self.assertRaises(ValueError): load_annotations(ROOT/'data/legacy/english-v1/annotations.blank.json',emails,manifest)
+        source=json.loads((ROOT/'tools/source/annotated-v2.json').read_text())
+        self.assertEqual([asdict(e) for e in emails[:300]],source['emails'])
+        with self.assertRaises(ValueError): load_annotations(ROOT/'tools/source/annotated-v2.json',emails,manifest)
 
     def test_threshold_override_does_not_change_saved_model(self):
         emails, manifest, doc=fixture()
@@ -136,16 +136,10 @@ class IntegrationTests(unittest.TestCase):
             self.assertEqual(self.run_cli(args[:-1]+[str(p/'partial')]),2)
             self.assertFalse((p/'partial/metrics.json').exists())
 
-    def test_external_samples_are_separate_and_have_explicit_provenance(self):
-        research={e.email_id for e in load_emails(ROOT/'data/research/emails.jsonl')}
-        for name,count in [('kaggle',100),('enron',60)]:
-            folder=ROOT/'data/external'/name
-            emails=load_emails(folder/'emails.jsonl')
-            self.assertEqual(len(emails),count)
-            self.assertFalse(research & {e.email_id for e in emails})
-            provenance=json.loads((folder/'provenance.json').read_text())
-            self.assertTrue(provenance['source_sha256'])
-            self.assertEqual(provenance['sample_size'],count)
+    def test_one_active_self_authored_corpus(self):
+        self.assertFalse((ROOT/'data/external').exists())
+        self.assertFalse((ROOT/'data/sample').exists())
+        self.assertEqual(len(load_emails(ROOT/'data/research/emails.jsonl')),600)
 
 
 if __name__ == '__main__': unittest.main()

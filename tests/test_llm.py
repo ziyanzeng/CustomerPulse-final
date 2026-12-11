@@ -88,10 +88,10 @@ class LLMTests(unittest.TestCase):
         from customerpulse.data_io import ROOT
         with patch.object(RemoteProvider, 'complete') as call:
             app = AppTest.from_file(str(ROOT/'app.py')).run(timeout=30)
-            app.selectbox[0].set_value('Gemini').run(timeout=30)
+            next(r for r in app.radio if r.label=='Section').set_value('Gemini tuning').run(timeout=30)
             self.assertFalse(app.exception)
             self.assertFalse(call.called)
-            self.assertTrue(any('Click Run' in m.value for m in app.info))
+            self.assertTrue(any('Classification instructions' == m.label for m in app.text_area))
 
 
 if __name__ == '__main__':

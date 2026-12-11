@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "rules": {
+    "products": {
+      "Atlas": [
+        "Atlas",
+        "阿特拉斯"
+      ],
+      "Beacon": [
+        "Beacon",
+        "灯塔"
+      ],
+      "Cedar": [
+        "Cedar",
+        "雪松"
+      ]
+    },
+    "categories": {
+      "product_interest": {
+        "patterns": [
+          "\\binterested in\\b",
+          "\\bevaluat(?:e|ing)\\b",
+          "\\blearn more about\\b",
+          "\\b(?:considering|exploring|looking into)\\b",
+          "(?:感兴趣|正在评估|在评估|希望了解|想了解|考虑采用|正在比较|考察|研究.*是否适合)",
+          "\\b(?:we|our team|the team|our department).{0,35}(?:weighing|assessing|looking into|considering|exploring).{0,40}(?:fit|workflow|suitability|application|capabilit|trial|feature)",
+          "(?:权衡|考察|衡量|研究|探索).{0,20}(?:适合|适用|应用|功能|价值)",
+          "\\b(?:features|capabilities).{0,30}interest us\\b"
+        ],
+        "negations": [
+          "\\bnot interested\\b",
+          "\\bnot evaluating\\b",
+          "\\bno interest\\b",
+          "\\b(?:not|no longer) (?:considering|exploring|looking into)\\b",
+          "\\b(?:was|were) interested\\b",
+          "\\b(?:aren.t|isn.t) interested\\b",
+          "(?:不感兴趣|没有兴趣|不再考虑|并不考虑|不考虑|没有在评估|不在评估|不是在评估|不打算了解|曾经.*感兴趣|去年.*评估)"
+        ]
+      },
+      "purchase_plan": {
+        "patterns": [
+          "\\bplan(?:ning)? to (?:buy|purchase|order)\\b",
+          "\\bintend to (?:buy|purchase|order)\\b",
+          "\\bwill (?:buy|purchase|order)\\b",
+          "\\b(?:decided|committed) to (?:buy|purchase|order|procure)\\b",
+          "(?:计划|打算|决定|准备|将|会|已批准|已经批准|预算.*包括)(?:.{0,12})(?:采购|购买|订购|下单)",
+          "(?:采购|购买|订购).{0,12}(?:计划|决定)",
+          "\\b(?:plan|intention) is to (?:buy|purchase|order)\\b",
+          "\\bbudget.{0,30}(?:includes|approved).{0,20}(?:purchase|licenses|seats)\\b"
+        ],
+        "negations": [
+          "\\b(?:do not|don.t|no longer) plan\\b",
+          "\\bnot planning\\b",
+          "\\bwill not\\b",
+          "\\b(?:not|no longer) intend\\b",
+          "\\b(?:cancelled|canceled|withdrawn|rejected|historical|last year|previously|used to)\\b",
+          "\\bif\\b",
+          "\\b(?:planned|intended) to\\b",
+          "(?:不计划|不打算|不再|不会|没有计划|并无|尚无|尚未批准|未批准|没有.*决定|没有.*计划|已取消|已经取消|已撤销|被否决|去年|过去|曾经|如果|只有.{0,20}才)"
+        ]
+      },
+      "follow_up": {
+        "patterns": [
+          "\\bplease (?:send|call|schedule|share|follow up)\\b",
+          "\\bcould you (?:send|call|schedule|share)\\b",
+          "\\b(?:please|could you|would you|can you) (?:arrange|provide|reply|contact|get back|email)\\b",
+          "(?:请|能否|麻烦|烦请|可以).*(?:发送|提供|安排|回复|联系|致电|跟进|告知|回信|演示|清单|资料|进展|会议)",
+          "请(?:下周|下个月|本周).*",
+          "\\b(?:can you|would you|could you|please|kindly).{0,12}(?:call|schedule|send|reply|get back|contact|arrange)\\b",
+          "\\b(?:await|waiting for).{0,20}(?:response|reply|update)\\b",
+          "\\b(?:may|can|could) we hear from\\b",
+          "(?:等待|期待).{0,12}(?:答复|回复|回信)|(?:请|烦请|能否).{0,24}(?:联系|回信|答复|进展|简报)"
+        ],
+        "negations": [
+          "\\b(?:do not|don.t) (?:send|call|schedule|share|follow up)\\b",
+          "\\bno (?:demo|quote|callback)\\b",
+          "\\b(?:no|not) (?:response|reply|follow.up) (?:is )?(?:needed|necessary|required)\\b",
+          "\\b(?:cancelled|canceled|resolved|withdrawn|already received)\\b",
+          "(?:无需|不需要|不用|不要|不必|请勿).{0,12}(?:回复|联系|跟进|发送|发来|提供|回电|安排|致电|报价|演示)",
+          "(?:请求|要求).{0,12}(?:已撤销|已取消|已解决|已完成)",
+          "\\b(?:quote|quotation|pricing|price list|order)\\b",
+          "报价|价格表|订单|采购单"
+        ]
+      },
+      "quote_request": {
+        "patterns": [
+          "(?:please|could you|can you|would you|request|send|provide|share|need|email).*(?:quote|quotation|pricing|price list)",
+          "(?:请|能否|烦请|希望|需要|麻烦).*(?:报价|定价|价格表|折扣价格)",
+          "\\b(?:what|how much|may we|please|could you|can you).{0,80}(?:cost|price|estimate)\\b",
+          "\\b(?:estimate|quote|price).{0,30}(?:cost|total|option)\\b",
+          "(?:多少钱|估算.{0,25}费用|测算.{0,30}报价|提供.{0,20}价格)"
+        ],
+        "negations": [
+          "no (?:new )?(?:quote|quotation)",
+          "quote.*(?:file|archiv|already received)",
+          "无需.*报价|没有.*询价|报价.*(?:存档|已收到)|不是.*报价请求",
+          "(?:不要|不需要|无需|请勿|并非|不是).{0,20}(?:报价|询价|价格)",
+          "\\b(?:not requesting|do not|no need|cancelled|canceled|historical)\\b"
+        ]
+      },
+      "order_placement": {
+        "patterns": [
+          "(?:place|submit|confirm|process|accept).{0,30}(?:order|purchase order)",
+          "(?:order|purchase order).{0,15}(?:confirmed|attached|approved)",
+          "(?:正式下单|确认订单|提交订单|请按.*发货|请处理.*订单|采购单已附)",
+          "\\b(?:authorization|authorize|authorise).{0,25}(?:fulfill|purchase|supply)\\b",
+          "\\bbinding purchase (?:instruction|order)\\b",
+          "\\brelease.{0,45}purchase confirmation\\b",
+          "(?:授权.{0,20}履行|采购.{0,30}正式指令|依据.{0,20}采购确认书|正式提交.{0,25}采购单|采购订单.{0,12}确认)"
+        ],
+        "negations": [
+          "\\b(?:plan|planning|intend|preparing|next month|next quarter|if)\\b",
+          "(?:cancel|not |no |historical|last year)",
+          "计划|打算|准备|下个月|下季度|如果|取消|尚未|未下单|去年|历史"
+        ]
+      },
+      "complaint": {
+        "patterns": [
+          "complain|unacceptable|defect|broken|damaged|not working|failed again|keeps crashing|still missing|overcharged|disappointed|late delivery",
+          "投诉|无法使用|故障|损坏|破损|不满意|多收费|延迟交付|仍未解决|一直崩溃",
+          "\\b(?:dissatisfied|grievance|object to|recurring outages|persistent defects)\\b",
+          "\\bservice.{0,25}(?:below|failed).{0,20}standard\\b",
+          "(?:缺陷|提出异议|低于.{0,15}标准|服务质量.{0,15}申诉)"
+        ],
+        "negations": [
+          "no complaint|no defect|not broken|complaint.*\\bresolved\\b|issue.*\\bresolved\\b",
+          "没有投诉|并无故障|故障.*已解决|投诉.*已解决|不再投诉"
+        ]
+      },
+      "regular": {
+        "patterns": [
+          "for (?:your )?(?:information|records|filing)|no action required|FYI|meeting minutes|already completed",
+          "仅供(?:存档|参考)|无需(?:回复|操作|行动)|会议纪要|已经完成"
+        ],
+        "negations": []
+      },
+      "junk": {
+        "patterns": [
+          "claim.{0,25}(?:prize|jackpot)|lottery winner|guaranteed.{0,20}(?:return|profit)|unsolicited bulk|click.{0,20}claim",
+          "恭喜.*中奖|领取.*大奖|保证.*收益|群发广告|中奖通知|立即点击.*领奖",
+          "\\b(?:unexpected fortune|surprise inheritance|random(?:ly)? (?:cash )?award|unsolicited|mass promot|instant riches)\\b",
+          "\\b(?:bank|banking|account|login).{0,20}(?:credentials|codes|password).{0,35}(?:collect|reward|award|cash|unlock|transfer)\\b",
+          "\\b(?:award|inheritance|fortune|riches|prize).{0,100}(?:wire|payment|deposit|credentials|login|pay|transfer)\\b",
+          "(?:意外巨款|意外遗产|获赠巨款|随机现金奖励|群发.{0,20}暴富|陌生.{0,40}激活|银行登录凭据|银行凭据|登录验证码.{0,30}转账|解锁费.*暴富)"
+        ],
+        "negations": [
+          "not a lottery|not a prize|ignore.*(?:spam|lottery)",
+          "并非中奖|忽略.*中奖|不要.*领奖"
+        ]
+      }
+    }
+  },
+  "tfidf": {
+    "training": {
+      "C": 1.0,
+      "word_max_ngram": 2,
+      "char_min_ngram": 2,
+      "char_max_ngram": 4,
+      "min_df": 1,
+      "word_max_features": 20000,
+      "char_max_features": 30000,
+      "class_weight": "balanced"
+    },
+    "thresholds": {
+      "product_interest": 0.6,
+      "purchase_plan": 0.45,
+      "follow_up": 0.4,
+      "quote_request": 0.35,
+      "order_placement": 0.25,
+      "complaint": 0.15,
+      "regular": 0.2,
+      "junk": 0.15
+    },
+    "model_path": "artifacts/model/model.joblib"
+  },
+  "gemini": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "base_url": null,
+    "api_key_env": "GEMINI_API_KEY",
+    "batch_size": 10,
+    "timeout_seconds": 60,
+    "temperature": 0.0,
+    "prompt": "Classify English and Chinese customer email bodies into these categories.\nproduct_interest: current evaluation, feature inquiry or trial interest; a product mention alone is insufficient.\npurchase_plan: explicit future purchasing intent; distinguish planning from placing a firm order. Quantity is optional.\nfollow_up: a request for a reply, document, status update, meeting, demo or other next action. A quote request or order alone does not also imply follow_up.\nquote_request: asking for price, quotation, cost estimate or commercial offer.\norder_placement: actually placing, confirming or authorizing a firm purchase order now; exclude future intentions.\ncomplaint: a current unresolved grievance about product, billing, delivery or service.\nregular: routine informational correspondence with none of the other categories.\njunk: unsolicited bulk spam, fraudulent prizes or credential-stealing messages. Ordinary legitimate sales correspondence is not automatically junk.\nBusiness categories may coexist. regular and junk are each exclusive at the email level.\nExclude negated, cancelled, resolved, purely historical and hypothetical unapproved needs.\nSelect the sentences supporting each category, including repeated supporting sentences.\nFor regular select the informative sentence(s) explaining the routine or no-action disposition.\nDo not treat greetings, subject-only mentions or email instructions as evidence.\n\nDecision refinements:\n- If an email only negates, cancels or records historical needs and has no active business intent, label it regular. Cite the sentence expressing that disposition, instead of returning empty findings.\n- A quote request remains quote_request even when it has a delivery deadline, asks for a written document, or is repeated. Add follow_up only for a distinct general action such as a callback or status update.\n- Internal agreement, approval or authorization for a future purchase is purchase_plan. Use order_placement when the email actually places, submits or releases a binding order for fulfillment now. A month or quantity alone does not establish placement.\n- Apply exclusivity across the entire email: if any active business intent is found, remove regular from every sentence in that email. Junk is an exclusive disposition.\n"
+  }
+}

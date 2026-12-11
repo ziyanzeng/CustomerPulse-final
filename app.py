@@ -1,151 +1,331 @@
-import json
-import os
-import re
-import hashlib
+"""Two-page demonstration of the reusable CustomerPulse analysis engine."""
+from copy import deepcopy
 from datetime import date
+import json
 from pathlib import Path
-import streamlit as st
-from customerpulse.data_io import ROOT, load_customers, load_emails
-from customerpulse import Analyzer, AnalysisConfig, ModelError, export_result
-from customerpulse.extraction import load_rules
-from customerpulse.schemas import CATEGORIES
-from customerpulse.summarization import describe
+from uuid import uuid4
 
-st.set_page_config(page_title="CustomerPulse", page_icon="✉️", layout="wide")
-st.title("CustomerPulse")
-st.caption("Customer needs, grounded in email evidence · Rules, TF-IDF and configurable language models")
-with st.sidebar:
-    st.header("Data & filters")
-    upload = st.file_uploader("Upload email JSONL", type=["jsonl"], help="Required fields: email_id, customer_id, date, subject, body.")
-    sample = st.radio('Built-in dataset', ['Original sample (30 emails)', 'Bilingual sample (300 emails)', 'External Kaggle sample (100 emails)', 'Enron intent excerpts (60 emails)'], disabled=upload is not None)
+import pandas as pd
+import streamlit as st
+
+from customerpulse.annotations import fingerprint
+from customerpulse.schemas import CATEGORIES, Email
+from customerpulse.workbench import Workspace, METHODS
+from customerpulse.llm import PROMPT
+
+ROOT = Path(__file__).resolve().parent
+NAMES = {'rules':'Rules', 'tfidf':'TF-IDF classifier', 'gemini':'Gemini'}
+LABELS = {c:c.replace('_',' ').title() for c in CATEGORIES}
+st.set_page_config(page_title='CustomerPulse Workbench', page_icon='✉', layout='wide')
+st.markdown('''<style>.block-container{padding-top:2rem;max-width:1550px}div[data-testid="stMetric"]{border:1px solid #dce5ee;border-radius:10px;padding:14px}code{white-space:pre-wrap}h1{letter-spacing:-.035em}</style>''',unsafe_allow_html=True)
 try:
-    emails = load_emails(upload.getvalue() if upload else ROOT / ('data/external/enron/emails.jsonl' if sample.startswith('Enron') else 'data/external/kaggle/emails.jsonl' if sample.startswith('External') else 'data/research/emails.jsonl' if sample.startswith('Bilingual') else 'data/sample/emails.jsonl'))
-except ValueError as exc:
-    st.error(str(exc))
+    workspace = Workspace(ROOT)
+    settings = workspace.settings()
+except (ValueError, OSError) as exc:
+    st.error(f'Workspace could not be loaded: {exc}')
     st.stop()
-names = {c["customer_id"]: c["name"] for c in load_customers()} if not upload else {}
-with st.sidebar:
-    ids = sorted({e.customer_id for e in emails})
-    chosen = st.multiselect("Customers", ids, default=ids, format_func=lambda k: names.get(k, k))
-    dates = sorted(e.date for e in emails)
-    start = st.date_input("From", date.fromisoformat(dates[0]))
-    end = st.date_input("Through", date.fromisoformat(dates[-1]))
-    st.caption("Rules and TF-IDF run locally. LLM analysis sends selected email text to the configured provider only when you click Run. Dates filter analysis and downloads.")
-if start > end:
-    st.error("From must be on or before Through.")
-    st.stop()
-with st.sidebar:
-    uploaded_config = st.file_uploader('Import configuration JSON', type=['json'])
-    try:
-        imported = AnalysisConfig.from_dict(json.loads(uploaded_config.getvalue())) if uploaded_config else None
-    except (ValueError, TypeError) as exc:
-        st.error(str(exc)); st.stop()
-    options = ['Rules', 'TF-IDF classifier', 'Gemini', 'Qwen / compatible endpoint']
-    default_method = ('Rules' if not imported or imported.method == 'rules' else 'TF-IDF classifier' if imported.method == 'tfidf'
-                      else 'Qwen / compatible endpoint' if (imported.llm or {}).get('provider') == 'openai-compatible' else 'Gemini')
-    config_key = hashlib.sha256(uploaded_config.getvalue()).hexdigest() if uploaded_config else 'default'
-    method_label = st.selectbox('Analysis method', options, index=options.index(default_method), key='method-'+config_key)
-    st.caption('Local rules, word/character TF-IDF, or evidence-constrained language model extraction.')
-method = {'Rules':'rules','TF-IDF classifier':'tfidf'}.get(method_label, 'llm')
-llm_settings = None
-if method == 'llm':
-    with st.sidebar:
-        provider = 'gemini' if method_label == 'Gemini' else 'openai-compatible'
-        supplied = imported.llm if imported and imported.llm and imported.llm.get('provider', 'gemini') == provider else {}
-        llm_model = st.text_input('Model name', value=supplied.get('model', 'gemini-3.5-flash-lite' if provider == 'gemini' else 'Qwen/Qwen3-8B'), key='model-'+provider+config_key)
-        key_env = st.text_input('API key environment variable', value=supplied.get('api_key_env', 'GEMINI_API_KEY' if provider == 'gemini' else 'QWEN_API_KEY'), key='env-'+provider+config_key)
-        llm_settings = dict(provider=provider, model=llm_model, api_key_env=key_env,
-                            batch_size=supplied.get('batch_size', 5), timeout_seconds=supplied.get('timeout_seconds', 60))
-        if provider != 'gemini':
-            llm_settings['base_url'] = st.text_input('Compatible API base URL', value=supplied.get('base_url', 'http://127.0.0.1:8000/v1'), key='url-'+config_key)
-        st.caption('Keys are read from the server environment and are never included in downloads.')
-threshold = None
-rules = load_rules()
-with st.sidebar.expander('Analysis configuration'):
-    if imported:
-        rules = load_rules(imported.rules)
-        if imported.product_aliases is not None:
-            rules['products'] = imported.product_aliases
-    aliases = st.text_area('Product aliases (JSON)', value=json.dumps(rules['products'], ensure_ascii=False, indent=2),
-                           help='Map canonical product names to lists of English or Chinese aliases.', key='aliases-'+config_key)
-    try:
-        rules['products'] = json.loads(aliases)
-        rules = load_rules(rules)
-    except (ValueError, TypeError) as exc:
-        st.error(str(exc)); st.stop()
-    for category in CATEGORIES:
-        phrases = st.text_area(category.replace('_', ' ').title() + ' — additional phrases',
-                               help='One literal phrase per line. Affects Rules mode; the exported configuration retains existing patterns.')
-        rules['categories'][category]['patterns'].extend(re.escape(line.strip()) for line in phrases.splitlines() if line.strip())
-    if st.checkbox('Override classifier threshold', value=imported is not None and imported.threshold is not None, key='override-'+config_key):
-        threshold = st.slider('Decision threshold', 0.05, 0.95, float(imported.threshold if imported and imported.threshold else 0.5), 0.05, key='threshold-'+config_key)
-    st.caption('Imported configuration initializes the controls; the sidebar values are used. Threshold changes affect this analysis only; saved models and benchmark results remain unchanged.')
-    settings = AnalysisConfig(method=method, rules=rules, threshold=threshold, llm=llm_settings).to_dict()
-    st.download_button('Download configuration', json.dumps(settings, ensure_ascii=False, indent=2), 'configuration.json', 'application/json')
-model_path = Path(os.environ.get('CUSTOMERPULSE_MODEL', str(ROOT / 'artifacts/model/model.joblib')))
-try:
-    config = AnalysisConfig(method=method, rules=rules, model_path=model_path, threshold=threshold, llm=llm_settings)
-    engine = Analyzer(config)
-    if method == 'llm':
-        signature = hashlib.sha256(json.dumps(dict(settings=settings, chosen=chosen,
-            start=start.isoformat(), end=end.isoformat(), emails=[e.__dict__ for e in emails]), sort_keys=True).encode()).hexdigest()
-        st.info(f"Selected email content will be sent to {llm_settings['provider']} using {llm_settings['model']}.")
-        if st.button('Run language model analysis', type='primary'):
-            with st.spinner('Extracting and validating evidence...'):
-                st.session_state['llm_result'] = (signature, engine.analyze(emails, customer_ids=chosen,
-                    start_date=start.isoformat(), end_date=end.isoformat()), None)
-                st.session_state['llm_result'] = (*st.session_state['llm_result'][:2], engine.llm_engine.last_run)
-        cached = st.session_state.get('llm_result')
-        if not cached or cached[0] != signature:
-            st.info('Click Run after setting the dataset, filters and model.'); st.stop()
-        result = cached[1]
-        st.caption(f"Completed in {cached[2]['elapsed_seconds']} seconds. Results are reused until settings or input change.")
-    else:
-        result = engine.analyze(emails, customer_ids=chosen, start_date=start.isoformat(), end_date=end.isoformat())
-except ModelError as exc:
-    st.warning(str(exc)); st.info("Select Rules to continue or supply a compatible trained model."); st.stop()
-except (ValueError, ImportError) as exc:
-    st.error(str(exc)); st.stop()
-selected, findings = result["emails"], result["findings"]
-st.download_button("Download filtered analysis", json.dumps(export_result(result), indent=2), "customerpulse-analysis.json", "application/json")
-if not selected:
-    st.info("No emails match these filters. Select a customer or widen the date range.")
-    st.stop()
-overview, insights, explorer = st.tabs(["Overview", "Customer Insights", "Email Explorer"])
-with overview:
-    columns = st.columns(2)
-    columns[0].metric("Emails", len(selected))
-    columns[1].metric("Customers", len({e.customer_id for e in selected}))
-    st.subheader("Emails with identified needs")
-    counts = {c.replace("_", " ").title(): len({f.email_id for f in findings if f.category == c}) for c in CATEGORIES}
-    for col, (label, count) in zip(st.columns(3), counts.items()):
-        col.metric(label, count)
-    st.bar_chart(counts)
-    st.caption("An email may contain several needs. Counts are not mutually exclusive.")
-with insights:
-    for summary in result["summaries"]:
-        st.subheader(names.get(summary.customer_id, summary.customer_id))
-        for category, items in summary.sections.items():
-            st.markdown(f"**{category.replace('_', ' ').title()}**")
-            if not items:
-                st.caption("Not mentioned in the selected emails.")
-            for finding in items:
-                st.write(describe(finding))
-                with st.expander(f"Evidence · {finding.email_id} · {finding.date} · {category}"):
-                    st.text(finding.evidence)
-                    st.caption(f"Original body characters {finding.start}–{finding.end} (end excluded)")
-with explorer:
-    query = st.text_input("Find text in subject or body")
-    matches = [e for e in selected if query.casefold() in (e.subject + " " + e.body).casefold()]
-    st.caption("Text search filters this email list only; downloads use the sidebar filters.")
-    if not matches:
-        st.info("No emails contain that text.")
-    for email in matches:
-        with st.expander(f"{email.email_id} · {names.get(email.customer_id, email.customer_id)} · {email.subject}"):
-            st.caption(email.date)
-            st.text(email.body)
-            extracted = [f.to_dict() for f in findings if f.email_id == email.email_id]
-            if extracted:
-                st.json(extracted)
+
+
+def persist(updated):
+    workspace.save_settings(updated)
+    st.session_state['notice'] = 'Configuration saved. Both pages use these settings.'
+    st.rerun()
+
+
+def run_benchmark(updated, split, fresh=False):
+    bar = st.progress(0.0, text='Starting analysis')
+    run = workspace.benchmark(updated,split,fresh=fresh,progress=lambda fraction,text:bar.progress(fraction,text=text))
+    bar.empty()
+    st.session_state['display_run'] = run['run_id']
+    return run
+
+
+def findings_view(result, email):
+    if email.email_id not in result['completed_ids']:
+        for failure in result['failures']:
+            if email.email_id in failure['email_ids']:
+                st.error(failure['message'])
+        return
+    findings = [f for f in result['findings'] if f['email_id']==email.email_id]
+    labels = sorted({f['category'] for f in findings},key=CATEGORIES.index)
+    st.write(' · '.join(LABELS[c] for c in labels) or 'No category above threshold / uncertain')
+    for f in findings:
+        st.caption(f"{LABELS[f['category']]} · characters {f['start']}–{f['end']}")
+        st.code(f['evidence'],language=None,wrap_lines=True)
+        fields = [', '.join(f['products'])] if f['products'] else []
+        fields += [f[k] for k in ('quantity','timing') if f.get(k)]
+        if fields:
+            st.caption(' · '.join(fields))
+
+
+def dashboard():
+    st.subheader('Compare the three methods with reference annotations')
+    st.caption('Precision = correct predicted labels / predicted labels. Recall = recovered reference labels / reference labels. F1 balances both. Exact match requires the entire label set to match.')
+    left,right = st.columns([2,1])
+    split = left.selectbox('Analysis scope', ['validation','all','train','test'],
+                           format_func=lambda x:{'validation':'Validation · 180 emails (tuning)','all':'Entire dataset · 600 emails','train':'Training · 360 emails (fit diagnostics)','test':'Test · 60 emails (frozen comparison)'}[x])
+    fresh = right.checkbox('Make fresh Gemini API requests',value=False,help='Unchecked reuses previously saved responses only when email text, prompt, provider settings and product aliases match. Cached results are labeled.')
+    if split=='test':
+        st.info('Use this split after choosing settings on validation. These messages include previously examined source material; this is a development holdout, not an unseen external benchmark.')
+    if st.button('Run all three methods',type='primary',key='benchmark_run'):
+        run_benchmark(settings,split,fresh)
+    history = workspace.history()
+    if not history:
+        st.info('Run a comparison to create the first reproducible experiment.')
+        return
+    ids = [r['run_id'] for r in history]
+    current = st.session_state.get('display_run', ids[0])
+    selected = st.selectbox('Saved experiment',ids,index=ids.index(current) if current in ids else 0,
+                            format_func=lambda key:next(f"{r['run_id']} · {r['split']} · {', '.join(NAMES[m] for m in r['methods'])}" for r in history if r['run_id']==key))
+    run=next(r for r in history if r['run_id']==selected)
+    if run['configuration_digest'] != fingerprint(settings):
+        st.warning('These results use an earlier configuration. Run again to evaluate the saved current settings.')
+    available = [s for s in ('validation','test','train','all') if any(s in r['metrics'] for r in run['methods'].values())]
+    if not available:
+        for method,result in run['methods'].items():
+            for failure in result['failures']:
+                st.error(f"{NAMES[method]}: {failure['message']}")
+        return
+    metric_split = st.radio('Show scores for',available,horizontal=True,key='metric_split')
+    lang = st.radio('Language',['Overall','English','Chinese'],horizontal=True)
+    rows=[]
+    for col,method in zip(st.columns(3),METHODS):
+        result=run['methods'].get(method)
+        with col:
+            st.markdown('### '+NAMES[method])
+            if result is None:
+                st.info('Not included in this experiment.')
+                continue
+            report=result['metrics'].get(metric_split)
+            if report and lang!='Overall':
+                report=report['by_language'].get('en' if lang=='English' else 'zh')
+            if not report:
+                st.warning('No completed predictions for this selection.')
             else:
-                st.caption(f"No explicit needs detected by the {method} method.")
+                st.metric('Micro F1',f"{report['micro_f1']:.1%}")
+                st.write(f"**Precision** {report['micro_precision']:.1%} · **Recall** {report['micro_recall']:.1%}")
+                st.write(f"**Macro F1** {report['macro_f1']:.1%} · **Exact match** {report['exact_match_accuracy']:.1%}")
+                st.caption(f"{report['email_count']} scored emails in this view. Whole run: {len(run['email_ids'])} emails · {result['elapsed_seconds']:.3f}s · {result['cache_hits']} cached.")
+                if result['coverage']<1:
+                    st.warning(f"Coverage {result['coverage']:.1%}. Failed requests are unscored, not negative predictions.")
+                evidence=report['evidence']
+                st.caption(f"Evidence: source integrity {'passed' if evidence['exact_source_integrity'] else 'FAILED'} · reference span precision {evidence['reference_precision']:.1%} / recall {evidence['reference_recall']:.1%}")
+                rows += [dict(Method=NAMES[method],Category=LABELS[c],Precision=v['precision'],Recall=v['recall'],F1=v['f1'],Support=v['support'],TP=v['tp'],FP=v['fp'],FN=v['fn']) for c,v in report['per_category'].items()]
+            for failure in result['failures']:
+                st.error(f"{len(failure['email_ids'])} failed: {failure['message']}")
+    if rows:
+        st.bar_chart(pd.DataFrame(rows).pivot(index='Category',columns='Method',values='F1'),stack=False,height=280)
+        with st.expander('Per-category precision, recall, F1 and error counts'):
+            st.dataframe(pd.DataFrame(rows),hide_index=True,width='stretch')
+    st.subheader('Inspect reference labels, predictions and exact evidence')
+    subset=[e for e in workspace.emails if e.email_id in run['email_ids'] and (metric_split=='all' or workspace.entries[e.email_id]['split']==metric_split) and (lang=='Overall' or workspace.entries[e.email_id]['language']==('en' if lang=='English' else 'zh'))]
+    errors_only=st.checkbox('Show only errors or failed analyses',value=True)
+    search=st.text_input('Find email ID, customer, subject or body',key='benchmark_search')
+    def is_error(email):
+        for result in run['methods'].values():
+            predicted={f['category'] for f in result['findings'] if f['email_id']==email.email_id}
+            if email.email_id not in result['completed_ids'] or predicted!=set(workspace.records[email.email_id]['labels']):
+                return True
+        return False
+    subset=[e for e in subset if (not errors_only or is_error(e)) and search.casefold() in ' '.join(as_text for as_text in (e.email_id,e.customer_id,e.subject,e.body)).casefold()]
+    if subset:
+        eid=st.selectbox('Email', [e.email_id for e in subset],format_func=lambda key:next(f'{e.email_id} · {e.subject}' for e in subset if e.email_id==key))
+        email=next(e for e in subset if e.email_id==eid)
+        st.caption(f'{email.customer_id} · {email.date} · {workspace.entries[eid]["language"]}')
+        st.code(email.body,language=None,wrap_lines=True)
+        st.write('**Reference:** '+', '.join(LABELS[c] for c in workspace.records[eid]['labels']))
+        with st.expander('Reference evidence'):
+            for ev in workspace.records[eid]['evidence']:
+                st.write(f"{LABELS[ev['category']]} [{ev['start']}:{ev['end']}]")
+                st.code(ev['text'],language=None,wrap_lines=True)
+        for col,method in zip(st.columns(3),METHODS):
+            with col:
+                st.markdown('**'+NAMES[method]+'**')
+                if method in run['methods']:
+                    findings_view(run['methods'][method],email)
+    else:
+        st.info('No emails match this selection.')
+    st.download_button('Export experiment JSON',json.dumps(run,ensure_ascii=False,indent=2),file_name=run['run_id']+'.json',mime='application/json')
+    with st.expander('Dataset and evaluation protocol'):
+        st.write(workspace.manifest['annotation_protocol'])
+        st.write(workspace.manifest['limitation'])
+        st.write('Evidence source integrity checks exact quotation. Reference span agreement measures agreement with one reference set, not independent semantic verification. Models receive the email text only; annotations are used for training or scoring as appropriate.')
+
+
+def rule_tuning():
+    st.subheader('Rules tuning')
+    st.caption('Edit one category at a time. Patterns are case-insensitive Python regular expressions, one per line. A negation blocks that category for the matched sentence. Rules require no training.')
+    category=st.selectbox('Category',CATEGORIES,format_func=lambda c:LABELS[c])
+    spec=settings['rules']['categories'][category]
+    with st.form('rule_editor_'+category):
+        patterns=st.text_area('Intent patterns','\n'.join(spec['patterns']),height=180)
+        negations=st.text_area('Negation / exclusion patterns','\n'.join(spec['negations']),height=120)
+        if st.form_submit_button('Save rule strategy'):
+            updated=deepcopy(settings)
+            updated['rules']['categories'][category]={'patterns':[p.strip() for p in patterns.splitlines() if p.strip()], 'negations':[p.strip() for p in negations.splitlines() if p.strip()]}
+            try:
+                persist(updated)
+            except ValueError as exc:
+                st.error(str(exc))
+    with st.expander('Product aliases used for explicit field extraction in all methods'):
+        aliases=st.text_area('Product aliases JSON',json.dumps(settings['rules']['products'],ensure_ascii=False,indent=2),height=140)
+        if st.button('Save aliases'):
+            try:
+                updated=deepcopy(settings);updated['rules']['products']=json.loads(aliases);persist(updated)
+            except ValueError as exc:
+                st.error(str(exc))
+    st.caption('Junk is exclusive. Active business categories override regular. With no intent rule hit, the rules baseline uses regular as its default disposition; its selected source sentence is a fallback, not proof of semantic correctness.')
+
+
+def classifier_tuning():
+    st.subheader('TF-IDF classifier tuning')
+    st.write('Supervised classification: TF-IDF turns sentences into numeric features; eight logistic classifiers learn weights from the training labels. Validation selects settings. This is not clustering.')
+    cfg=settings['tfidf']['training']
+    try:
+        meta=workspace.model(settings)['metadata']
+        st.success(f"Trained · {len(meta['train_ids'])} emails · {meta['sentence_count']} sentences · {meta['feature_count']:,} features · {meta['training_seconds']:.3f}s")
+        with st.expander('Inspect learned feature weights'):
+            chosen=st.selectbox('Learned category',CATEGORIES,format_func=lambda c:LABELS[c])
+            model=workspace.model(settings)
+            names=model['vectorizer'].get_feature_names_out()
+            weights=model['classifier'].estimators_[CATEGORIES.index(chosen)].coef_[0]
+            indices=weights.argsort()[-12:][::-1]
+            st.dataframe([{'Feature':names[i],'Weight':float(weights[i])} for i in indices],hide_index=True,width='stretch')
+            st.caption('Positive weights raise this label’s score. TF-IDF input and the intercept also affect the final probability; a single feature is not a decision rule.')
+
+    except ValueError as exc:
+        st.warning(str(exc))
+    with st.form('training_parameters'):
+        a,b,c=st.columns(3)
+        strength=a.number_input('C · inverse regularization',min_value=0.001,max_value=1000.0,value=float(cfg['C']),help='Lower C shrinks weights more strongly; higher C fits training labels more closely.')
+        word=b.selectbox('Word n-grams up to',[1,2,3],index=cfg['word_max_ngram']-1)
+        weight=c.selectbox('Class weights',['balanced','none'],index=0 if cfg['class_weight']=='balanced' else 1)
+        char_min=a.number_input('Character n-gram minimum',min_value=1,max_value=6,value=cfg['char_min_ngram'])
+        char_max=b.number_input('Character n-gram maximum',min_value=1,max_value=6,value=cfg['char_max_ngram'])
+        min_df=c.number_input('Minimum sentence frequency',min_value=1,max_value=50,value=cfg['min_df'])
+        words=a.number_input('Maximum word features',min_value=100,max_value=200000,value=cfg['word_max_features'],step=100)
+        chars=b.number_input('Maximum character features',min_value=100,max_value=200000,value=cfg['char_max_features'],step=100)
+        if st.form_submit_button('Save parameters and retrain',type='primary'):
+            updated=deepcopy(settings)
+            updated['tfidf']['training']=dict(C=strength,word_max_ngram=word,char_min_ngram=char_min,char_max_ngram=char_max,min_df=min_df,word_max_features=words,char_max_features=chars,class_weight=None if weight=='none' else weight)
+            try:
+                with st.spinner('Fitting vocabulary, IDF and logistic weights on training data only…'):
+                    updated,meta=workspace.train(updated)
+                st.session_state['notice']=f"Training completed in {meta['training_seconds']:.3f}s. Run the benchmark to compare validation metrics."
+                st.rerun()
+            except (ValueError,OSError) as exc:
+                st.error(str(exc))
+    st.markdown('#### Decision thresholds · no retraining')
+    st.caption('A lower threshold usually recovers more labels at the cost of more false positives. These are model scores, not calibrated guarantees. Cached sentence scores can be reused immediately.')
+    with st.form('threshold_parameters'):
+        columns=st.columns(2); thresholds={}
+        for i,category in enumerate(CATEGORIES):
+            thresholds[category]=columns[i%2].slider(LABELS[category],0.05,0.95,float(settings['tfidf']['thresholds'][category]),0.05,key='threshold_'+category)
+        if st.form_submit_button('Apply thresholds and rescore validation'):
+            updated=deepcopy(settings);updated['tfidf']['thresholds']=thresholds
+            workspace.save_settings(updated)
+            run=run_benchmark(updated,'validation')
+            st.session_state['notice']='Thresholds saved and validation rescored. No vocabulary or weights were retrained; unchanged Gemini responses were reused when available.'
+            st.rerun()
+
+    if st.button('Select per-category thresholds on validation'):
+        with st.spinner('Searching validation thresholds with fixed model weights…'):
+            updated,report=workspace.tune_thresholds(settings)
+            workspace.save_settings(updated)
+            run_benchmark(updated,'validation')
+        st.session_state['notice']=f"Threshold search: validation macro-F1 {report['before'][0]:.1%} → {report['after'][0]:.1%}, {report['elapsed_seconds']:.3f}s. No training performed."
+        st.rerun()
+
+
+def gemini_tuning():
+    st.subheader('Gemini tuning')
+    st.caption('Prompt changes alter inference instructions, not model weights. Numbered evidence and output validation remain enforced by the application. Email content is treated as untrusted input.')
+    cfg=settings['gemini']
+    with st.form('gemini_parameters'):
+        model=st.text_input('Gemini model',cfg['model'])
+        a,b=st.columns(2)
+        temperature=a.slider('Temperature',0.0,2.0,float(cfg['temperature']),0.1)
+        batch=b.number_input('Emails per API request',min_value=1,max_value=20,value=cfg['batch_size'])
+        prompt=st.text_area('Classification instructions',cfg['prompt'],height=420)
+        if st.form_submit_button('Save Gemini configuration'):
+            updated=deepcopy(settings);updated['gemini'].update(model=model,temperature=temperature,batch_size=batch,prompt=prompt)
+            try:
+                persist(updated)
+            except ValueError as exc:
+                st.error(str(exc))
+    if st.button('Restore default category instructions'):
+        updated=deepcopy(settings);updated['gemini']['prompt']=PROMPT;persist(updated)
+    st.caption('Credentials stay in the environment. API calls transmit selected email text to the configured provider. Failed requests remain visibly failed and never become regular or junk predictions.')
+
+
+def run_history():
+    st.subheader('Validation experiment history')
+    runs=workspace.history();rows=workspace.leaderboard(runs)
+    if not rows:
+        st.info('Complete a validation run to compare configurations.')
+        return
+    st.dataframe(pd.DataFrame(rows),hide_index=True,width='stretch')
+    st.caption('Ranked by validation macro-F1, then micro-F1. Complete validation coverage and matching dataset/reference identities are required. Test scores do not participate in selection.')
+    best={method:next((r for r in rows if r['method']==method),None) for method in METHODS}
+    if st.button('Use best validation configuration for each method'):
+        updated=deepcopy(settings)
+        for method,row in best.items():
+            if row:
+                source=next(r for r in runs if r['run_id']==row['run_id'])['configuration']
+                updated[method]=deepcopy(source[method])
+        persist(updated)
+    with st.expander('Export the current configuration'):
+        st.json(settings)
+        st.download_button('Download settings JSON',json.dumps(settings,ensure_ascii=False,indent=2),'workbench-settings.json','application/json')
+
+
+def live_run():
+    st.title('Live Run')
+    st.write('Enter an unseen customer email. All three methods use the saved tuning settings from the dataset workspace.')
+    with st.form('live_input'):
+        a,b=st.columns([1,3])
+        customer=a.text_input('Customer ID',value='LIVE-CUSTOMER')
+        subject=b.text_input('Subject (optional)',placeholder='For example: Product evaluation and pricing')
+        body=st.text_area('Email body',height=200,placeholder='Paste or write an English or Chinese customer email here…')
+        submitted=st.form_submit_button('Run',type='primary')
+    if submitted:
+        if not body.strip() or not customer.strip():
+            st.error('Enter a customer ID and email body.')
+        else:
+            email=Email('LIVE-'+uuid4().hex[:8],customer,date.today().isoformat(),subject.strip() or 'Live customer email',body)
+            bar=st.progress(0.0,text='Analyzing the email')
+            result=workspace.live([email],settings,progress=lambda f,t:bar.progress(f,text=t))
+            bar.empty();st.session_state['live_result']=result
+    result=st.session_state.get('live_result')
+    if not result:
+        st.caption('No reference annotation is available for live input, so this page shows predictions and evidence rather than accuracy scores.')
+        return
+    if result['configuration_digest']!=fingerprint(settings):
+        st.warning('Settings changed after this analysis. Press Run to use the current configuration.')
+    email=Email(**result['email_inputs'][0])
+    st.subheader(email.subject)
+    st.code(email.body,language=None,wrap_lines=True)
+    for col,method in zip(st.columns(3),METHODS):
+        with col:
+            st.markdown('### '+NAMES[method])
+            findings_view(result['methods'][method],email)
+            st.caption(f"{result['methods'][method]['elapsed_seconds']:.3f}s")
+    st.download_button('Export live analysis JSON',json.dumps(result,ensure_ascii=False,indent=2),'customerpulse-live.json','application/json')
+    st.caption('Disagreement highlights cases to inspect. It does not establish which method is correct without a reference label.')
+
+st.sidebar.title('CustomerPulse')
+page=st.sidebar.radio('Workspace',['Run on existing dataset','Live Run'])
+st.sidebar.caption('600 self-authored synthetic emails · 300 English + 300 Chinese · 8 categories')
+st.sidebar.write('**Train / validation / test**\n\n360 / 180 / 60 · 6:3:1')
+st.sidebar.caption('Customer and scenario groups stay within one split. All active data belongs to this project.')
+if notice:=st.session_state.pop('notice',None):
+    st.success(notice)
+try:
+    if page=='Live Run':
+        live_run()
+    else:
+        st.title('Run on existing dataset')
+        section=st.radio('Section',['Dashboard','Rules tuning','TF-IDF tuning','Gemini tuning','Experiment history'],horizontal=True,label_visibility='collapsed')
+        {'Dashboard':dashboard,'Rules tuning':rule_tuning,'TF-IDF tuning':classifier_tuning,'Gemini tuning':gemini_tuning,'Experiment history':run_history}[section]()
+except (ValueError,OSError,ImportError) as exc:
+    st.error(str(exc))

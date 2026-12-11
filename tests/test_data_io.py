@@ -10,7 +10,7 @@ class DataTests(unittest.TestCase):
         return '\n'.join(json.dumps(x) for x in rows).encode()
 
     def test_sample(self):
-        emails = load_emails(ROOT / 'data/sample/emails.jsonl')
+        emails = load_emails(ROOT / 'tests/fixtures/original-demo/emails.jsonl')
         self.assertEqual(len(emails), 30)
         self.assertEqual(len({e.customer_id for e in emails}), 6)
 

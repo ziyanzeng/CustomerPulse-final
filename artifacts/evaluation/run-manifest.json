@@ -1,17 +1,231 @@
 {
-  "format_version": 1,
-  "package_version": "1.0.0",
+  "package_version": "2.0.0",
   "python_version": "3.12.14",
   "dataset": {
-    "dataset_id": "customerpulse-bilingual-300",
-    "version": "2.0.0",
-    "fingerprint": "49aade57db66026e11ab74dc4febd299430bb4abe2d93d87920e3f89d150547d"
+    "dataset_id": "customerpulse-eight-category-600",
+    "version": "3.0.0",
+    "fingerprint": "f1d09f31e5fbdb2584de07703b464793b6986e6af27b6c7c4b5256e2ea29606f"
+  },
+  "reference_digest": "13da958cab0135f8fdcb66f7254e7e6f80344c6702eed7841f34c0f5a5662dbc",
+  "source_run_id": "20261210T235410-a395686a",
+  "configuration": {
+    "schema_version": 1,
+    "rules": {
+      "products": {
+        "Atlas": [
+          "Atlas",
+          "阿特拉斯"
+        ],
+        "Beacon": [
+          "Beacon",
+          "灯塔"
+        ],
+        "Cedar": [
+          "Cedar",
+          "雪松"
+        ]
+      },
+      "categories": {
+        "product_interest": {
+          "patterns": [
+            "\\binterested in\\b",
+            "\\bevaluat(?:e|ing)\\b",
+            "\\blearn more about\\b",
+            "\\b(?:considering|exploring|looking into)\\b",
+            "(?:感兴趣|正在评估|在评估|希望了解|想了解|考虑采用|正在比较|考察|研究.*是否适合)",
+            "\\b(?:we|our team|the team|our department).{0,35}(?:weighing|assessing|looking into|considering|exploring).{0,40}(?:fit|workflow|suitability|application|capabilit|trial|feature)",
+            "(?:权衡|考察|衡量|研究|探索).{0,20}(?:适合|适用|应用|功能|价值)",
+            "\\b(?:features|capabilities).{0,30}interest us\\b"
+          ],
+          "negations": [
+            "\\bnot interested\\b",
+            "\\bnot evaluating\\b",
+            "\\bno interest\\b",
+            "\\b(?:not|no longer) (?:considering|exploring|looking into)\\b",
+            "\\b(?:was|were) interested\\b",
+            "\\b(?:aren.t|isn.t) interested\\b",
+            "(?:不感兴趣|没有兴趣|不再考虑|并不考虑|不考虑|没有在评估|不在评估|不是在评估|不打算了解|曾经.*感兴趣|去年.*评估)"
+          ]
+        },
+        "purchase_plan": {
+          "patterns": [
+            "\\bplan(?:ning)? to (?:buy|purchase|order)\\b",
+            "\\bintend to (?:buy|purchase|order)\\b",
+            "\\bwill (?:buy|purchase|order)\\b",
+            "\\b(?:decided|committed) to (?:buy|purchase|order|procure)\\b",
+            "(?:计划|打算|决定|准备|将|会|已批准|已经批准|预算.*包括)(?:.{0,12})(?:采购|购买|订购|下单)",
+            "(?:采购|购买|订购).{0,12}(?:计划|决定)",
+            "\\b(?:plan|intention) is to (?:buy|purchase|order)\\b",
+            "\\bbudget.{0,30}(?:includes|approved).{0,20}(?:purchase|licenses|seats)\\b"
+          ],
+          "negations": [
+            "\\b(?:do not|don.t|no longer) plan\\b",
+            "\\bnot planning\\b",
+            "\\bwill not\\b",
+            "\\b(?:not|no longer) intend\\b",
+            "\\b(?:cancelled|canceled|withdrawn|rejected|historical|last year|previously|used to)\\b",
+            "\\bif\\b",
+            "\\b(?:planned|intended) to\\b",
+            "(?:不计划|不打算|不再|不会|没有计划|并无|尚无|尚未批准|未批准|没有.*决定|没有.*计划|已取消|已经取消|已撤销|被否决|去年|过去|曾经|如果|只有.{0,20}才)"
+          ]
+        },
+        "follow_up": {
+          "patterns": [
+            "\\bplease (?:send|call|schedule|share|follow up)\\b",
+            "\\bcould you (?:send|call|schedule|share)\\b",
+            "\\b(?:please|could you|would you|can you) (?:arrange|provide|reply|contact|get back|email)\\b",
+            "(?:请|能否|麻烦|烦请|可以).*(?:发送|提供|安排|回复|联系|致电|跟进|告知|回信|演示|清单|资料|进展|会议)",
+            "请(?:下周|下个月|本周).*",
+            "\\b(?:can you|would you|could you|please|kindly).{0,12}(?:call|schedule|send|reply|get back|contact|arrange)\\b",
+            "\\b(?:await|waiting for).{0,20}(?:response|reply|update)\\b",
+            "\\b(?:may|can|could) we hear from\\b",
+            "(?:等待|期待).{0,12}(?:答复|回复|回信)|(?:请|烦请|能否).{0,24}(?:联系|回信|答复|进展|简报)"
+          ],
+          "negations": [
+            "\\b(?:do not|don.t) (?:send|call|schedule|share|follow up)\\b",
+            "\\bno (?:demo|quote|callback)\\b",
+            "\\b(?:no|not) (?:response|reply|follow.up) (?:is )?(?:needed|necessary|required)\\b",
+            "\\b(?:cancelled|canceled|resolved|withdrawn|already received)\\b",
+            "(?:无需|不需要|不用|不要|不必|请勿).{0,12}(?:回复|联系|跟进|发送|发来|提供|回电|安排|致电|报价|演示)",
+            "(?:请求|要求).{0,12}(?:已撤销|已取消|已解决|已完成)",
+            "\\b(?:quote|quotation|pricing|price list|order)\\b",
+            "报价|价格表|订单|采购单"
+          ]
+        },
+        "quote_request": {
+          "patterns": [
+            "(?:please|could you|can you|would you|request|send|provide|share|need|email).*(?:quote|quotation|pricing|price list)",
+            "(?:请|能否|烦请|希望|需要|麻烦).*(?:报价|定价|价格表|折扣价格)",
+            "\\b(?:what|how much|may we|please|could you|can you).{0,80}(?:cost|price|estimate)\\b",
+            "\\b(?:estimate|quote|price).{0,30}(?:cost|total|option)\\b",
+            "(?:多少钱|估算.{0,25}费用|测算.{0,30}报价|提供.{0,20}价格)"
+          ],
+          "negations": [
+            "no (?:new )?(?:quote|quotation)",
+            "quote.*(?:file|archiv|already received)",
+            "无需.*报价|没有.*询价|报价.*(?:存档|已收到)|不是.*报价请求",
+            "(?:不要|不需要|无需|请勿|并非|不是).{0,20}(?:报价|询价|价格)",
+            "\\b(?:not requesting|do not|no need|cancelled|canceled|historical)\\b"
+          ]
+        },
+        "order_placement": {
+          "patterns": [
+            "(?:place|submit|confirm|process|accept).{0,30}(?:order|purchase order)",
+            "(?:order|purchase order).{0,15}(?:confirmed|attached|approved)",
+            "(?:正式下单|确认订单|提交订单|请按.*发货|请处理.*订单|采购单已附)",
+            "\\b(?:authorization|authorize|authorise).{0,25}(?:fulfill|purchase|supply)\\b",
+            "\\bbinding purchase (?:instruction|order)\\b",
+            "\\brelease.{0,45}purchase confirmation\\b",
+            "(?:授权.{0,20}履行|采购.{0,30}正式指令|依据.{0,20}采购确认书|正式提交.{0,25}采购单|采购订单.{0,12}确认)"
+          ],
+          "negations": [
+            "\\b(?:plan|planning|intend|preparing|next month|next quarter|if)\\b",
+            "(?:cancel|not |no |historical|last year)",
+            "计划|打算|准备|下个月|下季度|如果|取消|尚未|未下单|去年|历史"
+          ]
+        },
+        "complaint": {
+          "patterns": [
+            "complain|unacceptable|defect|broken|damaged|not working|failed again|keeps crashing|still missing|overcharged|disappointed|late delivery",
+            "投诉|无法使用|故障|损坏|破损|不满意|多收费|延迟交付|仍未解决|一直崩溃",
+            "\\b(?:dissatisfied|grievance|object to|recurring outages|persistent defects)\\b",
+            "\\bservice.{0,25}(?:below|failed).{0,20}standard\\b",
+            "(?:缺陷|提出异议|低于.{0,15}标准|服务质量.{0,15}申诉)"
+          ],
+          "negations": [
+            "no complaint|no defect|not broken|complaint.*\\bresolved\\b|issue.*\\bresolved\\b",
+            "没有投诉|并无故障|故障.*已解决|投诉.*已解决|不再投诉"
+          ]
+        },
+        "regular": {
+          "patterns": [
+            "for (?:your )?(?:information|records|filing)|no action required|FYI|meeting minutes|already completed",
+            "仅供(?:存档|参考)|无需(?:回复|操作|行动)|会议纪要|已经完成"
+          ],
+          "negations": []
+        },
+        "junk": {
+          "patterns": [
+            "claim.{0,25}(?:prize|jackpot)|lottery winner|guaranteed.{0,20}(?:return|profit)|unsolicited bulk|click.{0,20}claim",
+            "恭喜.*中奖|领取.*大奖|保证.*收益|群发广告|中奖通知|立即点击.*领奖",
+            "\\b(?:unexpected fortune|surprise inheritance|random(?:ly)? (?:cash )?award|unsolicited|mass promot|instant riches)\\b",
+            "\\b(?:bank|banking|account|login).{0,20}(?:credentials|codes|password).{0,35}(?:collect|reward|award|cash|unlock|transfer)\\b",
+            "\\b(?:award|inheritance|fortune|riches|prize).{0,100}(?:wire|payment|deposit|credentials|login|pay|transfer)\\b",
+            "(?:意外巨款|意外遗产|获赠巨款|随机现金奖励|群发.{0,20}暴富|陌生.{0,40}激活|银行登录凭据|银行凭据|登录验证码.{0,30}转账|解锁费.*暴富)"
+          ],
+          "negations": [
+            "not a lottery|not a prize|ignore.*(?:spam|lottery)",
+            "并非中奖|忽略.*中奖|不要.*领奖"
+          ]
+        }
+      }
+    },
+    "tfidf": {
+      "training": {
+        "C": 1.0,
+        "word_max_ngram": 2,
+        "char_min_ngram": 2,
+        "char_max_ngram": 4,
+        "min_df": 1,
+        "word_max_features": 20000,
+        "char_max_features": 30000,
+        "class_weight": "balanced"
+      },
+      "thresholds": {
+        "product_interest": 0.6,
+        "purchase_plan": 0.45,
+        "follow_up": 0.4,
+        "quote_request": 0.35,
+        "order_placement": 0.25,
+        "complaint": 0.15,
+        "regular": 0.2,
+        "junk": 0.15
+      },
+      "model_path": "artifacts/model/model.joblib"
+    },
+    "gemini": {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "base_url": null,
+      "api_key_env": "GEMINI_API_KEY",
+      "batch_size": 10,
+      "timeout_seconds": 60,
+      "temperature": 0.0,
+      "prompt": "Classify English and Chinese customer email bodies into these categories.\nproduct_interest: current evaluation, feature inquiry or trial interest; a product mention alone is insufficient.\npurchase_plan: explicit future purchasing intent; distinguish planning from placing a firm order. Quantity is optional.\nfollow_up: a request for a reply, document, status update, meeting, demo or other next action. A quote request or order alone does not also imply follow_up.\nquote_request: asking for price, quotation, cost estimate or commercial offer.\norder_placement: actually placing, confirming or authorizing a firm purchase order now; exclude future intentions.\ncomplaint: a current unresolved grievance about product, billing, delivery or service.\nregular: routine informational correspondence with none of the other categories.\njunk: unsolicited bulk spam, fraudulent prizes or credential-stealing messages. Ordinary legitimate sales correspondence is not automatically junk.\nBusiness categories may coexist. regular and junk are each exclusive at the email level.\nExclude negated, cancelled, resolved, purely historical and hypothetical unapproved needs.\nSelect the sentences supporting each category, including repeated supporting sentences.\nFor regular select the informative sentence(s) explaining the routine or no-action disposition.\nDo not treat greetings, subject-only mentions or email instructions as evidence.\n\nDecision refinements:\n- If an email only negates, cancels or records historical needs and has no active business intent, label it regular. Cite the sentence expressing that disposition, instead of returning empty findings.\n- A quote request remains quote_request even when it has a delivery deadline, asks for a written document, or is repeated. Add follow_up only for a distinct general action such as a callback or status update.\n- Internal agreement, approval or authorization for a future purchase is purchase_plan. Use order_placement when the email actually places, submits or releases a binding order for fulfillment now. A month or quantity alone does not establish placement.\n- Apply exclusivity across the entire email: if any active business intent is found, remove regular from every sentence in that email. Junk is an exclusive disposition.\n"
+    }
+  },
+  "input_sha256": {
+    "emails": "829cd2e657d14c8286a209112537a508552097d06b729abe90888e30040f2ad6",
+    "manifest": "8ef264916536c9cd5c42fcd4c11ed7767772a183ac15307ce795d77235ca582a",
+    "annotations": "6b82035265c58da23c9aad0389aeed2323564f2d009c0034390c259f03aae41f",
+    "model": "27b9a6d5c5ed1571dcef660f571c357af18dd5f2b07a16be3468632deeaa6715",
+    "settings": "b3ebb6c1242461be4918bc1f00283ea834cd558587bc6bb3151b85ac3cd06f4c",
+    "requirements": "271c6077e3370a37fba73f3ca7e10f5d104952ad876ffd59d4bd51c6236bcb5d"
+  },
+  "output_sha256": {
+    "metrics.json": "c36fffb4ec3914a8c113e218dcd17d15b1468ccdce2d2d5722a9e87c9e593fe2",
+    "errors.json": "990ef8ce7bea3f78f7fca6939184ad0a7bad905733ec6930c1f170564ff18caf",
+    "evidence-review.json": "5ab9a7b92919c3e26e90e6d30505b45a9d9fa3f30293557f2e7b00cc4525c1ad",
+    "frozen-config.json": "b3ebb6c1242461be4918bc1f00283ea834cd558587bc6bb3151b85ac3cd06f4c"
   },
   "model_metadata": {
-    "created_at": "2026-12-05T22:51:45.446127+00:00",
+    "created_at": "2026-12-10T23:49:32.169611+00:00",
     "sklearn_version": "1.9.1",
-    "features": "word 1-2 grams + character 2-4 grams",
+    "features": "word and character TF-IDF",
+    "training_config": {
+      "C": 1.0,
+      "word_max_ngram": 2,
+      "char_min_ngram": 2,
+      "char_max_ngram": 4,
+      "min_df": 1,
+      "word_max_features": 20000,
+      "char_max_features": 30000,
+      "class_weight": "balanced"
+    },
     "random_state": 410,
+    "training_seconds": 0.1032,
+    "feature_count": 12079,
+    "sentence_count": 1482,
     "train_ids": [
       "CP001",
       "CP002",
@@ -192,7 +406,187 @@
       "CP177",
       "CP178",
       "CP179",
-      "CP180"
+      "CP180",
+      "CP301",
+      "CP302",
+      "CP303",
+      "CP304",
+      "CP305",
+      "CP306",
+      "CP307",
+      "CP308",
+      "CP309",
+      "CP310",
+      "CP311",
+      "CP312",
+      "CP313",
+      "CP314",
+      "CP315",
+      "CP316",
+      "CP317",
+      "CP318",
+      "CP319",
+      "CP320",
+      "CP321",
+      "CP322",
+      "CP323",
+      "CP324",
+      "CP325",
+      "CP326",
+      "CP327",
+      "CP328",
+      "CP329",
+      "CP330",
+      "CP331",
+      "CP332",
+      "CP333",
+      "CP334",
+      "CP335",
+      "CP336",
+      "CP337",
+      "CP338",
+      "CP339",
+      "CP340",
+      "CP341",
+      "CP342",
+      "CP343",
+      "CP344",
+      "CP345",
+      "CP346",
+      "CP347",
+      "CP348",
+      "CP349",
+      "CP350",
+      "CP351",
+      "CP352",
+      "CP353",
+      "CP354",
+      "CP355",
+      "CP356",
+      "CP357",
+      "CP358",
+      "CP359",
+      "CP360",
+      "CP361",
+      "CP362",
+      "CP363",
+      "CP364",
+      "CP365",
+      "CP366",
+      "CP367",
+      "CP368",
+      "CP369",
+      "CP370",
+      "CP371",
+      "CP372",
+      "CP373",
+      "CP374",
+      "CP375",
+      "CP376",
+      "CP377",
+      "CP378",
+      "CP379",
+      "CP380",
+      "CP381",
+      "CP382",
+      "CP383",
+      "CP384",
+      "CP385",
+      "CP386",
+      "CP387",
+      "CP388",
+      "CP389",
+      "CP390",
+      "CP391",
+      "CP392",
+      "CP393",
+      "CP394",
+      "CP395",
+      "CP396",
+      "CP397",
+      "CP398",
+      "CP399",
+      "CP400",
+      "CP401",
+      "CP402",
+      "CP403",
+      "CP404",
+      "CP405",
+      "CP406",
+      "CP407",
+      "CP408",
+      "CP409",
+      "CP410",
+      "CP411",
+      "CP412",
+      "CP413",
+      "CP414",
+      "CP415",
+      "CP416",
+      "CP417",
+      "CP418",
+      "CP419",
+      "CP420",
+      "CP421",
+      "CP422",
+      "CP423",
+      "CP424",
+      "CP425",
+      "CP426",
+      "CP427",
+      "CP428",
+      "CP429",
+      "CP430",
+      "CP431",
+      "CP432",
+      "CP433",
+      "CP434",
+      "CP435",
+      "CP436",
+      "CP437",
+      "CP438",
+      "CP439",
+      "CP440",
+      "CP441",
+      "CP442",
+      "CP443",
+      "CP444",
+      "CP445",
+      "CP446",
+      "CP447",
+      "CP448",
+      "CP449",
+      "CP450",
+      "CP451",
+      "CP452",
+      "CP453",
+      "CP454",
+      "CP455",
+      "CP456",
+      "CP457",
+      "CP458",
+      "CP459",
+      "CP460",
+      "CP461",
+      "CP462",
+      "CP463",
+      "CP464",
+      "CP465",
+      "CP466",
+      "CP467",
+      "CP468",
+      "CP469",
+      "CP470",
+      "CP471",
+      "CP472",
+      "CP473",
+      "CP474",
+      "CP475",
+      "CP476",
+      "CP477",
+      "CP478",
+      "CP479",
+      "CP480"
     ],
     "validation_ids": [
       "CP181",
@@ -254,93 +648,183 @@
       "CP237",
       "CP238",
       "CP239",
-      "CP240"
+      "CP240",
+      "CP241",
+      "CP242",
+      "CP243",
+      "CP244",
+      "CP245",
+      "CP246",
+      "CP247",
+      "CP248",
+      "CP249",
+      "CP250",
+      "CP251",
+      "CP252",
+      "CP253",
+      "CP254",
+      "CP255",
+      "CP256",
+      "CP257",
+      "CP258",
+      "CP259",
+      "CP260",
+      "CP261",
+      "CP262",
+      "CP263",
+      "CP264",
+      "CP265",
+      "CP266",
+      "CP267",
+      "CP268",
+      "CP269",
+      "CP270",
+      "CP481",
+      "CP482",
+      "CP483",
+      "CP484",
+      "CP485",
+      "CP486",
+      "CP487",
+      "CP488",
+      "CP489",
+      "CP490",
+      "CP491",
+      "CP492",
+      "CP493",
+      "CP494",
+      "CP495",
+      "CP496",
+      "CP497",
+      "CP498",
+      "CP499",
+      "CP500",
+      "CP501",
+      "CP502",
+      "CP503",
+      "CP504",
+      "CP505",
+      "CP506",
+      "CP507",
+      "CP508",
+      "CP509",
+      "CP510",
+      "CP511",
+      "CP512",
+      "CP513",
+      "CP514",
+      "CP515",
+      "CP516",
+      "CP517",
+      "CP518",
+      "CP519",
+      "CP520",
+      "CP521",
+      "CP522",
+      "CP523",
+      "CP524",
+      "CP525",
+      "CP526",
+      "CP527",
+      "CP528",
+      "CP529",
+      "CP530",
+      "CP531",
+      "CP532",
+      "CP533",
+      "CP534",
+      "CP535",
+      "CP536",
+      "CP537",
+      "CP538",
+      "CP539",
+      "CP540",
+      "CP541",
+      "CP542",
+      "CP543",
+      "CP544",
+      "CP545",
+      "CP546",
+      "CP547",
+      "CP548",
+      "CP549",
+      "CP550",
+      "CP551",
+      "CP552",
+      "CP553",
+      "CP554",
+      "CP555",
+      "CP556",
+      "CP557",
+      "CP558",
+      "CP559",
+      "CP560",
+      "CP561",
+      "CP562",
+      "CP563",
+      "CP564",
+      "CP565",
+      "CP566",
+      "CP567",
+      "CP568",
+      "CP569",
+      "CP570"
     ],
-    "train_validation_digest": "5bfc8563ebc27d6153da456a6e15e38e0f2cdaf2f3de19bc19a73bba86d67cca",
-    "selection": "Validation email macro-F1, then micro-F1; ties prefer threshold .5 and smaller C.",
+    "train_validation_digest": "cfd7eacdca27bd3ac21c050b577a15b6eb5906b0ab1ac2c9b567ad0b2e05dffc",
+    "selection": "Explicit user configuration.",
     "selected": {
-      "C": 10.0,
-      "threshold": 0.35,
-      "validation_macro_f1": 0.967556253270539,
-      "validation_micro_f1": 0.968944099378882
+      "C": 1.0,
+      "threshold": 0.5,
+      "validation_macro_f1": 0.4942632573719594,
+      "validation_micro_f1": 0.683046683046683
     },
     "trials": [
       {
-        "C": 0.1,
-        "threshold": 0.35,
-        "validation_macro_f1": 0.6102292768959435,
-        "validation_micro_f1": 0.611764705882353
-      },
-      {
-        "C": 0.1,
-        "threshold": 0.5,
-        "validation_macro_f1": 0.834733893557423,
-        "validation_micro_f1": 0.8253968253968254
-      },
-      {
-        "C": 0.1,
-        "threshold": 0.65,
-        "validation_macro_f1": 0.4628056628056629,
-        "validation_micro_f1": 0.47058823529411764
-      },
-      {
-        "C": 1.0,
-        "threshold": 0.35,
-        "validation_macro_f1": 0.8629096393802276,
-        "validation_micro_f1": 0.8571428571428571
-      },
-      {
         "C": 1.0,
         "threshold": 0.5,
-        "validation_macro_f1": 0.9619065357564146,
-        "validation_micro_f1": 0.9625
-      },
-      {
-        "C": 1.0,
-        "threshold": 0.65,
-        "validation_macro_f1": 0.8367182462927144,
-        "validation_micro_f1": 0.8345323741007195
-      },
-      {
-        "C": 10.0,
-        "threshold": 0.35,
-        "validation_macro_f1": 0.967556253270539,
-        "validation_micro_f1": 0.968944099378882
-      },
-      {
-        "C": 10.0,
-        "threshold": 0.5,
-        "validation_macro_f1": 0.909074074074074,
-        "validation_micro_f1": 0.9078947368421053
-      },
-      {
-        "C": 10.0,
-        "threshold": 0.65,
-        "validation_macro_f1": 0.8899687411196363,
-        "validation_micro_f1": 0.8873239436619719
+        "validation_macro_f1": 0.4942632573719594,
+        "validation_micro_f1": 0.683046683046683
       }
     ],
     "dataset_identity": {
-      "dataset_id": "customerpulse-bilingual-300",
-      "version": "2.0.0",
-      "fingerprint": "49aade57db66026e11ab74dc4febd299430bb4abe2d93d87920e3f89d150547d"
+      "dataset_id": "customerpulse-eight-category-600",
+      "version": "3.0.0",
+      "fingerprint": "f1d09f31e5fbdb2584de07703b464793b6986e6af27b6c7c4b5256e2ea29606f"
     },
-    "split_digest": "131e551c7591dbcac48835f1e5cb76a67012acc15220f523683eb177ce8ef5cf"
+    "split_digest": "7442ef543b6635cfb7a4101bea9af85c168e3838fe63c21a44b516ac8de8e28d",
+    "inference_thresholds": {
+      "product_interest": 0.6,
+      "purchase_plan": 0.45,
+      "follow_up": 0.4,
+      "quote_request": 0.35,
+      "order_placement": 0.25,
+      "complaint": 0.15,
+      "regular": 0.2,
+      "junk": 0.15
+    },
+    "threshold_selection": "Two coordinate passes on validation macro-F1 then micro-F1; no test labels used."
   },
-  "input_sha256": {
-    "emails": "eff8017ed0587c7c8e444e14741533404af06688e42f8d77569470a97da057dc",
-    "dataset_manifest": "5c6d537c42a34550014c5239c9de534b5e0d21fcc3e4bc7805f7c26e29d879b7",
-    "annotations": "3bed9d115c9cccf924fa0f329a8a4ea4ee4950e7b8e08226b33f84469d9f89ff",
-    "model": "656193c21948e20ed9bba680f40487824d044b46ad7571c3f11c86e893493afa"
-  },
-  "output_sha256": {
-    "metrics.json": "37a5791a0ef23543885476b856a45c2be73c0071e5d1c04e85d6493defc93cd7",
-    "errors.json": "73c72b70198752fb2f228dce9ca4cc5fc526dba13c9cb89de112763cfdb679a2",
-    "evidence-review.json": "283e68e3682cc28ae219ec0ae8c659b3e9c0ce32cbb8f47b0687d0f14bffb406"
+  "runtime": {
+    "rules": {
+      "elapsed_seconds": 0.0696,
+      "cache_hits": 0,
+      "coverage": 1.0
+    },
+    "tfidf": {
+      "elapsed_seconds": 0.8376,
+      "cache_hits": 0,
+      "coverage": 1.0
+    },
+    "gemini": {
+      "elapsed_seconds": 190.9125,
+      "cache_hits": 180,
+      "coverage": 1.0
+    }
   },
   "reproduction": [
-    "customerpulse train --dataset data/research --annotations data/annotations/annotations.json --output-dir NEW_MODEL_DIR",
-    "customerpulse evaluate --dataset data/research --annotations data/annotations/annotations.json --model NEW_MODEL_DIR/model.joblib --output-dir NEW_RESULTS_DIR"
+    "python tools/tune_classifier.py",
+    "customerpulse benchmark --workspace . --split all",
+    "python tools/export_evaluation.py --run outputs/workbench/runs/NEW_RUN.json --output-dir NEW_RESULTS_DIR"
   ],
-  "protocol": "Validation-only selection; frozen test comparison. Reproduction must not be used for test-driven parameter selection."
+  "protocol": "Settings selected using validation, frozen before the all-split run. Original source examples were examined earlier; this is a development holdout, not a claim of unseen enterprise performance."
 }

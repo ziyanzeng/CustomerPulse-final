@@ -15,6 +15,9 @@ from .sdk import Analyzer, AnalysisConfig, ModelError
 from .llm import ProviderError
 from .data_io import load_emails
 from .pipeline import export_result
+from .insights import build_insights
+from .retrieval import BM25Index
+from .extraction import load_rules
 from .annotations import load_dataset, load_annotations, require_complete, coverage, fingerprint
 from .artifacts import atomic_write, write_json
 
@@ -39,6 +42,17 @@ def parser():
     analyze.add_argument('--customer', action='append')
     analyze.add_argument('--start-date')
     analyze.add_argument('--end-date')
+    analyze.add_argument('--insights', action='store_true', help='Add trends, recurring interests and pending requests')
+    analyze.add_argument('--period', choices=['week', 'month'], default='week', help='Trend bucket size for --insights')
+    analyze.add_argument('--as-of', help='Date used to age pending requests (default: --end-date, else the latest email date)')
+    search = sub.add_parser('search', help='Rank emails and customers for a query with BM25')
+    search.add_argument('--input', type=Path, required=True)
+    target = search.add_mutually_exclusive_group(required=True)
+    target.add_argument('--query', help='Free-text query, English or Chinese')
+    target.add_argument('--related', metavar='EMAIL_ID', help='Find emails similar to this email')
+    search.add_argument('--top-k', type=int, default=10)
+    search.add_argument('--customers', action='store_true', help='Rank customers instead of emails')
+    search.add_argument('--products', type=Path, help='JSON mapping of product names to aliases, for query expansion')
     validate = sub.add_parser('validate-data')
     validate.add_argument('--input', type=Path, required=True)
     for name in ('validate-annotations', 'train', 'evaluate'):
@@ -49,11 +63,18 @@ def parser():
             cmd.add_argument('--require-complete', action='store_true')
         else:
             cmd.add_argument('--output-dir', type=Path, required=True)
-        if name == 'train': cmd.add_argument('--rules', type=Path)
+        if name == 'train':
+            cmd.add_argument('--rules', type=Path)
+            cmd.add_argument('--training-config', type=Path, help='TrainingConfig JSON; omit for validation grid search')
         if name == 'evaluate':
             cmd.add_argument('--model', type=Path)
             cmd.add_argument('--config', type=Path, help='LLM configuration; omit for rules/TF-IDF comparison')
             cmd.add_argument('--split', choices=['validation', 'test'], default='test')
+    bench = sub.add_parser('benchmark', help='Run the three-method workspace comparison')
+    bench.add_argument('--workspace', type=Path, required=True)
+    bench.add_argument('--split', choices=['train','validation','test','all'], default='validation')
+    bench.add_argument('--fresh-gemini', action='store_true')
+    bench.add_argument('--methods', nargs='+', choices=['rules','tfidf','gemini'], default=['rules','tfidf','gemini'])
     return p
 
 
@@ -64,6 +85,14 @@ def _available(folder, names):
 
 
 def execute(args):
+    if args.command == 'benchmark':
+        from .workbench import Workspace
+        workspace = Workspace(args.workspace)
+        result = workspace.benchmark(workspace.settings(), args.split, methods=args.methods, fresh=args.fresh_gemini)
+        return dict(run_id=result['run_id'], output=str(workspace.store/'runs'/(result['run_id']+'.json')),
+                    coverage={m:r['coverage'] for m,r in result['methods'].items()})
+    if args.command == 'search':
+        return search(args)
     if args.command in ('analyze', 'validate-data'):
         emails = load_emails(args.input)
         if args.command == 'validate-data':
@@ -83,6 +112,9 @@ def execute(args):
         output = export_result(result)
         if analyzer.llm_engine is not None:
             output['run_metadata'] = analyzer.llm_engine.last_run
+        if args.insights:
+            output['insights'] = build_insights(result['emails'], result['findings'],
+                                                period=args.period, as_of=args.as_of or args.end_date)
         write_json(args.output, output)
         return dict(output=str(args.output), email_count=len(result['emails']), findings=len(result['findings']))
     emails, manifest = load_dataset(args.dataset)
@@ -99,7 +131,8 @@ def execute(args):
         splits = {entry['email_id']: entry['split'] for entry in manifest['entries']}
         model = train_model([e for e in emails if splits[e.email_id] == 'train'],
                             [e for e in emails if splits[e.email_id] == 'validation'],
-                            records, manifest=manifest, rules=args.rules)
+                            records, manifest=manifest, rules=args.rules,
+                            config=json.loads(args.training_config.read_text()) if args.training_config else None)
         import joblib
         buffer = io.BytesIO()
         joblib.dump(model, buffer)
@@ -140,6 +173,22 @@ def execute(args):
                       'customerpulse evaluate --dataset data/research --annotations data/annotations/annotations.json --model NEW_MODEL_DIR/model.joblib --output-dir NEW_RESULTS_DIR'],
         protocol='Validation-only selection; frozen test comparison. Reproduction must not be used for test-driven parameter selection.'))
     return dict(output_dir=str(out), email_count=result['email_count'])
+
+
+def search(args):
+    emails = load_emails(args.input)
+    aliases = (json.loads(args.products.read_text(encoding='utf-8')) if args.products
+               else load_rules()['products'])
+    index = BM25Index(emails, product_aliases=aliases)
+    if args.related:
+        if args.customers:
+            raise ValueError('--customers applies to --query searches')
+        hits = index.related(args.related, top_k=args.top_k)
+    elif args.customers:
+        hits = index.rank_customers(args.query, top_k=args.top_k)
+    else:
+        hits = index.search(args.query, top_k=args.top_k)
+    return dict(query=args.query, related_to=args.related, results=[asdict(h) for h in hits])
 
 
 def evaluate_llm(args, emails, manifest, records):
@@ -191,8 +240,9 @@ def evaluate_llm(args, emails, manifest, records):
 def main(argv=None):
     args = parser().parse_args(argv)
     try:
-        print(json.dumps(execute(args), ensure_ascii=False, indent=2))
-        return 0
+        result=execute(args)
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+        return 3 if args.command=='benchmark' and any(v<1 for v in result['coverage'].values()) else 0
     except (ModelError, ProviderError) as exc:
         print(f'Model error: {exc}', file=sys.stderr)
         return 3

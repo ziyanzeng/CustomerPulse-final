@@ -10,7 +10,7 @@ class ExtractionTests(unittest.TestCase):
     def test_multi_intent_and_exact_evidence(self):
         email = self.email('  We are interested in Atlas.\nWe plan to buy 20 Atlas seats next month. Please send a quote!')
         findings = analyze([email])
-        self.assertEqual({f.category for f in findings}, {'product_interest','purchase_plan','follow_up'})
+        self.assertEqual({f.category for f in findings}, {'product_interest','purchase_plan','quote_request'})
         for f in findings:
             self.assertEqual(email.body[f.start:f.end], f.evidence)
         purchase = next(f for f in findings if f.category == 'purchase_plan')
@@ -21,7 +21,7 @@ class ExtractionTests(unittest.TestCase):
                      'We are not planning to purchase Beacon.', 'Please do not call.',
                      'We no longer plan to purchase Atlas.']:
             with self.subTest(body=body):
-                self.assertEqual(analyze([self.email(body)]), [])
+                self.assertEqual({f.category for f in analyze([self.email(body)])}, {'regular'})
 
     def test_newline_without_punctuation(self):
         email = self.email('We are interested in Atlas\nPlease call next week')
@@ -41,7 +41,7 @@ class ExtractionTests(unittest.TestCase):
         predicted = {'1':{'product_interest'}, '2':set(), '3':{'product_interest'}}
         result = score(expected, predicted)
         self.assertEqual(result['per_category']['product_interest']['f1'], 0.5)
-        self.assertAlmostEqual(result['macro_f1'], 1/6)
+        self.assertAlmostEqual(result['macro_f1'], 1/16)
         self.assertEqual(len(result['errors']), 2)
 
     def test_metrics_reject_mismatched_ids(self):

@@ -1,85 +1,81 @@
 # CustomerPulse
 
-CustomerPulse reads English or Chinese emails and returns customer needs with exact source evidence. Use the installed CLI, embed the Python `Analyzer` in another system, or demonstrate the same engine in Streamlit.
+CustomerPulse accepts English or Chinese customer emails and returns eight intent categories with exact source evidence. Use the installable Python SDK or CLI in another system, or demonstrate the same engine in the two-page Streamlit workbench.
 
-Three interchangeable methods are included: configurable rules, a trained word/character TF-IDF classifier, and a LangGraph extraction workflow backed by Gemini or a Qwen-compatible endpoint. Findings retain email/customer IDs, dates, categories, original text and Unicode offsets. Product, quantity and timing fields come from explicit text.
+- **Run on existing dataset:** compare Rules, TF-IDF and Gemini against reference annotations; inspect errors; tune each method; retain reproducible experiment history.
+- **Live Run:** enter an unseen email and run all three methods with the saved configuration. Results show labels, evidence, explicit products, quantities and timing.
 
-## Install and run
+The categories are `product_interest`, `purchase_plan`, `follow_up`, `quote_request`, `order_placement`, `complaint`, `regular` and `junk`. Business intents may coexist; `regular` and `junk` are exclusive dispositions. Customer and email IDs pass through unchanged. There are no automatic updates to business systems.
 
-Python 3.12 is the verified environment. From the repository root:
+## Install and launch
+
+Python 3.12 is the tested environment; the package supports Python 3.11+.
 
 ```sh
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m pip install --no-deps -e .
-customerpulse analyze --input data/sample/emails.jsonl --output outputs/rules.json
-customerpulse analyze --input data/research/emails.jsonl --method tfidf \
-  --model artifacts/model/model.joblib --output outputs/classifier.json
 python tools/launch_demo.py
 ```
 
-Open http://127.0.0.1:8501. On macOS, `Start-CustomerPulse.command` starts an installed environment. The GUI supports four sample datasets, JSONL uploads, customer/date filters, method selection, product aliases, additional rule phrases, classifier thresholds, configuration import/export, evidence inspection and JSON downloads. Language-model calls require an explicit **Run** click.
+Open [the local workbench](http://127.0.0.1:8501). On macOS, `Start-CustomerPulse.command` also launches it after installation. To enable fresh Gemini requests, set `GEMINI_API_KEY` in the process environment before launch. The launcher also accepts an explicit `CUSTOMERPULSE_API_KEY_FILE` environment variable. Credentials are not included in the repository or exported settings.
 
-For a minimal rules-only installation, install the wheel without extras. Optional dependencies are `[ml]`, `[ui]`, `[llm]` and `[dev]`. The wheel works outside this checkout; demonstration data and `app.py` are repository assets.
+A minimal rules-only installation is `pip install .`. Optional extras are `[ml]`, `[llm]`, `[ui]` and `[dev]`. Install all runtime extras with `pip install '.[ml,llm,ui]'`.
 
-## Gemini and Qwen
+## Demonstrate the workflow
 
-Set `GEMINI_API_KEY` in your environment, then:
+1. Open **Run on existing dataset**. The bundled experiments are available immediately. Choose **Entire dataset** and **Run all three methods** to rerun all 600 emails. Saved matching Gemini responses may be reused; check **Make fresh Gemini API requests** to call the provider again.
+2. Compare precision, recall, micro/macro-F1, exact match and evidence agreement. Switch between English and Chinese, and inspect individual mistakes against the reference sentences.
+3. Open **Rules tuning** to edit intent/negation regular expressions and product aliases.
+4. Open **TF-IDF tuning** to change regularization or text features and retrain. Changing only thresholds reuses model scores. Inspect learned feature weights, or select category-specific thresholds on validation.
+5. Open **Gemini tuning** to edit classification instructions, model name, temperature or batch size.
+6. Use **Experiment history** to compare validation trials or apply the best recorded validation configuration for each method.
+7. Switch to **Live Run**, enter an email and press **Run**. All three methods use the saved settings. There is no accuracy score for unlabeled live input.
+
+## CLI
 
 ```sh
-customerpulse analyze --input data/sample/emails.jsonl --config config/gemini.json --output outputs/gemini.json
+customerpulse validate-data --input data/research/emails.jsonl
+customerpulse validate-annotations --dataset data/research \
+  --annotations data/annotations/annotations.json --require-complete
+customerpulse analyze --input data/research/emails.jsonl \
+  --rules config/tuned_rules.json --output outputs/rules.json
+customerpulse analyze --input data/research/emails.jsonl \
+  --config config/selected-analysis.json --model artifacts/model/model.joblib \
+  --output outputs/classifier.json
+customerpulse analyze --input data/research/emails.jsonl \
+  --config config/gemini.json --output outputs/gemini.json
+customerpulse benchmark --workspace . --split validation
+customerpulse benchmark --workspace . --split all --fresh-gemini
 ```
 
-For the demo launcher, `CUSTOMERPULSE_API_KEY_FILE` can point to your own credential file instead. Credentials are never stored in configuration exports or release artifacts. Gemini sends the selected email text to Google's API. Rules and TF-IDF remain local.
+Use a new output path for each CLI export. Benchmark runs automatically receive unique IDs. To reproduce local classifier selection, run `python tools/tune_classifier.py`; it uses training and validation only and saves each trial. See [evaluation and reproduction](docs/evaluation.md) for the frozen comparison.
 
-`config/qwen.example.json` selects an OpenAI-compatible endpoint and model name. Point it to your own Qwen server, then pass it with `--config`. The adapter has automated contract tests; a live Qwen deployment is not included or claimed as verified.
-
-## Python integration
+## SDK
 
 ```python
 from customerpulse import Analyzer, AnalysisConfig, Email, export_result
 
-engine = Analyzer(AnalysisConfig(product_aliases={"InventoryPro": ["InventoryPro", "库存通"]}))
+engine = Analyzer(AnalysisConfig(method="rules"))
 result = engine.analyze([
-    Email("EIS-mail-42", "CIM-customer-7", "2026-12-05", "Order planning",
-          "我们计划下个月购买12套库存通。请发送报价。")
+    Email("EIS-104", "CUSTOMER-42", "2026-12-10", "Pricing",
+          "我们对Atlas感兴趣。请提供20套Atlas的报价。")
 ])
-records = export_result(result)
+structured_output = export_result(result)
 ```
 
-The package performs no writes to EIS/CIM. The caller maps fields, chooses a method and decides how to store results. See the [Technical Handbook](docs/technical-handbook.md) for contracts, configuration, failure handling and an integration example.
+Every finding identifies its source email/customer and stores `body[start:end] == evidence`. Offsets count Unicode code points; `end` is exclusive. SDK use does not require Streamlit or a repository working directory. [API, data contracts and integration examples](docs/reference.md).
 
-## Data, annotation and reproduction
+## Data and scope
 
-- `data/sample`: original 30-email demonstration set.
-- `data/research`: 300 synthetic emails, 150 English / 150 Chinese; fixed 180/60/60 split by customer/scenario group.
-- `data/annotations/annotations.json`: completed reference labels and sentence evidence, exported from the offline tool.
-- `data/legacy/english-v1`: preserved earlier English corpus.
-- `data/external`: separately sampled Kaggle synthetic prose and Enron-derived intent excerpts, with provenance and licenses.
-- `tools/annotator.html`: standalone English annotation UI; no installation or network needed. [Annotation guide](docs/annotation-guide.md).
+One active corpus contains **600 synthetic emails: 300 English and 300 Chinese**, grouped by customer/scenario into **360 train / 180 validation / 60 test**. The original 300 messages are preserved verbatim; 300 additional messages cover the expanded taxonomy. Their original-only split is 180/90/30. Translations and scenario groups do not cross splits.
 
-```sh
-customerpulse validate-data --input data/research/emails.jsonl
-customerpulse validate-annotations --dataset data/research --annotations data/annotations/annotations.json --require-complete
-customerpulse train --dataset data/research --annotations data/annotations/annotations.json --output-dir outputs/new-model
-customerpulse evaluate --dataset data/research --annotations data/annotations/annotations.json \
-  --model outputs/new-model/model.joblib --output-dir outputs/new-evaluation
-customerpulse evaluate --dataset data/research --annotations data/annotations/annotations.json \
-  --config config/gemini.json --output-dir outputs/new-gemini-evaluation
-```
+References use a single annotation set. The added scenario references were assigned alongside their source sentences; there is no independent adjudication. The original corpus was examined in earlier development, and the expanded examples are templated. This is a controlled development benchmark, not a claim of real enterprise email performance. The earlier three-category metrics are not comparable to this release.
 
-Existing outputs are protected. Reference annotations are never passed to inference. Parameters were selected on training/validation data before test evaluation; do not tune against the released test errors.
+`tools/annotator.html` is a standalone offline editor containing the full corpus with blank labels. It supports exact evidence selection, browser autosave and validated JSON import/export. Historical 30-message mechanics fixtures remain only under `tests/fixtures`; other datasets are absent from the active product.
 
-| Frozen 60-email synthetic test | Macro-F1 | Micro-F1 |
-|---|---:|---:|
-| Rules | 0.812 | 0.812 |
-| TF-IDF | 0.974 | 0.975 |
-| Gemini 3.5 Flash Lite | 0.951 | 0.951 |
-
-These are results on a small, templated synthetic corpus with one reference annotation set and no independent adjudication. They do not establish production accuracy. External transfer diagnostics and evidence agreement are reported separately in the [handbook](docs/technical-handbook.md). The package is an integration foundation; actual EIS/CIM mapping and acceptance on business mail remain necessary.
-
-## Verification and packaging
+## Verification and technical handbook
 
 ```sh
 python -m unittest discover -s tests -v
@@ -88,4 +84,8 @@ npm test
 python -m build
 ```
 
-See [verification](docs/verification.md) for observed checks and browser limitations. Release artifacts include the trained model, metadata, metrics, errors, evidence review, configurations and run manifests. Load only trusted `joblib` files: that format uses executable pickle serialization.
+- [Implementation and architecture](docs/implementation.md)
+- [SDK / CLI / annotation contracts](docs/reference.md)
+- [Evaluation, limitations and reproduction](docs/evaluation.md)
+
+The SDK retains customer summaries, BM25 email/customer retrieval and trend utilities. The demonstration focuses on the two requested analysis workflows. EIS/CIM field mapping, authorization, storage policies and acceptance against real records remain integration work. No HTTP service is included.

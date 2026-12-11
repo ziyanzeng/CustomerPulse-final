@@ -17,7 +17,7 @@ def load_rules(source=None):
         rules = json.loads(Path(source).read_text(encoding='utf-8'))
     from .schemas import CATEGORIES
     if not isinstance(rules, dict) or set(rules.get('categories', {})) != set(CATEGORIES) or not isinstance(rules.get('products'), dict):
-        raise ValueError('Rules must define products and all three categories')
+        raise ValueError('Rules must define products and all task categories')
     for product, aliases in rules['products'].items():
         if not isinstance(product, str) or not product or not isinstance(aliases, list) or not aliases or any(not isinstance(a, str) or not a for a in aliases):
             raise ValueError('Each product must have a nonempty list of string aliases')
@@ -48,8 +48,8 @@ def make_finding(email, category, evidence, start, end, rules=None):
     quantity = re.search(r"(?<!\d)(\d+)\s*(?:个\s*)?(?:(?:" + product_words + r")\s*)?(units?\b|licenses?\b|seats?\b|个席位|个许可|份许可|套|台|席位|许可证)", evidence, re.I)
     timing = re.search(r"\b(?:next (?:week|month|quarter)|this (?:week|month|quarter)|Q[1-4](?: \d{4})?)\b|\d{4}-\d{2}-\d{2}|(?:下|本|这)(?:周|个月|月|季度)|明年(?:第?[一二三四1-4]季度)?|\d{4}年(?:第?[一二三四1-4]季度)?|周[一二三四五六日天](?:前)?", evidence, re.I)
     return Finding(email.email_id, email.customer_id, email.date, category, evidence, start, end, products,
-                   f"{quantity.group(1)} {quantity.group(2)}" if quantity and category == "purchase_plan" else None,
-                   timing.group() if timing and category in ("purchase_plan", "follow_up") else None)
+                   f"{quantity.group(1)} {quantity.group(2)}" if quantity and category in ("purchase_plan", "order_placement", "quote_request") else None,
+                   timing.group() if timing and category in ("purchase_plan", "follow_up", "order_placement", "quote_request") else None)
 
 
 def analyze(emails, rules=None, *, method='rules', model=None):
@@ -72,4 +72,22 @@ def analyze(emails, rules=None, *, method='rules', model=None):
                 if any(re.search(p, evidence, re.I) for p in spec["negations"]):
                     continue
                 findings.append(make_finding(email, category, evidence, start, end, rules))
-    return findings
+    return normalize_findings(emails, findings, rules, regular_fallback=True)
+
+
+def normalize_findings(emails, findings, rules=None, *, regular_fallback=False):
+    """Enforce mutually exclusive message dispositions without changing quoted text."""
+    result=[]
+    for email in emails:
+        mine=[f for f in findings if f.email_id == email.email_id]
+        junk=[f for f in mine if f.category == 'junk']
+        business=[f for f in mine if f.category not in ('regular','junk')]
+        regular=[f for f in mine if f.category == 'regular']
+        chosen=junk or business or regular
+        if not chosen and regular_fallback:
+            spans=list(sentences(email.body))
+            if spans:
+                text,start,end=max(spans,key=lambda s:len(s[0]))
+                chosen=[make_finding(email,'regular',text,start,end,rules)]
+        result.extend(chosen)
+    return result

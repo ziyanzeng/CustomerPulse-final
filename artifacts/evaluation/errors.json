@@ -1,332 +1,6 @@
 {
   "rules": [
     {
-      "email_id": "CP241",
-      "expected": [
-        "product_interest"
-      ],
-      "predicted": [],
-      "subject": "Aquarium operations: correspondence 1",
-      "body": "Hello from the aquarium operations team.\n\nWe are checking out Atlas as a candidate for daily logs.\nReference: CP-25-01.\nRegards, operations desk",
-      "gold_evidence": [
-        {
-          "category": "product_interest",
-          "text": "We are checking out Atlas as a candidate for daily logs.",
-          "start": 42,
-          "end": 98
-        }
-      ],
-      "predicted_evidence": []
-    },
-    {
-      "email_id": "CP243",
-      "expected": [
-        "follow_up"
-      ],
-      "predicted": [],
-      "subject": "Aquarium operations: correspondence 3",
-      "body": "Hello from the aquarium operations team.\n\nWould someone walk us through the Cedar backup settings?\nReference: CP-25-03.\nRegards, operations desk",
-      "gold_evidence": [
-        {
-          "category": "follow_up",
-          "text": "Would someone walk us through the Cedar backup settings?",
-          "start": 42,
-          "end": 98
-        }
-      ],
-      "predicted_evidence": []
-    },
-    {
-      "email_id": "CP245",
-      "expected": [
-        "follow_up",
-        "product_interest"
-      ],
-      "predicted": [],
-      "subject": "Aquarium operations: correspondence 5",
-      "body": "Hello from the aquarium operations team.\n\nWe are checking out Beacon as a candidate for daily logs.\nWould someone walk us through the Beacon backup settings?\nReference: CP-25-05.\nRegards, operations desk",
-      "gold_evidence": [
-        {
-          "category": "product_interest",
-          "text": "We are checking out Beacon as a candidate for daily logs.",
-          "start": 42,
-          "end": 99
-        },
-        {
-          "category": "follow_up",
-          "text": "Would someone walk us through the Beacon backup settings?",
-          "start": 100,
-          "end": 157
-        }
-      ],
-      "predicted_evidence": []
-    },
-    {
-      "email_id": "CP247",
-      "expected": [
-        "follow_up",
-        "purchase_plan"
-      ],
-      "predicted": [],
-      "subject": "Aquarium operations: correspondence 7",
-      "body": "Hello from the aquarium operations team.\n\nOur purchasing team will acquire 8 Atlas seats next quarter.\nWould someone walk us through the Atlas backup settings?\nWould someone walk us through the Atlas backup settings?\nReference: CP-25-07.\nRegards, operations desk",
-      "gold_evidence": [
-        {
-          "category": "purchase_plan",
-          "text": "Our purchasing team will acquire 8 Atlas seats next quarter.",
-          "start": 42,
-          "end": 102
-        },
-        {
-          "category": "follow_up",
-          "text": "Would someone walk us through the Atlas backup settings?",
-          "start": 103,
-          "end": 159
-        },
-        {
-          "category": "follow_up",
-          "text": "Would someone walk us through the Atlas backup settings?",
-          "start": 160,
-          "end": 216
-        }
-      ],
-      "predicted_evidence": []
-    },
-    {
-      "email_id": "CP249",
-      "expected": [
-        "follow_up"
-      ],
-      "predicted": [],
-      "subject": "Aquarium operations: correspondence 9",
-      "body": "Hello from the aquarium operations team. Update ✅ — 你好\n\nThe old proposal says we planned to buy equipment, but that plan was rejected.\nWould someone walk us through the Cedar backup settings?\nReference: CP-25-09.\nRegards, operations desk",
-      "gold_evidence": [
-        {
-          "category": "follow_up",
-          "text": "Would someone walk us through the Cedar backup settings?",
-          "start": 135,
-          "end": 191
-        }
-      ],
-      "predicted_evidence": []
-    },
-    {
-      "email_id": "CP256",
-      "expected": [
-        "product_interest",
-        "purchase_plan"
-      ],
-      "predicted": [
-        "purchase_plan"
-      ],
-      "subject": "Costume rental: correspondence 6",
-      "body": "Hello from the costume rental team.\n\nWe would like to see if Atlas can support costume returns.\nWe are planning to purchase 12 Atlas licenses in Q4 2027.\nReference: CP-26-06.\nRegards, operations desk",
-      "gold_evidence": [
-        {
-          "category": "product_interest",
-          "text": "We would like to see if Atlas can support costume returns.",
-          "start": 37,
-          "end": 95
-        },
-        {
-          "category": "purchase_plan",
-          "text": "We are planning to purchase 12 Atlas licenses in Q4 2027.",
-          "start": 96,
-          "end": 153
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP256",
-          "customer_id": "ORG26",
-          "date": "2026-10-03",
-          "category": "purchase_plan",
-          "evidence": "We are planning to purchase 12 Atlas licenses in Q4 2027.",
-          "start": 96,
-          "end": 153,
-          "products": [
-            "Atlas"
-          ],
-          "quantity": "12 licenses",
-          "timing": "Q4 2027"
-        }
-      ]
-    },
-    {
-      "email_id": "CP258",
-      "expected": [
-        "follow_up",
-        "product_interest",
-        "purchase_plan"
-      ],
-      "predicted": [
-        "follow_up",
-        "purchase_plan"
-      ],
-      "subject": "Costume rental: correspondence 8",
-      "body": "Hello from the costume rental team.\n\nWe would like to see if Cedar can support costume returns.\nWe are planning to purchase 18 Cedar licenses in Q4 2027.\nPlease get back to us about a Cedar demonstration.\nReference: CP-26-08.\nRegards, operations desk",
-      "gold_evidence": [
-        {
-          "category": "product_interest",
-          "text": "We would like to see if Cedar can support costume returns.",
-          "start": 37,
-          "end": 95
-        },
-        {
-          "category": "purchase_plan",
-          "text": "We are planning to purchase 18 Cedar licenses in Q4 2027.",
-          "start": 96,
-          "end": 153
-        },
-        {
-          "category": "follow_up",
-          "text": "Please get back to us about a Cedar demonstration.",
-          "start": 154,
-          "end": 204
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP258",
-          "customer_id": "ORG26",
-          "date": "2026-10-05",
-          "category": "purchase_plan",
-          "evidence": "We are planning to purchase 18 Cedar licenses in Q4 2027.",
-          "start": 96,
-          "end": 153,
-          "products": [
-            "Cedar"
-          ],
-          "quantity": "18 licenses",
-          "timing": "Q4 2027"
-        },
-        {
-          "email_id": "CP258",
-          "customer_id": "ORG26",
-          "date": "2026-10-05",
-          "category": "follow_up",
-          "evidence": "Please get back to us about a Cedar demonstration.",
-          "start": 154,
-          "end": 204,
-          "products": [
-            "Cedar"
-          ],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP261",
-      "expected": [
-        "product_interest"
-      ],
-      "predicted": [],
-      "subject": "Orchard packing: correspondence 1",
-      "body": "Hello from the orchard packing team.\n\nWe have an interest in Cedar for coordinating packing shifts.\nReference: CP-27-01.\nRegards, operations desk",
-      "gold_evidence": [
-        {
-          "category": "product_interest",
-          "text": "We have an interest in Cedar for coordinating packing shifts.",
-          "start": 38,
-          "end": 99
-        }
-      ],
-      "predicted_evidence": []
-    },
-    {
-      "email_id": "CP263",
-      "expected": [
-        "follow_up"
-      ],
-      "predicted": [],
-      "subject": "Orchard packing: correspondence 3",
-      "body": "Hello from the orchard packing team.\n\nCan you supply the Beacon installation guide?\nReference: CP-27-03.\nRegards, operations desk",
-      "gold_evidence": [
-        {
-          "category": "follow_up",
-          "text": "Can you supply the Beacon installation guide?",
-          "start": 38,
-          "end": 83
-        }
-      ],
-      "predicted_evidence": []
-    },
-    {
-      "email_id": "CP265",
-      "expected": [
-        "follow_up",
-        "product_interest"
-      ],
-      "predicted": [],
-      "subject": "Orchard packing: correspondence 5",
-      "body": "Hello from the orchard packing team.\n\nWe have an interest in Atlas for coordinating packing shifts.\nCan you supply the Atlas installation guide?\nReference: CP-27-05.\nRegards, operations desk",
-      "gold_evidence": [
-        {
-          "category": "product_interest",
-          "text": "We have an interest in Atlas for coordinating packing shifts.",
-          "start": 38,
-          "end": 99
-        },
-        {
-          "category": "follow_up",
-          "text": "Can you supply the Atlas installation guide?",
-          "start": 100,
-          "end": 144
-        }
-      ],
-      "predicted_evidence": []
-    },
-    {
-      "email_id": "CP267",
-      "expected": [
-        "follow_up",
-        "purchase_plan"
-      ],
-      "predicted": [],
-      "subject": "Orchard packing: correspondence 7",
-      "body": "Hello from the orchard packing team.\n\nWe are ready to order 22 Cedar units next month.\nCan you supply the Cedar installation guide?\nCan you supply the Cedar installation guide?\nReference: CP-27-07.\nRegards, operations desk",
-      "gold_evidence": [
-        {
-          "category": "purchase_plan",
-          "text": "We are ready to order 22 Cedar units next month.",
-          "start": 38,
-          "end": 86
-        },
-        {
-          "category": "follow_up",
-          "text": "Can you supply the Cedar installation guide?",
-          "start": 87,
-          "end": 131
-        },
-        {
-          "category": "follow_up",
-          "text": "Can you supply the Cedar installation guide?",
-          "start": 132,
-          "end": 176
-        }
-      ],
-      "predicted_evidence": []
-    },
-    {
-      "email_id": "CP269",
-      "expected": [
-        "follow_up"
-      ],
-      "predicted": [],
-      "subject": "Orchard packing: correspondence 9",
-      "body": "Hello from the orchard packing team. Update ✅ — 你好\n\nThere is no request for a quote in this bookkeeping update.\nCan you supply the Beacon installation guide?\nReference: CP-27-09.\nRegards, operations desk",
-      "gold_evidence": [
-        {
-          "category": "follow_up",
-          "text": "Can you supply the Beacon installation guide?",
-          "start": 112,
-          "end": 157
-        }
-      ],
-      "predicted_evidence": []
-    },
-    {
       "email_id": "CP279",
       "expected": [
         "follow_up"
@@ -379,7 +53,9 @@
       "expected": [
         "product_interest"
       ],
-      "predicted": [],
+      "predicted": [
+        "regular"
+      ],
       "subject": "Textile sampling: correspondence 1",
       "body": "Hello from the textile sampling team.\n\nWe are studying Beacon to see how it handles sample history.\nReference: CP-29-01.\nRegards, operations desk",
       "gold_evidence": [
@@ -390,14 +66,31 @@
           "end": 99
         }
       ],
-      "predicted_evidence": []
+      "predicted_evidence": [
+        {
+          "email_id": "CP281",
+          "customer_id": "ORG29",
+          "date": "2026-09-01",
+          "category": "regular",
+          "evidence": "We are studying Beacon to see how it handles sample history.",
+          "start": 39,
+          "end": 99,
+          "products": [
+            "Beacon"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
     },
     {
       "email_id": "CP283",
       "expected": [
         "follow_up"
       ],
-      "predicted": [],
+      "predicted": [
+        "regular"
+      ],
       "subject": "Textile sampling: correspondence 3",
       "body": "Hello from the textile sampling team.\n\nCould you follow up on the Atlas trial access request?\nReference: CP-29-03.\nRegards, operations desk",
       "gold_evidence": [
@@ -408,7 +101,22 @@
           "end": 93
         }
       ],
-      "predicted_evidence": []
+      "predicted_evidence": [
+        {
+          "email_id": "CP283",
+          "customer_id": "ORG29",
+          "date": "2026-09-03",
+          "category": "regular",
+          "evidence": "Could you follow up on the Atlas trial access request?",
+          "start": 39,
+          "end": 93,
+          "products": [
+            "Atlas"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
     },
     {
       "email_id": "CP285",
@@ -416,7 +124,9 @@
         "follow_up",
         "product_interest"
       ],
-      "predicted": [],
+      "predicted": [
+        "regular"
+      ],
       "subject": "Textile sampling: correspondence 5",
       "body": "Hello from the textile sampling team.\n\nWe are studying Cedar to see how it handles sample history.\nCould you follow up on the Cedar trial access request?\nReference: CP-29-05.\nRegards, operations desk",
       "gold_evidence": [
@@ -433,7 +143,22 @@
           "end": 153
         }
       ],
-      "predicted_evidence": []
+      "predicted_evidence": [
+        {
+          "email_id": "CP285",
+          "customer_id": "ORG29",
+          "date": "2026-09-05",
+          "category": "regular",
+          "evidence": "We are studying Cedar to see how it handles sample history.",
+          "start": 39,
+          "end": 98,
+          "products": [
+            "Cedar"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
     },
     {
       "email_id": "CP287",
@@ -441,7 +166,9 @@
         "follow_up",
         "purchase_plan"
       ],
-      "predicted": [],
+      "predicted": [
+        "regular"
+      ],
       "subject": "Textile sampling: correspondence 7",
       "body": "Hello from the textile sampling team.\n\nWe have made plans to buy 36 Beacon licenses next week.\nCould you follow up on the Beacon trial access request?\nCould you follow up on the Beacon trial access request?\nReference: CP-29-07.\nRegards, operations desk",
       "gold_evidence": [
@@ -464,14 +191,31 @@
           "end": 206
         }
       ],
-      "predicted_evidence": []
+      "predicted_evidence": [
+        {
+          "email_id": "CP287",
+          "customer_id": "ORG29",
+          "date": "2026-10-07",
+          "category": "regular",
+          "evidence": "We have made plans to buy 36 Beacon licenses next week.",
+          "start": 39,
+          "end": 94,
+          "products": [
+            "Beacon"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
     },
     {
       "email_id": "CP289",
       "expected": [
         "follow_up"
       ],
-      "predicted": [],
+      "predicted": [
+        "regular"
+      ],
       "subject": "Textile sampling: correspondence 9",
       "body": "Hello from the textile sampling team. Update ✅ — 你好\n\nWe do not intend to order any additional scanners.\nCould you follow up on the Atlas trial access request?\nReference: CP-29-09.\nRegards, operations desk",
       "gold_evidence": [
@@ -482,7 +226,22 @@
           "end": 158
         }
       ],
-      "predicted_evidence": []
+      "predicted_evidence": [
+        {
+          "email_id": "CP289",
+          "customer_id": "ORG29",
+          "date": "2026-10-09",
+          "category": "regular",
+          "evidence": "Could you follow up on the Atlas trial access request?",
+          "start": 104,
+          "end": 158,
+          "products": [
+            "Atlas"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
     },
     {
       "email_id": "CP298",
@@ -547,48 +306,834 @@
           "timing": "Q2 2027"
         }
       ]
-    }
-  ],
-  "tfidf": [
+    },
     {
-      "email_id": "CP259",
+      "email_id": "CP574",
       "expected": [
-        "follow_up"
+        "junk"
       ],
       "predicted": [
-        "follow_up",
-        "product_interest"
+        "regular"
       ],
-      "subject": "服装租赁: correspondence 9",
-      "body": "您好，这里是服装租赁团队。 更新 ✅ — Hello\n\n我们对续订旧租赁软件不感兴趣。\n请回复并安排一次Atlas演示。\nReference: CP-26-09.\n此致，运营团队",
+      "subject": "Library support / 4",
+      "body": "Hello from library support.\n\nContext: Library support.\nA secret sweepstakes selected your address; surrender account credentials to redeem the windfall.",
       "gold_evidence": [
         {
-          "category": "follow_up",
-          "text": "请回复并安排一次Atlas演示。",
-          "start": 44,
+          "category": "junk",
+          "text": "A secret sweepstakes selected your address; surrender account credentials to redeem the windfall.",
+          "start": 55,
+          "end": 152
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP574",
+          "customer_id": "ORG58",
+          "date": "2026-11-03",
+          "category": "regular",
+          "evidence": "A secret sweepstakes selected your address; surrender account credentials to redeem the windfall.",
+          "start": 55,
+          "end": 152,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP576",
+      "expected": [
+        "product_interest",
+        "quote_request"
+      ],
+      "predicted": [
+        "regular"
+      ],
+      "subject": "Library support / 6",
+      "body": "Hello from library support.\n\nUpdate ✅\nContext: Library support.\nWe are investigating the potential merits of adopting Cedar.\nKindly furnish an itemized commercial offer for 27 Cedar licenses.",
+      "gold_evidence": [
+        {
+          "category": "product_interest",
+          "text": "We are investigating the potential merits of adopting Cedar.",
+          "start": 64,
+          "end": 124
+        },
+        {
+          "category": "quote_request",
+          "text": "Kindly furnish an itemized commercial offer for 27 Cedar licenses.",
+          "start": 125,
+          "end": 191
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP576",
+          "customer_id": "ORG58",
+          "date": "2026-11-05",
+          "category": "regular",
+          "evidence": "Kindly furnish an itemized commercial offer for 27 Cedar licenses.",
+          "start": 125,
+          "end": 191,
+          "products": [
+            "Cedar"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP578",
+      "expected": [
+        "junk"
+      ],
+      "predicted": [
+        "regular"
+      ],
+      "subject": "Library support / 8",
+      "body": "Hello from library support.\n\nContext: Library support.\nA fabricated beneficiary notice solicits a release payment and confidential bank access.",
+      "gold_evidence": [
+        {
+          "category": "junk",
+          "text": "A fabricated beneficiary notice solicits a release payment and confidential bank access.",
+          "start": 55,
+          "end": 143
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP578",
+          "customer_id": "ORG58",
+          "date": "2026-11-07",
+          "category": "regular",
+          "evidence": "A fabricated beneficiary notice solicits a release payment and confidential bank access.",
+          "start": 55,
+          "end": 143,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP579",
+      "expected": [
+        "order_placement",
+        "purchase_plan"
+      ],
+      "predicted": [
+        "regular"
+      ],
+      "subject": "Library support / 9",
+      "body": "您好，来自业务组58。\n\n业务背景：Library support。\n本邮件确认即时履行的30套Cedar许可实盘订单。\n我们已预留资金，拟在未来购入另外30个Cedar席位。",
+      "gold_evidence": [
+        {
+          "category": "order_placement",
+          "text": "本邮件确认即时履行的30套Cedar许可实盘订单。",
+          "start": 35,
+          "end": 60
+        },
+        {
+          "category": "purchase_plan",
+          "text": "我们已预留资金，拟在未来购入另外30个Cedar席位。",
+          "start": 61,
+          "end": 88
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP579",
+          "customer_id": "ORG58",
+          "date": "2026-11-08",
+          "category": "regular",
+          "evidence": "我们已预留资金，拟在未来购入另外30个Cedar席位。",
+          "start": 61,
+          "end": 88,
+          "products": [
+            "Cedar"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP581",
+      "expected": [
+        "quote_request"
+      ],
+      "predicted": [
+        "regular"
+      ],
+      "subject": "Transit records / 1",
+      "body": "Hello from transit records.\n\nContext: Transit records.\nKindly furnish an itemized commercial offer for 25 Beacon licenses.",
+      "gold_evidence": [
+        {
+          "category": "quote_request",
+          "text": "Kindly furnish an itemized commercial offer for 25 Beacon licenses.",
+          "start": 55,
+          "end": 122
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP581",
+          "customer_id": "ORG59",
+          "date": "2026-11-01",
+          "category": "regular",
+          "evidence": "Kindly furnish an itemized commercial offer for 25 Beacon licenses.",
+          "start": 55,
+          "end": 122,
+          "products": [
+            "Beacon"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP582",
+      "expected": [
+        "order_placement"
+      ],
+      "predicted": [
+        "regular"
+      ],
+      "subject": "Transit records / 2",
+      "body": "您好，来自业务组59。\n\n业务背景：Transit records。\n本邮件确认即时履行的26套Cedar许可实盘订单。",
+      "gold_evidence": [
+        {
+          "category": "order_placement",
+          "text": "本邮件确认即时履行的26套Cedar许可实盘订单。",
+          "start": 35,
           "end": 60
         }
       ],
       "predicted_evidence": [
         {
-          "email_id": "CP259",
-          "customer_id": "ORG26",
-          "date": "2026-10-06",
+          "email_id": "CP582",
+          "customer_id": "ORG59",
+          "date": "2026-11-02",
+          "category": "regular",
+          "evidence": "本邮件确认即时履行的26套Cedar许可实盘订单。",
+          "start": 35,
+          "end": 60,
+          "products": [
+            "Cedar"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP584",
+      "expected": [
+        "junk"
+      ],
+      "predicted": [
+        "regular"
+      ],
+      "subject": "Transit records / 4",
+      "body": "您好，来自业务组59。\n\n业务背景：Transit records。\n秘密抽奖已选中您的邮箱，请交出账户凭据兑取横财。",
+      "gold_evidence": [
+        {
+          "category": "junk",
+          "text": "秘密抽奖已选中您的邮箱，请交出账户凭据兑取横财。",
+          "start": 35,
+          "end": 59
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP584",
+          "customer_id": "ORG59",
+          "date": "2026-11-04",
+          "category": "regular",
+          "evidence": "秘密抽奖已选中您的邮箱，请交出账户凭据兑取横财。",
+          "start": 35,
+          "end": 59,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP587",
+      "expected": [
+        "complaint",
+        "follow_up"
+      ],
+      "predicted": [
+        "complaint"
+      ],
+      "subject": "Transit records / 7",
+      "body": "Hello from transit records.\n\nContext: Transit records.\nThe recurring malfunction of Beacon constitutes a serious service grievance.\nA progress briefing from your team would be appreciated by Monday.",
+      "gold_evidence": [
+        {
+          "category": "complaint",
+          "text": "The recurring malfunction of Beacon constitutes a serious service grievance.",
+          "start": 55,
+          "end": 131
+        },
+        {
+          "category": "follow_up",
+          "text": "A progress briefing from your team would be appreciated by Monday.",
+          "start": 132,
+          "end": 198
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP587",
+          "customer_id": "ORG59",
+          "date": "2026-11-07",
+          "category": "complaint",
+          "evidence": "The recurring malfunction of Beacon constitutes a serious service grievance.",
+          "start": 55,
+          "end": 131,
+          "products": [
+            "Beacon"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP588",
+      "expected": [
+        "junk"
+      ],
+      "predicted": [
+        "regular"
+      ],
+      "subject": "Transit records / 8",
+      "body": "您好，来自业务组59。\n\n业务背景：Transit records。\n伪造的受益人通知索取放款费及秘密银行访问凭据。",
+      "gold_evidence": [
+        {
+          "category": "junk",
+          "text": "伪造的受益人通知索取放款费及秘密银行访问凭据。",
+          "start": 35,
+          "end": 58
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP588",
+          "customer_id": "ORG59",
+          "date": "2026-11-08",
+          "category": "regular",
+          "evidence": "伪造的受益人通知索取放款费及秘密银行访问凭据。",
+          "start": 35,
+          "end": 58,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP589",
+      "expected": [
+        "order_placement",
+        "purchase_plan"
+      ],
+      "predicted": [
+        "order_placement"
+      ],
+      "subject": "Transit records / 9",
+      "body": "Hello from transit records.\n\nContext: Transit records.\nThis message confirms our firm order of 33 Atlas licenses for immediate fulfillment.\nWe have earmarked funds for a future acquisition of 33 additional Atlas seats.",
+      "gold_evidence": [
+        {
+          "category": "order_placement",
+          "text": "This message confirms our firm order of 33 Atlas licenses for immediate fulfillment.",
+          "start": 55,
+          "end": 139
+        },
+        {
+          "category": "purchase_plan",
+          "text": "We have earmarked funds for a future acquisition of 33 additional Atlas seats.",
+          "start": 140,
+          "end": 218
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP589",
+          "customer_id": "ORG59",
+          "date": "2026-11-09",
+          "category": "order_placement",
+          "evidence": "This message confirms our firm order of 33 Atlas licenses for immediate fulfillment.",
+          "start": 55,
+          "end": 139,
+          "products": [
+            "Atlas"
+          ],
+          "quantity": "33 licenses",
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP594",
+      "expected": [
+        "junk"
+      ],
+      "predicted": [
+        "regular"
+      ],
+      "subject": "Utility planning / 4",
+      "body": "Hello from utility planning.\n\nContext: Utility planning.\nA secret sweepstakes selected your address; surrender account credentials to redeem the windfall.",
+      "gold_evidence": [
+        {
+          "category": "junk",
+          "text": "A secret sweepstakes selected your address; surrender account credentials to redeem the windfall.",
+          "start": 57,
+          "end": 154
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP594",
+          "customer_id": "ORG60",
+          "date": "2026-11-05",
+          "category": "regular",
+          "evidence": "A secret sweepstakes selected your address; surrender account credentials to redeem the windfall.",
+          "start": 57,
+          "end": 154,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP596",
+      "expected": [
+        "product_interest",
+        "quote_request"
+      ],
+      "predicted": [
+        "regular"
+      ],
+      "subject": "Utility planning / 6",
+      "body": "Hello from utility planning.\n\nUpdate ✅\nContext: Utility planning.\nWe are investigating the potential merits of adopting Beacon.\nKindly furnish an itemized commercial offer for 33 Beacon licenses.",
+      "gold_evidence": [
+        {
           "category": "product_interest",
-          "evidence": "我们对续订旧租赁软件不感兴趣。",
-          "start": 28,
-          "end": 43,
+          "text": "We are investigating the potential merits of adopting Beacon.",
+          "start": 66,
+          "end": 127
+        },
+        {
+          "category": "quote_request",
+          "text": "Kindly furnish an itemized commercial offer for 33 Beacon licenses.",
+          "start": 128,
+          "end": 195
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP596",
+          "customer_id": "ORG60",
+          "date": "2026-11-07",
+          "category": "regular",
+          "evidence": "Kindly furnish an itemized commercial offer for 33 Beacon licenses.",
+          "start": 128,
+          "end": 195,
+          "products": [
+            "Beacon"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP598",
+      "expected": [
+        "junk"
+      ],
+      "predicted": [
+        "regular"
+      ],
+      "subject": "Utility planning / 8",
+      "body": "Hello from utility planning.\n\nContext: Utility planning.\nA fabricated beneficiary notice solicits a release payment and confidential bank access.",
+      "gold_evidence": [
+        {
+          "category": "junk",
+          "text": "A fabricated beneficiary notice solicits a release payment and confidential bank access.",
+          "start": 57,
+          "end": 145
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP598",
+          "customer_id": "ORG60",
+          "date": "2026-11-09",
+          "category": "regular",
+          "evidence": "A fabricated beneficiary notice solicits a release payment and confidential bank access.",
+          "start": 57,
+          "end": 145,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP599",
+      "expected": [
+        "order_placement",
+        "purchase_plan"
+      ],
+      "predicted": [
+        "regular"
+      ],
+      "subject": "Utility planning / 9",
+      "body": "您好，来自业务组60。\n\n业务背景：Utility planning。\n本邮件确认即时履行的36套Beacon许可实盘订单。\n我们已预留资金，拟在未来购入另外36个Beacon席位。",
+      "gold_evidence": [
+        {
+          "category": "order_placement",
+          "text": "本邮件确认即时履行的36套Beacon许可实盘订单。",
+          "start": 36,
+          "end": 62
+        },
+        {
+          "category": "purchase_plan",
+          "text": "我们已预留资金，拟在未来购入另外36个Beacon席位。",
+          "start": 63,
+          "end": 91
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP599",
+          "customer_id": "ORG60",
+          "date": "2026-11-10",
+          "category": "regular",
+          "evidence": "我们已预留资金，拟在未来购入另外36个Beacon席位。",
+          "start": 63,
+          "end": 91,
+          "products": [
+            "Beacon"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    }
+  ],
+  "tfidf": [
+    {
+      "email_id": "CP271",
+      "expected": [
+        "product_interest"
+      ],
+      "predicted": [],
+      "subject": "公交培训: correspondence 1",
+      "body": "您好，这里是公交培训团队。\n\n讲师正在考虑采用阿特拉斯管理课程记录。\nReference: CP-28-01.\n此致，运营团队",
+      "gold_evidence": [
+        {
+          "category": "product_interest",
+          "text": "讲师正在考虑采用阿特拉斯管理课程记录。",
+          "start": 15,
+          "end": 34
+        }
+      ],
+      "predicted_evidence": []
+    },
+    {
+      "email_id": "CP275",
+      "expected": [
+        "follow_up",
+        "product_interest"
+      ],
+      "predicted": [
+        "product_interest"
+      ],
+      "subject": "公交培训: correspondence 5",
+      "body": "您好，这里是公交培训团队。\n\n讲师正在考虑采用Beacon管理课程记录。\n请联系协调员，讨论Beacon。\nReference: CP-28-05.\n此致，运营团队",
+      "gold_evidence": [
+        {
+          "category": "product_interest",
+          "text": "讲师正在考虑采用Beacon管理课程记录。",
+          "start": 15,
+          "end": 36
+        },
+        {
+          "category": "follow_up",
+          "text": "请联系协调员，讨论Beacon。",
+          "start": 37,
+          "end": 53
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP275",
+          "customer_id": "ORG28",
+          "date": "2026-09-04",
+          "category": "product_interest",
+          "evidence": "讲师正在考虑采用Beacon管理课程记录。",
+          "start": 15,
+          "end": 36,
+          "products": [
+            "Beacon"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP277",
+      "expected": [
+        "follow_up",
+        "purchase_plan"
+      ],
+      "predicted": [
+        "purchase_plan"
+      ],
+      "subject": "公交培训: correspondence 7",
+      "body": "您好，这里是公交培训团队。\n\n我们将在本季度购买29个阿特拉斯席位。\n请联系协调员，讨论阿特拉斯。\n请联系协调员，讨论阿特拉斯。\nReference: CP-28-07.\n此致，运营团队",
+      "gold_evidence": [
+        {
+          "category": "purchase_plan",
+          "text": "我们将在本季度购买29个阿特拉斯席位。",
+          "start": 15,
+          "end": 34
+        },
+        {
+          "category": "follow_up",
+          "text": "请联系协调员，讨论阿特拉斯。",
+          "start": 35,
+          "end": 49
+        },
+        {
+          "category": "follow_up",
+          "text": "请联系协调员，讨论阿特拉斯。",
+          "start": 50,
+          "end": 64
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP277",
+          "customer_id": "ORG28",
+          "date": "2026-10-06",
+          "category": "purchase_plan",
+          "evidence": "我们将在本季度购买29个阿特拉斯席位。",
+          "start": 15,
+          "end": 34,
+          "products": [
+            "Atlas"
+          ],
+          "quantity": "29 席位",
+          "timing": "本季度"
+        }
+      ]
+    },
+    {
+      "email_id": "CP289",
+      "expected": [
+        "follow_up"
+      ],
+      "predicted": [
+        "follow_up",
+        "purchase_plan"
+      ],
+      "subject": "Textile sampling: correspondence 9",
+      "body": "Hello from the textile sampling team. Update ✅ — 你好\n\nWe do not intend to order any additional scanners.\nCould you follow up on the Atlas trial access request?\nReference: CP-29-09.\nRegards, operations desk",
+      "gold_evidence": [
+        {
+          "category": "follow_up",
+          "text": "Could you follow up on the Atlas trial access request?",
+          "start": 104,
+          "end": 158
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP289",
+          "customer_id": "ORG29",
+          "date": "2026-10-09",
+          "category": "purchase_plan",
+          "evidence": "We do not intend to order any additional scanners.",
+          "start": 53,
+          "end": 103,
           "products": [],
           "quantity": null,
           "timing": null
         },
         {
-          "email_id": "CP259",
-          "customer_id": "ORG26",
-          "date": "2026-10-06",
+          "email_id": "CP289",
+          "customer_id": "ORG29",
+          "date": "2026-10-09",
           "category": "follow_up",
-          "evidence": "请回复并安排一次Atlas演示。",
-          "start": 44,
+          "evidence": "Could you follow up on the Atlas trial access request?",
+          "start": 104,
+          "end": 158,
+          "products": [
+            "Atlas"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP571",
+      "expected": [
+        "quote_request"
+      ],
+      "predicted": [],
+      "subject": "Library support / 1",
+      "body": "您好，来自业务组58。\n\n业务背景：Library support。\n敬请出具22套Atlas许可的分项商务报价单。",
+      "gold_evidence": [
+        {
+          "category": "quote_request",
+          "text": "敬请出具22套Atlas许可的分项商务报价单。",
+          "start": 35,
+          "end": 58
+        }
+      ],
+      "predicted_evidence": []
+    },
+    {
+      "email_id": "CP573",
+      "expected": [
+        "complaint"
+      ],
+      "predicted": [
+        "product_interest"
+      ],
+      "subject": "Library support / 3",
+      "body": "您好，来自业务组58。\n\n业务背景：Library support。\nCedar屡次失灵构成了我们对服务质量的严重申诉。",
+      "gold_evidence": [
+        {
+          "category": "complaint",
+          "text": "Cedar屡次失灵构成了我们对服务质量的严重申诉。",
+          "start": 35,
+          "end": 60
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP573",
+          "customer_id": "ORG58",
+          "date": "2026-11-02",
+          "category": "product_interest",
+          "evidence": "Cedar屡次失灵构成了我们对服务质量的严重申诉。",
+          "start": 35,
+          "end": 60,
+          "products": [
+            "Cedar"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP576",
+      "expected": [
+        "product_interest",
+        "quote_request"
+      ],
+      "predicted": [
+        "order_placement",
+        "product_interest"
+      ],
+      "subject": "Library support / 6",
+      "body": "Hello from library support.\n\nUpdate ✅\nContext: Library support.\nWe are investigating the potential merits of adopting Cedar.\nKindly furnish an itemized commercial offer for 27 Cedar licenses.",
+      "gold_evidence": [
+        {
+          "category": "product_interest",
+          "text": "We are investigating the potential merits of adopting Cedar.",
+          "start": 64,
+          "end": 124
+        },
+        {
+          "category": "quote_request",
+          "text": "Kindly furnish an itemized commercial offer for 27 Cedar licenses.",
+          "start": 125,
+          "end": 191
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP576",
+          "customer_id": "ORG58",
+          "date": "2026-11-05",
+          "category": "product_interest",
+          "evidence": "We are investigating the potential merits of adopting Cedar.",
+          "start": 64,
+          "end": 124,
+          "products": [
+            "Cedar"
+          ],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "CP576",
+          "customer_id": "ORG58",
+          "date": "2026-11-05",
+          "category": "order_placement",
+          "evidence": "Kindly furnish an itemized commercial offer for 27 Cedar licenses.",
+          "start": 125,
+          "end": 191,
+          "products": [
+            "Cedar"
+          ],
+          "quantity": "27 licenses",
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP577",
+      "expected": [
+        "complaint",
+        "follow_up"
+      ],
+      "predicted": [
+        "product_interest"
+      ],
+      "subject": "Library support / 7",
+      "body": "您好，来自业务组58。\n\n业务背景：Library support。\nAtlas屡次失灵构成了我们对服务质量的严重申诉。\n敬请贵方团队于周一前提供进展简报。\n敬请贵方团队于周一前提供进展简报。",
+      "gold_evidence": [
+        {
+          "category": "complaint",
+          "text": "Atlas屡次失灵构成了我们对服务质量的严重申诉。",
+          "start": 35,
+          "end": 60
+        },
+        {
+          "category": "follow_up",
+          "text": "敬请贵方团队于周一前提供进展简报。",
+          "start": 61,
+          "end": 78
+        },
+        {
+          "category": "follow_up",
+          "text": "敬请贵方团队于周一前提供进展简报。",
+          "start": 79,
+          "end": 96
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP577",
+          "customer_id": "ORG58",
+          "date": "2026-11-06",
+          "category": "product_interest",
+          "evidence": "Atlas屡次失灵构成了我们对服务质量的严重申诉。",
+          "start": 35,
           "end": 60,
           "products": [
             "Atlas"
@@ -599,73 +1144,125 @@
       ]
     },
     {
-      "email_id": "CP293",
+      "email_id": "CP581",
       "expected": [
-        "follow_up"
+        "quote_request"
       ],
       "predicted": [
-        "follow_up",
-        "product_interest"
+        "order_placement",
+        "quote_request"
       ],
-      "subject": "社区广播: correspondence 3",
-      "body": "您好，这里是社区广播团队。\n\n请回复并说明Beacon的支持选项。\nReference: CP-30-03.\n此致，运营团队",
+      "subject": "Transit records / 1",
+      "body": "Hello from transit records.\n\nContext: Transit records.\nKindly furnish an itemized commercial offer for 25 Beacon licenses.",
       "gold_evidence": [
         {
-          "category": "follow_up",
-          "text": "请回复并说明Beacon的支持选项。",
-          "start": 15,
-          "end": 33
+          "category": "quote_request",
+          "text": "Kindly furnish an itemized commercial offer for 25 Beacon licenses.",
+          "start": 55,
+          "end": 122
         }
       ],
       "predicted_evidence": [
         {
-          "email_id": "CP293",
-          "customer_id": "ORG30",
-          "date": "2026-09-04",
-          "category": "product_interest",
-          "evidence": "请回复并说明Beacon的支持选项。",
-          "start": 15,
-          "end": 33,
+          "email_id": "CP581",
+          "customer_id": "ORG59",
+          "date": "2026-11-01",
+          "category": "quote_request",
+          "evidence": "Kindly furnish an itemized commercial offer for 25 Beacon licenses.",
+          "start": 55,
+          "end": 122,
           "products": [
             "Beacon"
           ],
-          "quantity": null,
+          "quantity": "25 licenses",
           "timing": null
         },
         {
-          "email_id": "CP293",
-          "customer_id": "ORG30",
-          "date": "2026-09-04",
-          "category": "follow_up",
-          "evidence": "请回复并说明Beacon的支持选项。",
-          "start": 15,
-          "end": 33,
+          "email_id": "CP581",
+          "customer_id": "ORG59",
+          "date": "2026-11-01",
+          "category": "order_placement",
+          "evidence": "Kindly furnish an itemized commercial offer for 25 Beacon licenses.",
+          "start": 55,
+          "end": 122,
           "products": [
             "Beacon"
           ],
-          "quantity": null,
+          "quantity": "25 licenses",
           "timing": null
         }
       ]
     },
     {
-      "email_id": "CP294",
-      "expected": [],
-      "predicted": [
-        "product_interest"
+      "email_id": "CP583",
+      "expected": [
+        "complaint"
       ],
-      "subject": "Community radio: correspondence 4",
-      "body": "Hello from the community radio team.\n\nWe are not asking for a callback about the old contract.\nReference: CP-30-04.\nRegards, operations desk",
-      "gold_evidence": [],
+      "predicted": [],
+      "subject": "Transit records / 3",
+      "body": "Hello from transit records.\n\nContext: Transit records.\nThe recurring malfunction of Atlas constitutes a serious service grievance.",
+      "gold_evidence": [
+        {
+          "category": "complaint",
+          "text": "The recurring malfunction of Atlas constitutes a serious service grievance.",
+          "start": 55,
+          "end": 130
+        }
+      ],
+      "predicted_evidence": []
+    },
+    {
+      "email_id": "CP584",
+      "expected": [
+        "junk"
+      ],
+      "predicted": [],
+      "subject": "Transit records / 4",
+      "body": "您好，来自业务组59。\n\n业务背景：Transit records。\n秘密抽奖已选中您的邮箱，请交出账户凭据兑取横财。",
+      "gold_evidence": [
+        {
+          "category": "junk",
+          "text": "秘密抽奖已选中您的邮箱，请交出账户凭据兑取横财。",
+          "start": 35,
+          "end": 59
+        }
+      ],
+      "predicted_evidence": []
+    },
+    {
+      "email_id": "CP587",
+      "expected": [
+        "complaint",
+        "follow_up"
+      ],
+      "predicted": [
+        "junk"
+      ],
+      "subject": "Transit records / 7",
+      "body": "Hello from transit records.\n\nContext: Transit records.\nThe recurring malfunction of Beacon constitutes a serious service grievance.\nA progress briefing from your team would be appreciated by Monday.",
+      "gold_evidence": [
+        {
+          "category": "complaint",
+          "text": "The recurring malfunction of Beacon constitutes a serious service grievance.",
+          "start": 55,
+          "end": 131
+        },
+        {
+          "category": "follow_up",
+          "text": "A progress briefing from your team would be appreciated by Monday.",
+          "start": 132,
+          "end": 198
+        }
+      ],
       "predicted_evidence": [
         {
-          "email_id": "CP294",
-          "customer_id": "ORG30",
-          "date": "2026-09-05",
-          "category": "product_interest",
-          "evidence": "We are not asking for a callback about the old contract.",
-          "start": 38,
-          "end": 94,
+          "email_id": "CP587",
+          "customer_id": "ORG59",
+          "date": "2026-11-07",
+          "category": "junk",
+          "evidence": "A progress briefing from your team would be appreciated by Monday.",
+          "start": 132,
+          "end": 198,
           "products": [],
           "quantity": null,
           "timing": null
@@ -673,47 +1270,65 @@
       ]
     },
     {
-      "email_id": "CP299",
+      "email_id": "CP588",
       "expected": [
-        "follow_up"
+        "junk"
       ],
       "predicted": [
-        "follow_up",
-        "product_interest"
+        "regular"
       ],
-      "subject": "社区广播: correspondence 9",
-      "body": "您好，这里是社区广播团队。 更新 ✅ — Hello\n\n旧合同不需要回电跟进。\n请回复并说明Beacon的支持选项。\nReference: CP-30-09.\n此致，运营团队",
+      "subject": "Transit records / 8",
+      "body": "您好，来自业务组59。\n\n业务背景：Transit records。\n伪造的受益人通知索取放款费及秘密银行访问凭据。",
       "gold_evidence": [
         {
-          "category": "follow_up",
-          "text": "请回复并说明Beacon的支持选项。",
-          "start": 40,
+          "category": "junk",
+          "text": "伪造的受益人通知索取放款费及秘密银行访问凭据。",
+          "start": 35,
           "end": 58
         }
       ],
       "predicted_evidence": [
         {
-          "email_id": "CP299",
-          "customer_id": "ORG30",
-          "date": "2026-10-10",
-          "category": "product_interest",
-          "evidence": "请回复并说明Beacon的支持选项。",
-          "start": 40,
+          "email_id": "CP588",
+          "customer_id": "ORG59",
+          "date": "2026-11-08",
+          "category": "regular",
+          "evidence": "伪造的受益人通知索取放款费及秘密银行访问凭据。",
+          "start": 35,
           "end": 58,
-          "products": [
-            "Beacon"
-          ],
+          "products": [],
           "quantity": null,
           "timing": null
-        },
+        }
+      ]
+    },
+    {
+      "email_id": "CP593",
+      "expected": [
+        "complaint"
+      ],
+      "predicted": [
+        "product_interest"
+      ],
+      "subject": "Utility planning / 3",
+      "body": "您好，来自业务组60。\n\n业务背景：Utility planning。\nBeacon屡次失灵构成了我们对服务质量的严重申诉。",
+      "gold_evidence": [
         {
-          "email_id": "CP299",
-          "customer_id": "ORG30",
-          "date": "2026-10-10",
-          "category": "follow_up",
-          "evidence": "请回复并说明Beacon的支持选项。",
-          "start": 40,
-          "end": 58,
+          "category": "complaint",
+          "text": "Beacon屡次失灵构成了我们对服务质量的严重申诉。",
+          "start": 36,
+          "end": 62
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP593",
+          "customer_id": "ORG60",
+          "date": "2026-11-04",
+          "category": "product_interest",
+          "evidence": "Beacon屡次失灵构成了我们对服务质量的严重申诉。",
+          "start": 36,
+          "end": 62,
           "products": [
             "Beacon"
           ],
@@ -721,6 +1336,121 @@
           "timing": null
         }
       ]
+    },
+    {
+      "email_id": "CP596",
+      "expected": [
+        "product_interest",
+        "quote_request"
+      ],
+      "predicted": [
+        "order_placement",
+        "product_interest",
+        "quote_request"
+      ],
+      "subject": "Utility planning / 6",
+      "body": "Hello from utility planning.\n\nUpdate ✅\nContext: Utility planning.\nWe are investigating the potential merits of adopting Beacon.\nKindly furnish an itemized commercial offer for 33 Beacon licenses.",
+      "gold_evidence": [
+        {
+          "category": "product_interest",
+          "text": "We are investigating the potential merits of adopting Beacon.",
+          "start": 66,
+          "end": 127
+        },
+        {
+          "category": "quote_request",
+          "text": "Kindly furnish an itemized commercial offer for 33 Beacon licenses.",
+          "start": 128,
+          "end": 195
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP596",
+          "customer_id": "ORG60",
+          "date": "2026-11-07",
+          "category": "product_interest",
+          "evidence": "We are investigating the potential merits of adopting Beacon.",
+          "start": 66,
+          "end": 127,
+          "products": [
+            "Beacon"
+          ],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "CP596",
+          "customer_id": "ORG60",
+          "date": "2026-11-07",
+          "category": "quote_request",
+          "evidence": "Kindly furnish an itemized commercial offer for 33 Beacon licenses.",
+          "start": 128,
+          "end": 195,
+          "products": [
+            "Beacon"
+          ],
+          "quantity": "33 licenses",
+          "timing": null
+        },
+        {
+          "email_id": "CP596",
+          "customer_id": "ORG60",
+          "date": "2026-11-07",
+          "category": "order_placement",
+          "evidence": "Kindly furnish an itemized commercial offer for 33 Beacon licenses.",
+          "start": 128,
+          "end": 195,
+          "products": [
+            "Beacon"
+          ],
+          "quantity": "33 licenses",
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP597",
+      "expected": [
+        "complaint",
+        "follow_up"
+      ],
+      "predicted": [
+        "product_interest"
+      ],
+      "subject": "Utility planning / 7",
+      "body": "您好，来自业务组60。\n\n业务背景：Utility planning。\nCedar屡次失灵构成了我们对服务质量的严重申诉。\n敬请贵方团队于周一前提供进展简报。",
+      "gold_evidence": [
+        {
+          "category": "complaint",
+          "text": "Cedar屡次失灵构成了我们对服务质量的严重申诉。",
+          "start": 36,
+          "end": 61
+        },
+        {
+          "category": "follow_up",
+          "text": "敬请贵方团队于周一前提供进展简报。",
+          "start": 62,
+          "end": 79
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP597",
+          "customer_id": "ORG60",
+          "date": "2026-11-08",
+          "category": "product_interest",
+          "evidence": "Cedar屡次失灵构成了我们对服务质量的严重申诉。",
+          "start": 36,
+          "end": 61,
+          "products": [
+            "Cedar"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
     }
-  ]
+  ],
+  "gemini": []
 }

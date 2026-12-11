@@ -1,7 +1,7 @@
 from dataclasses import dataclass, asdict
 from typing import Optional
 
-CATEGORIES = ("product_interest", "purchase_plan", "follow_up")
+CATEGORIES = ("product_interest", "purchase_plan", "follow_up", "quote_request", "order_placement", "complaint", "regular", "junk")
 
 @dataclass(frozen=True)
 class Email:

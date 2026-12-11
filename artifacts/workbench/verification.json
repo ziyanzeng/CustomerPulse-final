@@ -1,0 +1,27 @@
+{
+  "checked_at": "2026-12-11T00:06:00.821078+00:00",
+  "python_tests": 76,
+  "javascript_tests": 9,
+  "wheel_install": "Core wheel installed in an isolated environment and exercised outside the source checkout without optional dependencies.",
+  "browser_checks": [
+    "Two entry pages and classifier controls displayed in Chrome.",
+    "Unseen bilingual input completed all three methods with exact evidence.",
+    "Live JSON export checked against source offsets.",
+    "Entire 600-email rerun created a new saved experiment; matching cached responses visibly labeled."
+  ],
+  "dataset_counts": {
+    "train": 360,
+    "validation": 180,
+    "test": 60
+  },
+  "full_run": "20261210T235410-a395686a",
+  "full_run_coverage": {
+    "rules": 1,
+    "tfidf": 1,
+    "gemini": 1
+  },
+  "limitations": [
+    "New offline editor behavior verified by DOM and validation tests; direct file-URL browser automation was unavailable.",
+    "Real EIS/CIM integration and independently adjudicated enterprise evaluation remain outside this release."
+  ]
+}

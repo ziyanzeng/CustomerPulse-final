@@ -1,7 +1,7 @@
 /* Shared, DOM-free annotation validation. Offsets count Unicode code points. */
 (function (root) {
   'use strict';
-  const categories = ['product_interest', 'purchase_plan', 'follow_up'];
+  const categories = ['product_interest', 'purchase_plan', 'follow_up', 'quote_request', 'order_placement', 'complaint', 'regular', 'junk'];
   const statuses = ['unannotated', 'draft', 'review', 'complete'];
   const eq = (a, b) => JSON.stringify(canonical(a)) === JSON.stringify(canonical(b));
   function canonical(v) {
@@ -11,7 +11,7 @@
   }
   function validate(doc, corpus) {
     const fail = message => { throw new Error(message); };
-    if (!doc || doc.schema_version !== 1) fail('Unsupported annotation schema version.');
+    if (!doc || doc.schema_version !== 2) fail('Unsupported annotation schema version.');
     if (!eq(doc.dataset, corpus.dataset)) fail('Dataset version or fingerprint does not match.');
     if (!Array.isArray(doc.emails) || doc.emails.length !== corpus.emails.length) fail('Email count does not match.');
     const originals = new Map(corpus.emails.map(e => [e.email_id, e]));
@@ -27,6 +27,7 @@
       if (!r || !originals.has(r.email_id) || rows.has(r.email_id)) fail('Unknown or duplicate annotation ID.');
       if (!statuses.includes(r.status) || !Array.isArray(r.labels) || new Set(r.labels).size !== r.labels.length || r.labels.some(c => !categories.includes(c))) fail('Invalid status or labels.');
       if (typeof r.notes !== 'string' || typeof r.no_need !== 'boolean' || !Array.isArray(r.evidence)) fail('Invalid notes, no-demand state, or evidence.');
+      if (r.labels.some(c => ['regular','junk'].includes(c)) && r.labels.length !== 1) fail('Regular and junk are exclusive categories.');
       if (r.no_need && r.labels.length) fail('No demand conflicts with positive labels.');
       const supported = new Set(), spans = new Set();
       for (const ev of r.evidence) {

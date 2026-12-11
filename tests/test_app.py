@@ -66,3 +66,33 @@ class AppTests(unittest.TestCase):
         run=self.workspace.history()[0]
         self.assertEqual(run['methods']['rules']['coverage'],1)
         self.assertEqual(run['methods']['tfidf']['coverage'],0)
+
+    def test_individual_benchmark_buttons_keep_other_results_without_rerunning(self):
+        app=self.app()
+        for index,method in enumerate(('rules','tfidf','gemini'),1):
+            with patch.object(self.workspace,'run_method',wraps=self.workspace.run_method) as run:
+                next(b for b in app.button if b.key=='benchmark_'+method).click().run(timeout=30)
+            self.assertFalse(app.exception)
+            self.assertEqual([call.args[0] for call in run.call_args_list],[method])
+            self.assertEqual(len(app.metric),index)
+            self.assertEqual(set(self.workspace.history()[0]['methods']),{method})
+
+    def test_live_individual_buttons_keep_same_input_and_clear_changed_input(self):
+        app=self.app();next(r for r in app.radio if r.label=='Workspace').set_value('Live Run').run()
+        app.text_area[0].set_value('Please send a quote for Atlas.')
+        for label,method in [('Run Rules','rules'),('Run TF-IDF classifier','tfidf'),('Run Gemini','gemini')]:
+            with patch.object(self.workspace,'run_method',wraps=self.workspace.run_method) as run:
+                next(b for b in app.button if b.label==label).click().run(timeout=30)
+            self.assertFalse(app.exception)
+            self.assertEqual([call.args[0] for call in run.call_args_list],[method])
+        self.assertEqual(set(app.session_state['live_result']['methods']),{'rules','tfidf','gemini'})
+        app.text_area[0].set_value('This is a different message. Please call next week.')
+        next(b for b in app.button if b.label=='Run Rules').click().run(timeout=30)
+        self.assertEqual(set(app.session_state['live_result']['methods']),{'rules'})
+
+    def test_threshold_button_only_runs_classifier(self):
+        app=self.app();self.section(app,'TF-IDF tuning')
+        with patch.object(self.workspace,'run_method',wraps=self.workspace.run_method) as run:
+            next(b for b in app.button if b.label=='Apply thresholds and rescore validation').click().run(timeout=30)
+        self.assertFalse(app.exception)
+        self.assertEqual([call.args[0] for call in run.call_args_list],['tfidf'])

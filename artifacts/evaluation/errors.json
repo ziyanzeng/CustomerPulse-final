@@ -1,207 +1,214 @@
 {
   "rules": [
     {
-      "email_id": "CP279",
+      "email_id": "CP092",
       "expected": [
-        "follow_up"
+        "quote_request"
       ],
       "predicted": [
-        "follow_up",
-        "purchase_plan"
+        "regular"
       ],
-      "subject": "公交培训: correspondence 9",
-      "body": "您好，这里是公交培训团队。 更新 ✅ — Hello\n\n上一封邮件说的是已经完成的采购，并非未来计划。\n请联系协调员，讨论Cedar。\nReference: CP-28-09.\n此致，运营团队",
+      "subject": "synthetic graphite / Juniper Brake Pad Manufacturing",
+      "body": "Hello,\n\nI work in purchasing at Juniper Brake Pad Manufacturing. Our business is brake pad manufacturing.\nKindly furnish an itemized offer stating the selling price of synthetic graphite.\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
       "gold_evidence": [
         {
-          "category": "follow_up",
-          "text": "请联系协调员，讨论Cedar。",
-          "start": 52,
-          "end": 67
+          "category": "quote_request",
+          "text": "Kindly furnish an itemized offer stating the selling price of synthetic graphite.",
+          "start": 106,
+          "end": 187
         }
       ],
       "predicted_evidence": [
         {
-          "email_id": "CP279",
-          "customer_id": "ORG28",
-          "date": "2026-10-08",
+          "email_id": "CP092",
+          "customer_id": "ORG10",
+          "date": "2026-11-11",
+          "category": "regular",
+          "evidence": "Kindly furnish an itemized offer stating the selling price of synthetic graphite.",
+          "start": 106,
+          "end": 187,
+          "products": [
+            "Synthetic graphite"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP093",
+      "expected": [
+        "purchase_plan"
+      ],
+      "predicted": [
+        "regular"
+      ],
+      "subject": "石墨粉 / 材料业务组10",
+      "body": "您好，\n\n我是材料业务组10的采购联系人，我们从事刹车片制造。\n我们已预留预算，拟于今年稍后购入150吨石墨粉。\n内部记录涉及密封包装及批次追溯。\n\n此致\n材料采购组",
+      "gold_evidence": [
+        {
           "category": "purchase_plan",
-          "evidence": "上一封邮件说的是已经完成的采购，并非未来计划。",
-          "start": 28,
-          "end": 51,
+          "text": "我们已预留预算，拟于今年稍后购入150吨石墨粉。",
+          "start": 32,
+          "end": 56
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP093",
+          "customer_id": "ORG10",
+          "date": "2026-11-12",
+          "category": "regular",
+          "evidence": "我是材料业务组10的采购联系人，我们从事刹车片制造。",
+          "start": 5,
+          "end": 31,
           "products": [],
           "quantity": null,
           "timing": null
-        },
-        {
-          "email_id": "CP279",
-          "customer_id": "ORG28",
-          "date": "2026-10-08",
-          "category": "follow_up",
-          "evidence": "请联系协调员，讨论Cedar。",
-          "start": 52,
-          "end": 67,
-          "products": [
-            "Cedar"
-          ],
-          "quantity": null,
-          "timing": null
         }
       ]
     },
     {
-      "email_id": "CP281",
+      "email_id": "CP098",
       "expected": [
-        "product_interest"
+        "purchase_plan",
+        "quote_request"
       ],
       "predicted": [
         "regular"
       ],
-      "subject": "Textile sampling: correspondence 1",
-      "body": "Hello from the textile sampling team.\n\nWe are studying Beacon to see how it handles sample history.\nReference: CP-29-01.\nRegards, operations desk",
-      "gold_evidence": [
-        {
-          "category": "product_interest",
-          "text": "We are studying Beacon to see how it handles sample history.",
-          "start": 39,
-          "end": 99
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP281",
-          "customer_id": "ORG29",
-          "date": "2026-09-01",
-          "category": "regular",
-          "evidence": "We are studying Beacon to see how it handles sample history.",
-          "start": 39,
-          "end": 99,
-          "products": [
-            "Beacon"
-          ],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP283",
-      "expected": [
-        "follow_up"
-      ],
-      "predicted": [
-        "regular"
-      ],
-      "subject": "Textile sampling: correspondence 3",
-      "body": "Hello from the textile sampling team.\n\nCould you follow up on the Atlas trial access request?\nReference: CP-29-03.\nRegards, operations desk",
-      "gold_evidence": [
-        {
-          "category": "follow_up",
-          "text": "Could you follow up on the Atlas trial access request?",
-          "start": 39,
-          "end": 93
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP283",
-          "customer_id": "ORG29",
-          "date": "2026-09-03",
-          "category": "regular",
-          "evidence": "Could you follow up on the Atlas trial access request?",
-          "start": 39,
-          "end": 93,
-          "products": [
-            "Atlas"
-          ],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP285",
-      "expected": [
-        "follow_up",
-        "product_interest"
-      ],
-      "predicted": [
-        "regular"
-      ],
-      "subject": "Textile sampling: correspondence 5",
-      "body": "Hello from the textile sampling team.\n\nWe are studying Cedar to see how it handles sample history.\nCould you follow up on the Cedar trial access request?\nReference: CP-29-05.\nRegards, operations desk",
-      "gold_evidence": [
-        {
-          "category": "product_interest",
-          "text": "We are studying Cedar to see how it handles sample history.",
-          "start": 39,
-          "end": 98
-        },
-        {
-          "category": "follow_up",
-          "text": "Could you follow up on the Cedar trial access request?",
-          "start": 99,
-          "end": 153
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP285",
-          "customer_id": "ORG29",
-          "date": "2026-09-05",
-          "category": "regular",
-          "evidence": "We are studying Cedar to see how it handles sample history.",
-          "start": 39,
-          "end": 98,
-          "products": [
-            "Cedar"
-          ],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP287",
-      "expected": [
-        "follow_up",
-        "purchase_plan"
-      ],
-      "predicted": [
-        "regular"
-      ],
-      "subject": "Textile sampling: correspondence 7",
-      "body": "Hello from the textile sampling team.\n\nWe have made plans to buy 36 Beacon licenses next week.\nCould you follow up on the Beacon trial access request?\nCould you follow up on the Beacon trial access request?\nReference: CP-29-07.\nRegards, operations desk",
+      "subject": "synthetic graphite / Juniper Brake Pad Manufacturing",
+      "body": "Hello,\n\nI work in purchasing at Juniper Brake Pad Manufacturing. Our business is brake pad manufacturing.\nWe have earmarked a budget for acquiring 100 tonnes of synthetic graphite later this year.\nKindly furnish an itemized offer stating the selling price of synthetic graphite.\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
       "gold_evidence": [
         {
           "category": "purchase_plan",
-          "text": "We have made plans to buy 36 Beacon licenses next week.",
-          "start": 39,
-          "end": 94
+          "text": "We have earmarked a budget for acquiring 100 tonnes of synthetic graphite later this year.",
+          "start": 106,
+          "end": 196
         },
         {
-          "category": "follow_up",
-          "text": "Could you follow up on the Beacon trial access request?",
-          "start": 95,
-          "end": 150
-        },
+          "category": "quote_request",
+          "text": "Kindly furnish an itemized offer stating the selling price of synthetic graphite.",
+          "start": 197,
+          "end": 278
+        }
+      ],
+      "predicted_evidence": [
         {
-          "category": "follow_up",
-          "text": "Could you follow up on the Beacon trial access request?",
-          "start": 151,
+          "email_id": "CP098",
+          "customer_id": "ORG10",
+          "date": "2026-11-17",
+          "category": "regular",
+          "evidence": "We have earmarked a budget for acquiring 100 tonnes of synthetic graphite later this year.",
+          "start": 106,
+          "end": 196,
+          "products": [
+            "Synthetic graphite"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP191",
+      "expected": [
+        "product_interest"
+      ],
+      "predicted": [
+        "regular"
+      ],
+      "subject": "calcined petroleum coke / Juniper Recarburizer Blending",
+      "body": "Hello,\n\nI work in purchasing at Juniper Recarburizer Blending. Our business is recarburizer blending.\nBefore qualifying a new source, we want to establish whether you can provide calcined petroleum coke.\nWe need roughly 25 tons per month, shipped to Rotterdam, on a three-month basis.\nIf you supply this material and are interested in doing business with us, please reply so we can discuss the details.\n\nBest regards,\nMaterials purchasing team",
+      "gold_evidence": [
+        {
+          "category": "product_interest",
+          "text": "Before qualifying a new source, we want to establish whether you can provide calcined petroleum coke.",
+          "start": 102,
+          "end": 203
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP191",
+          "customer_id": "ORG20",
+          "date": "2026-11-20",
+          "category": "regular",
+          "evidence": "Before qualifying a new source, we want to establish whether you can provide calcined petroleum coke.",
+          "start": 102,
+          "end": 203,
+          "products": [
+            "Calcined petroleum coke"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP192",
+      "expected": [
+        "quote_request"
+      ],
+      "predicted": [
+        "regular"
+      ],
+      "subject": "增碳剂 / 材料业务组20",
+      "body": "您好，\n\n我是材料业务组20的采购联系人，我们从事增碳剂加工。\n现询40吨增碳剂的最优到货价格。\n内部记录涉及密封包装及批次追溯。\n\n此致\n材料采购组",
+      "gold_evidence": [
+        {
+          "category": "quote_request",
+          "text": "现询40吨增碳剂的最优到货价格。",
+          "start": 32,
+          "end": 48
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP192",
+          "customer_id": "ORG20",
+          "date": "2026-11-21",
+          "category": "regular",
+          "evidence": "我是材料业务组20的采购联系人，我们从事增碳剂加工。",
+          "start": 5,
+          "end": 31,
+          "products": [
+            "Carbon additive"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP193",
+      "expected": [
+        "purchase_plan"
+      ],
+      "predicted": [
+        "product_interest"
+      ],
+      "subject": "graphitized petroleum coke / Juniper Recarburizer Blending",
+      "body": "Hello,\n\nI work in purchasing at Juniper Recarburizer Blending. Our business is recarburizer blending.\nThe approved next-quarter sourcing plan calls for a purchase of 65 tonnes of graphitized petroleum coke.\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
+      "gold_evidence": [
+        {
+          "category": "purchase_plan",
+          "text": "The approved next-quarter sourcing plan calls for a purchase of 65 tonnes of graphitized petroleum coke.",
+          "start": 102,
           "end": 206
         }
       ],
       "predicted_evidence": [
         {
-          "email_id": "CP287",
-          "customer_id": "ORG29",
-          "date": "2026-10-07",
-          "category": "regular",
-          "evidence": "We have made plans to buy 36 Beacon licenses next week.",
-          "start": 39,
-          "end": 94,
+          "email_id": "CP193",
+          "customer_id": "ORG20",
+          "date": "2026-11-22",
+          "category": "product_interest",
+          "evidence": "The approved next-quarter sourcing plan calls for a purchase of 65 tonnes of graphitized petroleum coke.",
+          "start": 102,
+          "end": 206,
           "products": [
-            "Beacon"
+            "Graphitized petroleum coke"
           ],
           "quantity": null,
           "timing": null
@@ -209,34 +216,226 @@
       ]
     },
     {
-      "email_id": "CP289",
+      "email_id": "CP196",
       "expected": [
         "follow_up"
       ],
       "predicted": [
         "regular"
       ],
-      "subject": "Textile sampling: correspondence 9",
-      "body": "Hello from the textile sampling team. Update ✅ — 你好\n\nWe do not intend to order any additional scanners.\nCould you follow up on the Atlas trial access request?\nReference: CP-29-09.\nRegards, operations desk",
+      "subject": "石墨化石油焦 / 材料业务组20",
+      "body": "您好，\n\n我是材料业务组20的采购联系人，我们从事增碳剂加工。\n我们希望收到本月早些时候发送的石墨化石油焦问题的回复。\n内部记录涉及密封包装及批次追溯。\n\n此致\n材料采购组",
       "gold_evidence": [
         {
           "category": "follow_up",
-          "text": "Could you follow up on the Atlas trial access request?",
-          "start": 104,
-          "end": 158
+          "text": "我们希望收到本月早些时候发送的石墨化石油焦问题的回复。",
+          "start": 32,
+          "end": 59
         }
       ],
       "predicted_evidence": [
         {
-          "email_id": "CP289",
-          "customer_id": "ORG29",
-          "date": "2026-10-09",
+          "email_id": "CP196",
+          "customer_id": "ORG20",
+          "date": "2026-11-25",
           "category": "regular",
-          "evidence": "Could you follow up on the Atlas trial access request?",
-          "start": 104,
-          "end": 158,
+          "evidence": "我们希望收到本月早些时候发送的石墨化石油焦问题的回复。",
+          "start": 32,
+          "end": 59,
           "products": [
-            "Atlas"
+            "Graphitized petroleum coke"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP197",
+      "expected": [
+        "follow_up",
+        "product_interest"
+      ],
+      "predicted": [
+        "regular"
+      ],
+      "subject": "calcined petroleum coke / Juniper Recarburizer Blending",
+      "body": "Hello,\n\nI work in purchasing at Juniper Recarburizer Blending. Our business is recarburizer blending.\nBefore qualifying a new source, we want to establish whether you can provide calcined petroleum coke.\nWe would appreciate a response to the calcined petroleum coke query sent earlier this month.\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
+      "gold_evidence": [
+        {
+          "category": "product_interest",
+          "text": "Before qualifying a new source, we want to establish whether you can provide calcined petroleum coke.",
+          "start": 102,
+          "end": 203
+        },
+        {
+          "category": "follow_up",
+          "text": "We would appreciate a response to the calcined petroleum coke query sent earlier this month.",
+          "start": 204,
+          "end": 296
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP197",
+          "customer_id": "ORG20",
+          "date": "2026-11-26",
+          "category": "regular",
+          "evidence": "Before qualifying a new source, we want to establish whether you can provide calcined petroleum coke.",
+          "start": 102,
+          "end": 203,
+          "products": [
+            "Calcined petroleum coke"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP198",
+      "expected": [
+        "purchase_plan",
+        "quote_request"
+      ],
+      "predicted": [
+        "purchase_plan"
+      ],
+      "subject": "增碳剂 / 材料业务组20",
+      "body": "您好，\n\n我是材料业务组20的采购联系人，我们从事增碳剂加工。\n获批的下季度采购计划明确安排购入40吨增碳剂。\n现询40吨增碳剂的最优到货价格。\n内部记录涉及密封包装及批次追溯。\n\n此致\n材料采购组",
+      "gold_evidence": [
+        {
+          "category": "purchase_plan",
+          "text": "获批的下季度采购计划明确安排购入40吨增碳剂。",
+          "start": 32,
+          "end": 55
+        },
+        {
+          "category": "quote_request",
+          "text": "现询40吨增碳剂的最优到货价格。",
+          "start": 56,
+          "end": 72
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP198",
+          "customer_id": "ORG20",
+          "date": "2026-11-27",
+          "category": "purchase_plan",
+          "evidence": "获批的下季度采购计划明确安排购入40吨增碳剂。",
+          "start": 32,
+          "end": 55,
+          "products": [
+            "Carbon additive"
+          ],
+          "quantity": "40 吨",
+          "timing": "下季度"
+        }
+      ]
+    },
+    {
+      "email_id": "CP291",
+      "expected": [
+        "product_interest"
+      ],
+      "predicted": [
+        "regular"
+      ],
+      "subject": "人造石墨 / 材料业务组30",
+      "body": "您好，\n\n我是材料业务组30的采购联系人，我们从事金属冶炼。\n此前尚未合作，请问贵方人造石墨是否适合炉内碳含量调整？\n我们的预计用量约为每月150吨，运至青岛，按三个月周期测算。\n如果贵司供应这种材料且有意合作，请回复本邮件，我们可以进一步讨论细节。\n\n此致\n材料采购组",
+      "gold_evidence": [
+        {
+          "category": "product_interest",
+          "text": "此前尚未合作，请问贵方人造石墨是否适合炉内碳含量调整？",
+          "start": 31,
+          "end": 58
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP291",
+          "customer_id": "ORG30",
+          "date": "2026-11-02",
+          "category": "regular",
+          "evidence": "如果贵司供应这种材料且有意合作，请回复本邮件，我们可以进一步讨论细节。",
+          "start": 90,
+          "end": 125,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP293",
+      "expected": [
+        "purchase_plan"
+      ],
+      "predicted": [
+        "regular"
+      ],
+      "subject": "增碳剂 / 材料业务组30",
+      "body": "您好，\n\n我是材料业务组30的采购联系人，我们从事金属冶炼。\n我们已确定后续采购25吨增碳剂，正式订单另行发送。\n内部记录涉及密封包装及批次追溯。\n\n此致\n材料采购组",
+      "gold_evidence": [
+        {
+          "category": "purchase_plan",
+          "text": "我们已确定后续采购25吨增碳剂，正式订单另行发送。",
+          "start": 31,
+          "end": 56
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP293",
+          "customer_id": "ORG30",
+          "date": "2026-11-04",
+          "category": "regular",
+          "evidence": "我是材料业务组30的采购联系人，我们从事金属冶炼。",
+          "start": 5,
+          "end": 30,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP297",
+      "expected": [
+        "follow_up",
+        "product_interest"
+      ],
+      "predicted": [
+        "follow_up"
+      ],
+      "subject": "人造石墨 / 材料业务组30",
+      "body": "您好，\n\n我是材料业务组30的采购联系人，我们从事金属冶炼。\n此前尚未合作，请问贵方人造石墨是否适合炉内碳含量调整？\n此前沟通约定的人造石墨样品寄送是否已有进展？\n内部记录涉及密封包装及批次追溯。\n\n此致\n材料采购组",
+      "gold_evidence": [
+        {
+          "category": "product_interest",
+          "text": "此前尚未合作，请问贵方人造石墨是否适合炉内碳含量调整？",
+          "start": 31,
+          "end": 58
+        },
+        {
+          "category": "follow_up",
+          "text": "此前沟通约定的人造石墨样品寄送是否已有进展？",
+          "start": 59,
+          "end": 81
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP297",
+          "customer_id": "ORG30",
+          "date": "2026-11-08",
+          "category": "follow_up",
+          "evidence": "此前沟通约定的人造石墨样品寄送是否已有进展？",
+          "start": 59,
+          "end": 81,
+          "products": [
+            "Synthetic graphite"
           ],
           "quantity": null,
           "timing": null
@@ -246,314 +445,283 @@
     {
       "email_id": "CP298",
       "expected": [
-        "follow_up",
-        "product_interest",
+        "purchase_plan",
+        "quote_request"
+      ],
+      "predicted": [
+        "quote_request"
+      ],
+      "subject": "graphitized petroleum coke / Juniper Metal Smelting",
+      "body": "Hello,\n\nI work in purchasing at Juniper Metal Smelting. Our business is metal smelting.\nWe have settled on a future procurement of 12 tonnes of graphitized petroleum coke; the formal order is still to follow.\nWould you calculate a commercial cost estimate for 12 tonnes of graphitized petroleum coke?\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
+      "gold_evidence": [
+        {
+          "category": "purchase_plan",
+          "text": "We have settled on a future procurement of 12 tonnes of graphitized petroleum coke; the formal order is still to follow.",
+          "start": 88,
+          "end": 208
+        },
+        {
+          "category": "quote_request",
+          "text": "Would you calculate a commercial cost estimate for 12 tonnes of graphitized petroleum coke?",
+          "start": 209,
+          "end": 300
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP298",
+          "customer_id": "ORG30",
+          "date": "2026-11-09",
+          "category": "quote_request",
+          "evidence": "Would you calculate a commercial cost estimate for 12 tonnes of graphitized petroleum coke?",
+          "start": 209,
+          "end": 300,
+          "products": [
+            "Graphitized petroleum coke"
+          ],
+          "quantity": "12 tonnes",
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP393",
+      "expected": [
         "purchase_plan"
       ],
       "predicted": [
-        "product_interest",
-        "purchase_plan"
+        "regular"
       ],
-      "subject": "Community radio: correspondence 8",
-      "body": "Hello from the community radio team.\n\nWe are interested in Atlas for organizing program requests.\nWe intend to buy 46 Atlas seats in Q2 2027.\nWe would appreciate a reply with the Atlas support options.\nReference: CP-30-08.\nRegards, operations desk",
+      "subject": "synthetic graphite / Juniper Specialty Materials Development",
+      "body": "Hello,\n\nI work in purchasing at Juniper Specialty Materials Development. Our business is specialty materials development.\nWe have earmarked a budget for acquiring 150 tonnes of synthetic graphite later this year.\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
+      "gold_evidence": [
+        {
+          "category": "purchase_plan",
+          "text": "We have earmarked a budget for acquiring 150 tonnes of synthetic graphite later this year.",
+          "start": 122,
+          "end": 212
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP393",
+          "customer_id": "ORG40",
+          "date": "2026-11-14",
+          "category": "regular",
+          "evidence": "We have earmarked a budget for acquiring 150 tonnes of synthetic graphite later this year.",
+          "start": 122,
+          "end": 212,
+          "products": [
+            "Synthetic graphite"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP398",
+      "expected": [
+        "purchase_plan",
+        "quote_request"
+      ],
+      "predicted": [
+        "quote_request"
+      ],
+      "subject": "鳞片石墨 / 材料业务组40",
+      "body": "您好，\n\n我是材料业务组40的采购联系人，我们从事特种材料研发。\n我们已预留预算，拟于今年稍后购入100吨鳞片石墨。\n敬请提供列明鳞片石墨销售价格的分项报价单。\n内部记录涉及密封包装及批次追溯。\n\n此致\n材料采购组",
+      "gold_evidence": [
+        {
+          "category": "purchase_plan",
+          "text": "我们已预留预算，拟于今年稍后购入100吨鳞片石墨。",
+          "start": 33,
+          "end": 58
+        },
+        {
+          "category": "quote_request",
+          "text": "敬请提供列明鳞片石墨销售价格的分项报价单。",
+          "start": 59,
+          "end": 80
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP398",
+          "customer_id": "ORG40",
+          "date": "2026-11-19",
+          "category": "quote_request",
+          "evidence": "敬请提供列明鳞片石墨销售价格的分项报价单。",
+          "start": 59,
+          "end": 80,
+          "products": [
+            "Flake graphite"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP496",
+      "expected": [
+        "follow_up"
+      ],
+      "predicted": [
+        "regular"
+      ],
+      "subject": "graphite powder / Juniper Drilling Fluid Preparation",
+      "body": "Hello,\n\nI work in purchasing at Juniper Drilling Fluid Preparation. Our business is drilling fluid preparation.\nWe would appreciate a response to the graphite powder query sent earlier this month.\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
+      "gold_evidence": [
+        {
+          "category": "follow_up",
+          "text": "We would appreciate a response to the graphite powder query sent earlier this month.",
+          "start": 112,
+          "end": 196
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP496",
+          "customer_id": "ORG50",
+          "date": "2026-11-27",
+          "category": "regular",
+          "evidence": "We would appreciate a response to the graphite powder query sent earlier this month.",
+          "start": 112,
+          "end": 196,
+          "products": [
+            "Graphite powder"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP497",
+      "expected": [
+        "follow_up",
+        "product_interest"
+      ],
+      "predicted": [
+        "product_interest"
+      ],
+      "subject": "鳞片石墨 / 材料业务组50",
+      "body": "您好，\n\n我是材料业务组50的采购联系人，我们从事钻井液配制。\n在新供应商准入前，我们想先确认贵司是否能提供鳞片石墨。\n我们希望收到本月早些时候发送的鳞片石墨问题的回复。\n内部记录涉及密封包装及批次追溯。\n\n此致\n材料采购组",
       "gold_evidence": [
         {
           "category": "product_interest",
-          "text": "We are interested in Atlas for organizing program requests.",
-          "start": 38,
-          "end": 97
-        },
-        {
-          "category": "purchase_plan",
-          "text": "We intend to buy 46 Atlas seats in Q2 2027.",
-          "start": 98,
-          "end": 141
+          "text": "在新供应商准入前，我们想先确认贵司是否能提供鳞片石墨。",
+          "start": 32,
+          "end": 59
         },
         {
           "category": "follow_up",
-          "text": "We would appreciate a reply with the Atlas support options.",
-          "start": 142,
-          "end": 201
+          "text": "我们希望收到本月早些时候发送的鳞片石墨问题的回复。",
+          "start": 60,
+          "end": 85
         }
       ],
       "predicted_evidence": [
         {
-          "email_id": "CP298",
-          "customer_id": "ORG30",
-          "date": "2026-10-09",
+          "email_id": "CP497",
+          "customer_id": "ORG50",
+          "date": "2026-11-28",
           "category": "product_interest",
-          "evidence": "We are interested in Atlas for organizing program requests.",
-          "start": 38,
-          "end": 97,
+          "evidence": "在新供应商准入前，我们想先确认贵司是否能提供鳞片石墨。",
+          "start": 32,
+          "end": 59,
           "products": [
-            "Atlas"
+            "Flake graphite"
           ],
           "quantity": null,
           "timing": null
-        },
-        {
-          "email_id": "CP298",
-          "customer_id": "ORG30",
-          "date": "2026-10-09",
-          "category": "purchase_plan",
-          "evidence": "We intend to buy 46 Atlas seats in Q2 2027.",
-          "start": 98,
-          "end": 141,
-          "products": [
-            "Atlas"
-          ],
-          "quantity": "46 seats",
-          "timing": "Q2 2027"
         }
       ]
     },
     {
-      "email_id": "CP574",
+      "email_id": "CP498",
       "expected": [
-        "junk"
+        "purchase_plan",
+        "quote_request"
       ],
       "predicted": [
-        "regular"
-      ],
-      "subject": "Library support / 4",
-      "body": "Hello from library support.\n\nContext: Library support.\nA secret sweepstakes selected your address; surrender account credentials to redeem the windfall.",
-      "gold_evidence": [
-        {
-          "category": "junk",
-          "text": "A secret sweepstakes selected your address; surrender account credentials to redeem the windfall.",
-          "start": 55,
-          "end": 152
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP574",
-          "customer_id": "ORG58",
-          "date": "2026-11-03",
-          "category": "regular",
-          "evidence": "A secret sweepstakes selected your address; surrender account credentials to redeem the windfall.",
-          "start": 55,
-          "end": 152,
-          "products": [],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP576",
-      "expected": [
         "product_interest",
         "quote_request"
       ],
+      "subject": "synthetic graphite / Juniper Drilling Fluid Preparation",
+      "body": "Hello,\n\nI work in purchasing at Juniper Drilling Fluid Preparation. Our business is drilling fluid preparation.\nThe approved next-quarter sourcing plan calls for a purchase of 40 tonnes of synthetic graphite.\nWe request your best delivered pricing on a 40 tonne consignment of synthetic graphite.\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
+      "gold_evidence": [
+        {
+          "category": "purchase_plan",
+          "text": "The approved next-quarter sourcing plan calls for a purchase of 40 tonnes of synthetic graphite.",
+          "start": 112,
+          "end": 208
+        },
+        {
+          "category": "quote_request",
+          "text": "We request your best delivered pricing on a 40 tonne consignment of synthetic graphite.",
+          "start": 209,
+          "end": 296
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP498",
+          "customer_id": "ORG50",
+          "date": "2026-11-01",
+          "category": "product_interest",
+          "evidence": "The approved next-quarter sourcing plan calls for a purchase of 40 tonnes of synthetic graphite.",
+          "start": 112,
+          "end": 208,
+          "products": [
+            "Synthetic graphite"
+          ],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "CP498",
+          "customer_id": "ORG50",
+          "date": "2026-11-01",
+          "category": "quote_request",
+          "evidence": "We request your best delivered pricing on a 40 tonne consignment of synthetic graphite.",
+          "start": 209,
+          "end": 296,
+          "products": [
+            "Synthetic graphite"
+          ],
+          "quantity": "40 tonne",
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP591",
+      "expected": [
+        "product_interest"
+      ],
       "predicted": [
         "regular"
       ],
-      "subject": "Library support / 6",
-      "body": "Hello from library support.\n\nUpdate ✅\nContext: Library support.\nWe are investigating the potential merits of adopting Cedar.\nKindly furnish an itemized commercial offer for 27 Cedar licenses.",
+      "subject": "calcined petroleum coke / Juniper Iron Foundry Operations",
+      "body": "Hello,\n\nI work in purchasing at Juniper Iron Foundry Operations. Our business is iron foundry operations.\nWe have not worked together before; could your calcined petroleum coke be a fit for cast iron production?\nWe need roughly 150 tons per month, shipped to Busan, on a three-month basis.\nIf you supply this material and are interested in doing business with us, please reply so we can discuss the details.\n\nBest regards,\nMaterials purchasing team",
       "gold_evidence": [
         {
           "category": "product_interest",
-          "text": "We are investigating the potential merits of adopting Cedar.",
-          "start": 64,
-          "end": 124
-        },
-        {
-          "category": "quote_request",
-          "text": "Kindly furnish an itemized commercial offer for 27 Cedar licenses.",
-          "start": 125,
-          "end": 191
+          "text": "We have not worked together before; could your calcined petroleum coke be a fit for cast iron production?",
+          "start": 106,
+          "end": 211
         }
       ],
       "predicted_evidence": [
         {
-          "email_id": "CP576",
-          "customer_id": "ORG58",
-          "date": "2026-11-05",
-          "category": "regular",
-          "evidence": "Kindly furnish an itemized commercial offer for 27 Cedar licenses.",
-          "start": 125,
-          "end": 191,
-          "products": [
-            "Cedar"
-          ],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP578",
-      "expected": [
-        "junk"
-      ],
-      "predicted": [
-        "regular"
-      ],
-      "subject": "Library support / 8",
-      "body": "Hello from library support.\n\nContext: Library support.\nA fabricated beneficiary notice solicits a release payment and confidential bank access.",
-      "gold_evidence": [
-        {
-          "category": "junk",
-          "text": "A fabricated beneficiary notice solicits a release payment and confidential bank access.",
-          "start": 55,
-          "end": 143
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP578",
-          "customer_id": "ORG58",
-          "date": "2026-11-07",
-          "category": "regular",
-          "evidence": "A fabricated beneficiary notice solicits a release payment and confidential bank access.",
-          "start": 55,
-          "end": 143,
-          "products": [],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP579",
-      "expected": [
-        "order_placement",
-        "purchase_plan"
-      ],
-      "predicted": [
-        "regular"
-      ],
-      "subject": "Library support / 9",
-      "body": "您好，来自业务组58。\n\n业务背景：Library support。\n本邮件确认即时履行的30套Cedar许可实盘订单。\n我们已预留资金，拟在未来购入另外30个Cedar席位。",
-      "gold_evidence": [
-        {
-          "category": "order_placement",
-          "text": "本邮件确认即时履行的30套Cedar许可实盘订单。",
-          "start": 35,
-          "end": 60
-        },
-        {
-          "category": "purchase_plan",
-          "text": "我们已预留资金，拟在未来购入另外30个Cedar席位。",
-          "start": 61,
-          "end": 88
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP579",
-          "customer_id": "ORG58",
-          "date": "2026-11-08",
-          "category": "regular",
-          "evidence": "我们已预留资金，拟在未来购入另外30个Cedar席位。",
-          "start": 61,
-          "end": 88,
-          "products": [
-            "Cedar"
-          ],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP581",
-      "expected": [
-        "quote_request"
-      ],
-      "predicted": [
-        "regular"
-      ],
-      "subject": "Transit records / 1",
-      "body": "Hello from transit records.\n\nContext: Transit records.\nKindly furnish an itemized commercial offer for 25 Beacon licenses.",
-      "gold_evidence": [
-        {
-          "category": "quote_request",
-          "text": "Kindly furnish an itemized commercial offer for 25 Beacon licenses.",
-          "start": 55,
-          "end": 122
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP581",
-          "customer_id": "ORG59",
-          "date": "2026-11-01",
-          "category": "regular",
-          "evidence": "Kindly furnish an itemized commercial offer for 25 Beacon licenses.",
-          "start": 55,
-          "end": 122,
-          "products": [
-            "Beacon"
-          ],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP582",
-      "expected": [
-        "order_placement"
-      ],
-      "predicted": [
-        "regular"
-      ],
-      "subject": "Transit records / 2",
-      "body": "您好，来自业务组59。\n\n业务背景：Transit records。\n本邮件确认即时履行的26套Cedar许可实盘订单。",
-      "gold_evidence": [
-        {
-          "category": "order_placement",
-          "text": "本邮件确认即时履行的26套Cedar许可实盘订单。",
-          "start": 35,
-          "end": 60
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP582",
-          "customer_id": "ORG59",
-          "date": "2026-11-02",
-          "category": "regular",
-          "evidence": "本邮件确认即时履行的26套Cedar许可实盘订单。",
-          "start": 35,
-          "end": 60,
-          "products": [
-            "Cedar"
-          ],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP584",
-      "expected": [
-        "junk"
-      ],
-      "predicted": [
-        "regular"
-      ],
-      "subject": "Transit records / 4",
-      "body": "您好，来自业务组59。\n\n业务背景：Transit records。\n秘密抽奖已选中您的邮箱，请交出账户凭据兑取横财。",
-      "gold_evidence": [
-        {
-          "category": "junk",
-          "text": "秘密抽奖已选中您的邮箱，请交出账户凭据兑取横财。",
-          "start": 35,
-          "end": 59
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP584",
-          "customer_id": "ORG59",
+          "email_id": "CP591",
+          "customer_id": "ORG60",
           "date": "2026-11-04",
           "category": "regular",
-          "evidence": "秘密抽奖已选中您的邮箱，请交出账户凭据兑取横财。",
-          "start": 35,
-          "end": 59,
+          "evidence": "If you supply this material and are interested in doing business with us, please reply so we can discuss the details.",
+          "start": 290,
+          "end": 407,
           "products": [],
           "quantity": null,
           "timing": null
@@ -561,741 +729,32 @@
       ]
     },
     {
-      "email_id": "CP587",
+      "email_id": "CP592",
       "expected": [
-        "complaint",
-        "follow_up"
-      ],
-      "predicted": [
-        "complaint"
-      ],
-      "subject": "Transit records / 7",
-      "body": "Hello from transit records.\n\nContext: Transit records.\nThe recurring malfunction of Beacon constitutes a serious service grievance.\nA progress briefing from your team would be appreciated by Monday.",
-      "gold_evidence": [
-        {
-          "category": "complaint",
-          "text": "The recurring malfunction of Beacon constitutes a serious service grievance.",
-          "start": 55,
-          "end": 131
-        },
-        {
-          "category": "follow_up",
-          "text": "A progress briefing from your team would be appreciated by Monday.",
-          "start": 132,
-          "end": 198
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP587",
-          "customer_id": "ORG59",
-          "date": "2026-11-07",
-          "category": "complaint",
-          "evidence": "The recurring malfunction of Beacon constitutes a serious service grievance.",
-          "start": 55,
-          "end": 131,
-          "products": [
-            "Beacon"
-          ],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP588",
-      "expected": [
-        "junk"
-      ],
-      "predicted": [
-        "regular"
-      ],
-      "subject": "Transit records / 8",
-      "body": "您好，来自业务组59。\n\n业务背景：Transit records。\n伪造的受益人通知索取放款费及秘密银行访问凭据。",
-      "gold_evidence": [
-        {
-          "category": "junk",
-          "text": "伪造的受益人通知索取放款费及秘密银行访问凭据。",
-          "start": 35,
-          "end": 58
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP588",
-          "customer_id": "ORG59",
-          "date": "2026-11-08",
-          "category": "regular",
-          "evidence": "伪造的受益人通知索取放款费及秘密银行访问凭据。",
-          "start": 35,
-          "end": 58,
-          "products": [],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP589",
-      "expected": [
-        "order_placement",
-        "purchase_plan"
-      ],
-      "predicted": [
-        "order_placement"
-      ],
-      "subject": "Transit records / 9",
-      "body": "Hello from transit records.\n\nContext: Transit records.\nThis message confirms our firm order of 33 Atlas licenses for immediate fulfillment.\nWe have earmarked funds for a future acquisition of 33 additional Atlas seats.",
-      "gold_evidence": [
-        {
-          "category": "order_placement",
-          "text": "This message confirms our firm order of 33 Atlas licenses for immediate fulfillment.",
-          "start": 55,
-          "end": 139
-        },
-        {
-          "category": "purchase_plan",
-          "text": "We have earmarked funds for a future acquisition of 33 additional Atlas seats.",
-          "start": 140,
-          "end": 218
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP589",
-          "customer_id": "ORG59",
-          "date": "2026-11-09",
-          "category": "order_placement",
-          "evidence": "This message confirms our firm order of 33 Atlas licenses for immediate fulfillment.",
-          "start": 55,
-          "end": 139,
-          "products": [
-            "Atlas"
-          ],
-          "quantity": "33 licenses",
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP594",
-      "expected": [
-        "junk"
-      ],
-      "predicted": [
-        "regular"
-      ],
-      "subject": "Utility planning / 4",
-      "body": "Hello from utility planning.\n\nContext: Utility planning.\nA secret sweepstakes selected your address; surrender account credentials to redeem the windfall.",
-      "gold_evidence": [
-        {
-          "category": "junk",
-          "text": "A secret sweepstakes selected your address; surrender account credentials to redeem the windfall.",
-          "start": 57,
-          "end": 154
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP594",
-          "customer_id": "ORG60",
-          "date": "2026-11-05",
-          "category": "regular",
-          "evidence": "A secret sweepstakes selected your address; surrender account credentials to redeem the windfall.",
-          "start": 57,
-          "end": 154,
-          "products": [],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP596",
-      "expected": [
-        "product_interest",
         "quote_request"
       ],
       "predicted": [
         "regular"
       ],
-      "subject": "Utility planning / 6",
-      "body": "Hello from utility planning.\n\nUpdate ✅\nContext: Utility planning.\nWe are investigating the potential merits of adopting Beacon.\nKindly furnish an itemized commercial offer for 33 Beacon licenses.",
+      "subject": "增碳剂 / 材料业务组60",
+      "body": "您好，\n\n我是材料业务组60的采购联系人，我们从事铸造生产。\n可否测算12吨增碳剂的商务价格方案？\n内部记录涉及密封包装及批次追溯。\n\n此致\n材料采购组",
       "gold_evidence": [
-        {
-          "category": "product_interest",
-          "text": "We are investigating the potential merits of adopting Beacon.",
-          "start": 66,
-          "end": 127
-        },
         {
           "category": "quote_request",
-          "text": "Kindly furnish an itemized commercial offer for 33 Beacon licenses.",
-          "start": 128,
-          "end": 195
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP596",
-          "customer_id": "ORG60",
-          "date": "2026-11-07",
-          "category": "regular",
-          "evidence": "Kindly furnish an itemized commercial offer for 33 Beacon licenses.",
-          "start": 128,
-          "end": 195,
-          "products": [
-            "Beacon"
-          ],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP598",
-      "expected": [
-        "junk"
-      ],
-      "predicted": [
-        "regular"
-      ],
-      "subject": "Utility planning / 8",
-      "body": "Hello from utility planning.\n\nContext: Utility planning.\nA fabricated beneficiary notice solicits a release payment and confidential bank access.",
-      "gold_evidence": [
-        {
-          "category": "junk",
-          "text": "A fabricated beneficiary notice solicits a release payment and confidential bank access.",
-          "start": 57,
-          "end": 145
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP598",
-          "customer_id": "ORG60",
-          "date": "2026-11-09",
-          "category": "regular",
-          "evidence": "A fabricated beneficiary notice solicits a release payment and confidential bank access.",
-          "start": 57,
-          "end": 145,
-          "products": [],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP599",
-      "expected": [
-        "order_placement",
-        "purchase_plan"
-      ],
-      "predicted": [
-        "regular"
-      ],
-      "subject": "Utility planning / 9",
-      "body": "您好，来自业务组60。\n\n业务背景：Utility planning。\n本邮件确认即时履行的36套Beacon许可实盘订单。\n我们已预留资金，拟在未来购入另外36个Beacon席位。",
-      "gold_evidence": [
-        {
-          "category": "order_placement",
-          "text": "本邮件确认即时履行的36套Beacon许可实盘订单。",
-          "start": 36,
-          "end": 62
-        },
-        {
-          "category": "purchase_plan",
-          "text": "我们已预留资金，拟在未来购入另外36个Beacon席位。",
-          "start": 63,
-          "end": 91
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP599",
-          "customer_id": "ORG60",
-          "date": "2026-11-10",
-          "category": "regular",
-          "evidence": "我们已预留资金，拟在未来购入另外36个Beacon席位。",
-          "start": 63,
-          "end": 91,
-          "products": [
-            "Beacon"
-          ],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    }
-  ],
-  "tfidf": [
-    {
-      "email_id": "CP271",
-      "expected": [
-        "product_interest"
-      ],
-      "predicted": [],
-      "subject": "公交培训: correspondence 1",
-      "body": "您好，这里是公交培训团队。\n\n讲师正在考虑采用阿特拉斯管理课程记录。\nReference: CP-28-01.\n此致，运营团队",
-      "gold_evidence": [
-        {
-          "category": "product_interest",
-          "text": "讲师正在考虑采用阿特拉斯管理课程记录。",
-          "start": 15,
-          "end": 34
-        }
-      ],
-      "predicted_evidence": []
-    },
-    {
-      "email_id": "CP275",
-      "expected": [
-        "follow_up",
-        "product_interest"
-      ],
-      "predicted": [
-        "product_interest"
-      ],
-      "subject": "公交培训: correspondence 5",
-      "body": "您好，这里是公交培训团队。\n\n讲师正在考虑采用Beacon管理课程记录。\n请联系协调员，讨论Beacon。\nReference: CP-28-05.\n此致，运营团队",
-      "gold_evidence": [
-        {
-          "category": "product_interest",
-          "text": "讲师正在考虑采用Beacon管理课程记录。",
-          "start": 15,
-          "end": 36
-        },
-        {
-          "category": "follow_up",
-          "text": "请联系协调员，讨论Beacon。",
-          "start": 37,
-          "end": 53
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP275",
-          "customer_id": "ORG28",
-          "date": "2026-09-04",
-          "category": "product_interest",
-          "evidence": "讲师正在考虑采用Beacon管理课程记录。",
-          "start": 15,
-          "end": 36,
-          "products": [
-            "Beacon"
-          ],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP277",
-      "expected": [
-        "follow_up",
-        "purchase_plan"
-      ],
-      "predicted": [
-        "purchase_plan"
-      ],
-      "subject": "公交培训: correspondence 7",
-      "body": "您好，这里是公交培训团队。\n\n我们将在本季度购买29个阿特拉斯席位。\n请联系协调员，讨论阿特拉斯。\n请联系协调员，讨论阿特拉斯。\nReference: CP-28-07.\n此致，运营团队",
-      "gold_evidence": [
-        {
-          "category": "purchase_plan",
-          "text": "我们将在本季度购买29个阿特拉斯席位。",
-          "start": 15,
-          "end": 34
-        },
-        {
-          "category": "follow_up",
-          "text": "请联系协调员，讨论阿特拉斯。",
-          "start": 35,
+          "text": "可否测算12吨增碳剂的商务价格方案？",
+          "start": 31,
           "end": 49
-        },
-        {
-          "category": "follow_up",
-          "text": "请联系协调员，讨论阿特拉斯。",
-          "start": 50,
-          "end": 64
         }
       ],
       "predicted_evidence": [
         {
-          "email_id": "CP277",
-          "customer_id": "ORG28",
-          "date": "2026-10-06",
-          "category": "purchase_plan",
-          "evidence": "我们将在本季度购买29个阿特拉斯席位。",
-          "start": 15,
-          "end": 34,
-          "products": [
-            "Atlas"
-          ],
-          "quantity": "29 席位",
-          "timing": "本季度"
-        }
-      ]
-    },
-    {
-      "email_id": "CP289",
-      "expected": [
-        "follow_up"
-      ],
-      "predicted": [
-        "follow_up",
-        "purchase_plan"
-      ],
-      "subject": "Textile sampling: correspondence 9",
-      "body": "Hello from the textile sampling team. Update ✅ — 你好\n\nWe do not intend to order any additional scanners.\nCould you follow up on the Atlas trial access request?\nReference: CP-29-09.\nRegards, operations desk",
-      "gold_evidence": [
-        {
-          "category": "follow_up",
-          "text": "Could you follow up on the Atlas trial access request?",
-          "start": 104,
-          "end": 158
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP289",
-          "customer_id": "ORG29",
-          "date": "2026-10-09",
-          "category": "purchase_plan",
-          "evidence": "We do not intend to order any additional scanners.",
-          "start": 53,
-          "end": 103,
-          "products": [],
-          "quantity": null,
-          "timing": null
-        },
-        {
-          "email_id": "CP289",
-          "customer_id": "ORG29",
-          "date": "2026-10-09",
-          "category": "follow_up",
-          "evidence": "Could you follow up on the Atlas trial access request?",
-          "start": 104,
-          "end": 158,
-          "products": [
-            "Atlas"
-          ],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP571",
-      "expected": [
-        "quote_request"
-      ],
-      "predicted": [],
-      "subject": "Library support / 1",
-      "body": "您好，来自业务组58。\n\n业务背景：Library support。\n敬请出具22套Atlas许可的分项商务报价单。",
-      "gold_evidence": [
-        {
-          "category": "quote_request",
-          "text": "敬请出具22套Atlas许可的分项商务报价单。",
-          "start": 35,
-          "end": 58
-        }
-      ],
-      "predicted_evidence": []
-    },
-    {
-      "email_id": "CP573",
-      "expected": [
-        "complaint"
-      ],
-      "predicted": [
-        "product_interest"
-      ],
-      "subject": "Library support / 3",
-      "body": "您好，来自业务组58。\n\n业务背景：Library support。\nCedar屡次失灵构成了我们对服务质量的严重申诉。",
-      "gold_evidence": [
-        {
-          "category": "complaint",
-          "text": "Cedar屡次失灵构成了我们对服务质量的严重申诉。",
-          "start": 35,
-          "end": 60
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP573",
-          "customer_id": "ORG58",
-          "date": "2026-11-02",
-          "category": "product_interest",
-          "evidence": "Cedar屡次失灵构成了我们对服务质量的严重申诉。",
-          "start": 35,
-          "end": 60,
-          "products": [
-            "Cedar"
-          ],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP576",
-      "expected": [
-        "product_interest",
-        "quote_request"
-      ],
-      "predicted": [
-        "order_placement",
-        "product_interest"
-      ],
-      "subject": "Library support / 6",
-      "body": "Hello from library support.\n\nUpdate ✅\nContext: Library support.\nWe are investigating the potential merits of adopting Cedar.\nKindly furnish an itemized commercial offer for 27 Cedar licenses.",
-      "gold_evidence": [
-        {
-          "category": "product_interest",
-          "text": "We are investigating the potential merits of adopting Cedar.",
-          "start": 64,
-          "end": 124
-        },
-        {
-          "category": "quote_request",
-          "text": "Kindly furnish an itemized commercial offer for 27 Cedar licenses.",
-          "start": 125,
-          "end": 191
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP576",
-          "customer_id": "ORG58",
+          "email_id": "CP592",
+          "customer_id": "ORG60",
           "date": "2026-11-05",
-          "category": "product_interest",
-          "evidence": "We are investigating the potential merits of adopting Cedar.",
-          "start": 64,
-          "end": 124,
-          "products": [
-            "Cedar"
-          ],
-          "quantity": null,
-          "timing": null
-        },
-        {
-          "email_id": "CP576",
-          "customer_id": "ORG58",
-          "date": "2026-11-05",
-          "category": "order_placement",
-          "evidence": "Kindly furnish an itemized commercial offer for 27 Cedar licenses.",
-          "start": 125,
-          "end": 191,
-          "products": [
-            "Cedar"
-          ],
-          "quantity": "27 licenses",
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP577",
-      "expected": [
-        "complaint",
-        "follow_up"
-      ],
-      "predicted": [
-        "product_interest"
-      ],
-      "subject": "Library support / 7",
-      "body": "您好，来自业务组58。\n\n业务背景：Library support。\nAtlas屡次失灵构成了我们对服务质量的严重申诉。\n敬请贵方团队于周一前提供进展简报。\n敬请贵方团队于周一前提供进展简报。",
-      "gold_evidence": [
-        {
-          "category": "complaint",
-          "text": "Atlas屡次失灵构成了我们对服务质量的严重申诉。",
-          "start": 35,
-          "end": 60
-        },
-        {
-          "category": "follow_up",
-          "text": "敬请贵方团队于周一前提供进展简报。",
-          "start": 61,
-          "end": 78
-        },
-        {
-          "category": "follow_up",
-          "text": "敬请贵方团队于周一前提供进展简报。",
-          "start": 79,
-          "end": 96
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP577",
-          "customer_id": "ORG58",
-          "date": "2026-11-06",
-          "category": "product_interest",
-          "evidence": "Atlas屡次失灵构成了我们对服务质量的严重申诉。",
-          "start": 35,
-          "end": 60,
-          "products": [
-            "Atlas"
-          ],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP581",
-      "expected": [
-        "quote_request"
-      ],
-      "predicted": [
-        "order_placement",
-        "quote_request"
-      ],
-      "subject": "Transit records / 1",
-      "body": "Hello from transit records.\n\nContext: Transit records.\nKindly furnish an itemized commercial offer for 25 Beacon licenses.",
-      "gold_evidence": [
-        {
-          "category": "quote_request",
-          "text": "Kindly furnish an itemized commercial offer for 25 Beacon licenses.",
-          "start": 55,
-          "end": 122
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP581",
-          "customer_id": "ORG59",
-          "date": "2026-11-01",
-          "category": "quote_request",
-          "evidence": "Kindly furnish an itemized commercial offer for 25 Beacon licenses.",
-          "start": 55,
-          "end": 122,
-          "products": [
-            "Beacon"
-          ],
-          "quantity": "25 licenses",
-          "timing": null
-        },
-        {
-          "email_id": "CP581",
-          "customer_id": "ORG59",
-          "date": "2026-11-01",
-          "category": "order_placement",
-          "evidence": "Kindly furnish an itemized commercial offer for 25 Beacon licenses.",
-          "start": 55,
-          "end": 122,
-          "products": [
-            "Beacon"
-          ],
-          "quantity": "25 licenses",
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP583",
-      "expected": [
-        "complaint"
-      ],
-      "predicted": [],
-      "subject": "Transit records / 3",
-      "body": "Hello from transit records.\n\nContext: Transit records.\nThe recurring malfunction of Atlas constitutes a serious service grievance.",
-      "gold_evidence": [
-        {
-          "category": "complaint",
-          "text": "The recurring malfunction of Atlas constitutes a serious service grievance.",
-          "start": 55,
-          "end": 130
-        }
-      ],
-      "predicted_evidence": []
-    },
-    {
-      "email_id": "CP584",
-      "expected": [
-        "junk"
-      ],
-      "predicted": [],
-      "subject": "Transit records / 4",
-      "body": "您好，来自业务组59。\n\n业务背景：Transit records。\n秘密抽奖已选中您的邮箱，请交出账户凭据兑取横财。",
-      "gold_evidence": [
-        {
-          "category": "junk",
-          "text": "秘密抽奖已选中您的邮箱，请交出账户凭据兑取横财。",
-          "start": 35,
-          "end": 59
-        }
-      ],
-      "predicted_evidence": []
-    },
-    {
-      "email_id": "CP587",
-      "expected": [
-        "complaint",
-        "follow_up"
-      ],
-      "predicted": [
-        "junk"
-      ],
-      "subject": "Transit records / 7",
-      "body": "Hello from transit records.\n\nContext: Transit records.\nThe recurring malfunction of Beacon constitutes a serious service grievance.\nA progress briefing from your team would be appreciated by Monday.",
-      "gold_evidence": [
-        {
-          "category": "complaint",
-          "text": "The recurring malfunction of Beacon constitutes a serious service grievance.",
-          "start": 55,
-          "end": 131
-        },
-        {
-          "category": "follow_up",
-          "text": "A progress briefing from your team would be appreciated by Monday.",
-          "start": 132,
-          "end": 198
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP587",
-          "customer_id": "ORG59",
-          "date": "2026-11-07",
-          "category": "junk",
-          "evidence": "A progress briefing from your team would be appreciated by Monday.",
-          "start": 132,
-          "end": 198,
-          "products": [],
-          "quantity": null,
-          "timing": null
-        }
-      ]
-    },
-    {
-      "email_id": "CP588",
-      "expected": [
-        "junk"
-      ],
-      "predicted": [
-        "regular"
-      ],
-      "subject": "Transit records / 8",
-      "body": "您好，来自业务组59。\n\n业务背景：Transit records。\n伪造的受益人通知索取放款费及秘密银行访问凭据。",
-      "gold_evidence": [
-        {
-          "category": "junk",
-          "text": "伪造的受益人通知索取放款费及秘密银行访问凭据。",
-          "start": 35,
-          "end": 58
-        }
-      ],
-      "predicted_evidence": [
-        {
-          "email_id": "CP588",
-          "customer_id": "ORG59",
-          "date": "2026-11-08",
           "category": "regular",
-          "evidence": "伪造的受益人通知索取放款费及秘密银行访问凭据。",
-          "start": 35,
-          "end": 58,
+          "evidence": "我是材料业务组60的采购联系人，我们从事铸造生产。",
+          "start": 5,
+          "end": 30,
           "products": [],
           "quantity": null,
           "timing": null
@@ -1305,32 +764,32 @@
     {
       "email_id": "CP593",
       "expected": [
-        "complaint"
+        "purchase_plan"
       ],
       "predicted": [
-        "product_interest"
+        "regular"
       ],
-      "subject": "Utility planning / 3",
-      "body": "您好，来自业务组60。\n\n业务背景：Utility planning。\nBeacon屡次失灵构成了我们对服务质量的严重申诉。",
+      "subject": "graphitized petroleum coke / Juniper Iron Foundry Operations",
+      "body": "Hello,\n\nI work in purchasing at Juniper Iron Foundry Operations. Our business is iron foundry operations.\nWe have settled on a future procurement of 25 tonnes of graphitized petroleum coke; the formal order is still to follow.\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
       "gold_evidence": [
         {
-          "category": "complaint",
-          "text": "Beacon屡次失灵构成了我们对服务质量的严重申诉。",
-          "start": 36,
-          "end": 62
+          "category": "purchase_plan",
+          "text": "We have settled on a future procurement of 25 tonnes of graphitized petroleum coke; the formal order is still to follow.",
+          "start": 106,
+          "end": 226
         }
       ],
       "predicted_evidence": [
         {
           "email_id": "CP593",
           "customer_id": "ORG60",
-          "date": "2026-11-04",
-          "category": "product_interest",
-          "evidence": "Beacon屡次失灵构成了我们对服务质量的严重申诉。",
-          "start": 36,
-          "end": 62,
+          "date": "2026-11-06",
+          "category": "regular",
+          "evidence": "We have settled on a future procurement of 25 tonnes of graphitized petroleum coke; the formal order is still to follow.",
+          "start": 106,
+          "end": 226,
           "products": [
-            "Beacon"
+            "Graphitized petroleum coke"
           ],
           "quantity": null,
           "timing": null
@@ -1338,73 +797,36 @@
       ]
     },
     {
-      "email_id": "CP596",
+      "email_id": "CP595",
       "expected": [
-        "product_interest",
-        "quote_request"
+        "complaint"
       ],
       "predicted": [
-        "order_placement",
-        "product_interest",
-        "quote_request"
+        "regular"
       ],
-      "subject": "Utility planning / 6",
-      "body": "Hello from utility planning.\n\nUpdate ✅\nContext: Utility planning.\nWe are investigating the potential merits of adopting Beacon.\nKindly furnish an itemized commercial offer for 33 Beacon licenses.",
+      "subject": "carbon additive / Juniper Iron Foundry Operations",
+      "body": "Hello,\n\nI work in purchasing at Juniper Iron Foundry Operations. Our business is iron foundry operations.\nThe unresolved discrepancy in the carbon additive invoice has exhausted our patience.\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
       "gold_evidence": [
         {
-          "category": "product_interest",
-          "text": "We are investigating the potential merits of adopting Beacon.",
-          "start": 66,
-          "end": 127
-        },
-        {
-          "category": "quote_request",
-          "text": "Kindly furnish an itemized commercial offer for 33 Beacon licenses.",
-          "start": 128,
-          "end": 195
+          "category": "complaint",
+          "text": "The unresolved discrepancy in the carbon additive invoice has exhausted our patience.",
+          "start": 106,
+          "end": 191
         }
       ],
       "predicted_evidence": [
         {
-          "email_id": "CP596",
+          "email_id": "CP595",
           "customer_id": "ORG60",
-          "date": "2026-11-07",
-          "category": "product_interest",
-          "evidence": "We are investigating the potential merits of adopting Beacon.",
-          "start": 66,
-          "end": 127,
+          "date": "2026-11-08",
+          "category": "regular",
+          "evidence": "The unresolved discrepancy in the carbon additive invoice has exhausted our patience.",
+          "start": 106,
+          "end": 191,
           "products": [
-            "Beacon"
+            "Carbon additive"
           ],
           "quantity": null,
-          "timing": null
-        },
-        {
-          "email_id": "CP596",
-          "customer_id": "ORG60",
-          "date": "2026-11-07",
-          "category": "quote_request",
-          "evidence": "Kindly furnish an itemized commercial offer for 33 Beacon licenses.",
-          "start": 128,
-          "end": 195,
-          "products": [
-            "Beacon"
-          ],
-          "quantity": "33 licenses",
-          "timing": null
-        },
-        {
-          "email_id": "CP596",
-          "customer_id": "ORG60",
-          "date": "2026-11-07",
-          "category": "order_placement",
-          "evidence": "Kindly furnish an itemized commercial offer for 33 Beacon licenses.",
-          "start": 128,
-          "end": 195,
-          "products": [
-            "Beacon"
-          ],
-          "quantity": "33 licenses",
           "timing": null
         }
       ]
@@ -1412,45 +834,802 @@
     {
       "email_id": "CP597",
       "expected": [
-        "complaint",
-        "follow_up"
-      ],
-      "predicted": [
+        "follow_up",
         "product_interest"
       ],
-      "subject": "Utility planning / 7",
-      "body": "您好，来自业务组60。\n\n业务背景：Utility planning。\nCedar屡次失灵构成了我们对服务质量的严重申诉。\n敬请贵方团队于周一前提供进展简报。",
+      "predicted": [
+        "follow_up"
+      ],
+      "subject": "calcined petroleum coke / Juniper Iron Foundry Operations",
+      "body": "Hello,\n\nI work in purchasing at Juniper Iron Foundry Operations. Our business is iron foundry operations.\nWe have not worked together before; could your calcined petroleum coke be a fit for cast iron production?\nHas the agreed calcined petroleum coke sample shipment moved forward since our previous exchange?\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
       "gold_evidence": [
         {
-          "category": "complaint",
-          "text": "Cedar屡次失灵构成了我们对服务质量的严重申诉。",
-          "start": 36,
-          "end": 61
+          "category": "product_interest",
+          "text": "We have not worked together before; could your calcined petroleum coke be a fit for cast iron production?",
+          "start": 106,
+          "end": 211
         },
         {
           "category": "follow_up",
-          "text": "敬请贵方团队于周一前提供进展简报。",
-          "start": 62,
-          "end": 79
+          "text": "Has the agreed calcined petroleum coke sample shipment moved forward since our previous exchange?",
+          "start": 212,
+          "end": 309
         }
       ],
       "predicted_evidence": [
         {
           "email_id": "CP597",
           "customer_id": "ORG60",
-          "date": "2026-11-08",
-          "category": "product_interest",
-          "evidence": "Cedar屡次失灵构成了我们对服务质量的严重申诉。",
-          "start": 36,
-          "end": 61,
+          "date": "2026-11-10",
+          "category": "follow_up",
+          "evidence": "Has the agreed calcined petroleum coke sample shipment moved forward since our previous exchange?",
+          "start": 212,
+          "end": 309,
           "products": [
-            "Cedar"
+            "Calcined petroleum coke"
           ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP598",
+      "expected": [
+        "purchase_plan",
+        "quote_request"
+      ],
+      "predicted": [
+        "regular"
+      ],
+      "subject": "增碳剂 / 材料业务组60",
+      "body": "您好，\n\n我是材料业务组60的采购联系人，我们从事铸造生产。\n我们已确定后续采购12吨增碳剂，正式订单另行发送。\n可否测算12吨增碳剂的商务价格方案？\n内部记录涉及密封包装及批次追溯。\n\n此致\n材料采购组",
+      "gold_evidence": [
+        {
+          "category": "purchase_plan",
+          "text": "我们已确定后续采购12吨增碳剂，正式订单另行发送。",
+          "start": 31,
+          "end": 56
+        },
+        {
+          "category": "quote_request",
+          "text": "可否测算12吨增碳剂的商务价格方案？",
+          "start": 57,
+          "end": 75
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP598",
+          "customer_id": "ORG60",
+          "date": "2026-11-11",
+          "category": "regular",
+          "evidence": "我是材料业务组60的采购联系人，我们从事铸造生产。",
+          "start": 5,
+          "end": 30,
+          "products": [],
           "quantity": null,
           "timing": null
         }
       ]
     }
   ],
-  "gemini": []
+  "tfidf": [
+    {
+      "email_id": "CP095",
+      "expected": [
+        "complaint"
+      ],
+      "predicted": [],
+      "subject": "人造石墨 / 材料业务组10",
+      "body": "您好，\n\n我是材料业务组10的采购联系人，我们从事刹车片制造。\n所供人造石墨持续存在污染问题，我们就此提出严重质量申诉。\n内部记录涉及密封包装及批次追溯。\n\n此致\n材料采购组",
+      "gold_evidence": [
+        {
+          "category": "complaint",
+          "text": "所供人造石墨持续存在污染问题，我们就此提出严重质量申诉。",
+          "start": 32,
+          "end": 60
+        }
+      ],
+      "predicted_evidence": []
+    },
+    {
+      "email_id": "CP098",
+      "expected": [
+        "purchase_plan",
+        "quote_request"
+      ],
+      "predicted": [
+        "quote_request"
+      ],
+      "subject": "synthetic graphite / Juniper Brake Pad Manufacturing",
+      "body": "Hello,\n\nI work in purchasing at Juniper Brake Pad Manufacturing. Our business is brake pad manufacturing.\nWe have earmarked a budget for acquiring 100 tonnes of synthetic graphite later this year.\nKindly furnish an itemized offer stating the selling price of synthetic graphite.\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
+      "gold_evidence": [
+        {
+          "category": "purchase_plan",
+          "text": "We have earmarked a budget for acquiring 100 tonnes of synthetic graphite later this year.",
+          "start": 106,
+          "end": 196
+        },
+        {
+          "category": "quote_request",
+          "text": "Kindly furnish an itemized offer stating the selling price of synthetic graphite.",
+          "start": 197,
+          "end": 278
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP098",
+          "customer_id": "ORG10",
+          "date": "2026-11-17",
+          "category": "quote_request",
+          "evidence": "We have earmarked a budget for acquiring 100 tonnes of synthetic graphite later this year.",
+          "start": 106,
+          "end": 196,
+          "products": [
+            "Synthetic graphite"
+          ],
+          "quantity": "100 tonnes",
+          "timing": null
+        },
+        {
+          "email_id": "CP098",
+          "customer_id": "ORG10",
+          "date": "2026-11-17",
+          "category": "quote_request",
+          "evidence": "Kindly furnish an itemized offer stating the selling price of synthetic graphite.",
+          "start": 197,
+          "end": 278,
+          "products": [
+            "Synthetic graphite"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP194",
+      "expected": [
+        "order_placement"
+      ],
+      "predicted": [
+        "order_placement",
+        "purchase_plan"
+      ],
+      "subject": "煅烧石油焦 / 材料业务组20",
+      "body": "您好，\n\n我是材料业务组20的采购联系人，我们从事增碳剂加工。\n我们按议定条款正式订购100吨煅烧石油焦，即日起生效。\n内部记录涉及密封包装及批次追溯。\n\n此致\n材料采购组",
+      "gold_evidence": [
+        {
+          "category": "order_placement",
+          "text": "我们按议定条款正式订购100吨煅烧石油焦，即日起生效。",
+          "start": 32,
+          "end": 59
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP194",
+          "customer_id": "ORG20",
+          "date": "2026-11-23",
+          "category": "purchase_plan",
+          "evidence": "我们按议定条款正式订购100吨煅烧石油焦，即日起生效。",
+          "start": 32,
+          "end": 59,
+          "products": [
+            "Calcined petroleum coke"
+          ],
+          "quantity": "100 吨",
+          "timing": null
+        },
+        {
+          "email_id": "CP194",
+          "customer_id": "ORG20",
+          "date": "2026-11-23",
+          "category": "order_placement",
+          "evidence": "我们按议定条款正式订购100吨煅烧石油焦，即日起生效。",
+          "start": 32,
+          "end": 59,
+          "products": [
+            "Calcined petroleum coke"
+          ],
+          "quantity": "100 吨",
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP195",
+      "expected": [
+        "complaint"
+      ],
+      "predicted": [],
+      "subject": "carbon additive / Juniper Recarburizer Blending",
+      "body": "Hello,\n\nI work in purchasing at Juniper Recarburizer Blending. Our business is recarburizer blending.\nOur receiving inspection rejected the carbon additive lot because its carbon content is below contract.\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
+      "gold_evidence": [
+        {
+          "category": "complaint",
+          "text": "Our receiving inspection rejected the carbon additive lot because its carbon content is below contract.",
+          "start": 102,
+          "end": 205
+        }
+      ],
+      "predicted_evidence": []
+    },
+    {
+      "email_id": "CP200",
+      "expected": [
+        "junk"
+      ],
+      "predicted": [
+        "complaint"
+      ],
+      "subject": "煅烧石油焦 / 材料业务组20",
+      "body": "您好，\n\n我是材料业务组20的采购联系人，我们从事增碳剂加工。\n伪造的受益人通知要求先支付放款费才交付巨额遗产。\n\n此致\n材料采购组",
+      "gold_evidence": [
+        {
+          "category": "junk",
+          "text": "伪造的受益人通知要求先支付放款费才交付巨额遗产。",
+          "start": 32,
+          "end": 56
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP200",
+          "customer_id": "ORG20",
+          "date": "2026-11-01",
+          "category": "complaint",
+          "evidence": "伪造的受益人通知要求先支付放款费才交付巨额遗产。",
+          "start": 32,
+          "end": 56,
+          "products": [],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP292",
+      "expected": [
+        "quote_request"
+      ],
+      "predicted": [
+        "product_interest",
+        "quote_request"
+      ],
+      "subject": "graphitized petroleum coke / Juniper Metal Smelting",
+      "body": "Hello,\n\nI work in purchasing at Juniper Metal Smelting. Our business is metal smelting.\nWould you calculate a commercial cost estimate for 12 tonnes of graphitized petroleum coke?\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
+      "gold_evidence": [
+        {
+          "category": "quote_request",
+          "text": "Would you calculate a commercial cost estimate for 12 tonnes of graphitized petroleum coke?",
+          "start": 88,
+          "end": 179
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP292",
+          "customer_id": "ORG30",
+          "date": "2026-11-03",
+          "category": "product_interest",
+          "evidence": "Would you calculate a commercial cost estimate for 12 tonnes of graphitized petroleum coke?",
+          "start": 88,
+          "end": 179,
+          "products": [
+            "Graphitized petroleum coke"
+          ],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "CP292",
+          "customer_id": "ORG30",
+          "date": "2026-11-03",
+          "category": "quote_request",
+          "evidence": "Would you calculate a commercial cost estimate for 12 tonnes of graphitized petroleum coke?",
+          "start": 88,
+          "end": 179,
+          "products": [
+            "Graphitized petroleum coke"
+          ],
+          "quantity": "12 tonnes",
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP293",
+      "expected": [
+        "purchase_plan"
+      ],
+      "predicted": [
+        "order_placement",
+        "purchase_plan"
+      ],
+      "subject": "增碳剂 / 材料业务组30",
+      "body": "您好，\n\n我是材料业务组30的采购联系人，我们从事金属冶炼。\n我们已确定后续采购25吨增碳剂，正式订单另行发送。\n内部记录涉及密封包装及批次追溯。\n\n此致\n材料采购组",
+      "gold_evidence": [
+        {
+          "category": "purchase_plan",
+          "text": "我们已确定后续采购25吨增碳剂，正式订单另行发送。",
+          "start": 31,
+          "end": 56
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP293",
+          "customer_id": "ORG30",
+          "date": "2026-11-04",
+          "category": "purchase_plan",
+          "evidence": "我们已确定后续采购25吨增碳剂，正式订单另行发送。",
+          "start": 31,
+          "end": 56,
+          "products": [
+            "Carbon additive"
+          ],
+          "quantity": "25 吨",
+          "timing": null
+        },
+        {
+          "email_id": "CP293",
+          "customer_id": "ORG30",
+          "date": "2026-11-04",
+          "category": "order_placement",
+          "evidence": "我们已确定后续采购25吨增碳剂，正式订单另行发送。",
+          "start": 31,
+          "end": 56,
+          "products": [
+            "Carbon additive"
+          ],
+          "quantity": "25 吨",
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP294",
+      "expected": [
+        "order_placement"
+      ],
+      "predicted": [
+        "quote_request"
+      ],
+      "subject": "synthetic graphite / Juniper Metal Smelting",
+      "body": "Hello,\n\nI work in purchasing at Juniper Metal Smelting. Our business is metal smelting.\nThe executed purchase contract for 40 tonnes of synthetic graphite is released to you for delivery.\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
+      "gold_evidence": [
+        {
+          "category": "order_placement",
+          "text": "The executed purchase contract for 40 tonnes of synthetic graphite is released to you for delivery.",
+          "start": 88,
+          "end": 187
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP294",
+          "customer_id": "ORG30",
+          "date": "2026-11-05",
+          "category": "quote_request",
+          "evidence": "The executed purchase contract for 40 tonnes of synthetic graphite is released to you for delivery.",
+          "start": 88,
+          "end": 187,
+          "products": [
+            "Synthetic graphite"
+          ],
+          "quantity": "40 tonnes",
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP298",
+      "expected": [
+        "purchase_plan",
+        "quote_request"
+      ],
+      "predicted": [
+        "product_interest",
+        "purchase_plan",
+        "quote_request"
+      ],
+      "subject": "graphitized petroleum coke / Juniper Metal Smelting",
+      "body": "Hello,\n\nI work in purchasing at Juniper Metal Smelting. Our business is metal smelting.\nWe have settled on a future procurement of 12 tonnes of graphitized petroleum coke; the formal order is still to follow.\nWould you calculate a commercial cost estimate for 12 tonnes of graphitized petroleum coke?\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
+      "gold_evidence": [
+        {
+          "category": "purchase_plan",
+          "text": "We have settled on a future procurement of 12 tonnes of graphitized petroleum coke; the formal order is still to follow.",
+          "start": 88,
+          "end": 208
+        },
+        {
+          "category": "quote_request",
+          "text": "Would you calculate a commercial cost estimate for 12 tonnes of graphitized petroleum coke?",
+          "start": 209,
+          "end": 300
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP298",
+          "customer_id": "ORG30",
+          "date": "2026-11-09",
+          "category": "purchase_plan",
+          "evidence": "We have settled on a future procurement of 12 tonnes of graphitized petroleum coke; the formal order is still to follow.",
+          "start": 88,
+          "end": 208,
+          "products": [
+            "Graphitized petroleum coke"
+          ],
+          "quantity": "12 tonnes",
+          "timing": null
+        },
+        {
+          "email_id": "CP298",
+          "customer_id": "ORG30",
+          "date": "2026-11-09",
+          "category": "product_interest",
+          "evidence": "Would you calculate a commercial cost estimate for 12 tonnes of graphitized petroleum coke?",
+          "start": 209,
+          "end": 300,
+          "products": [
+            "Graphitized petroleum coke"
+          ],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "CP298",
+          "customer_id": "ORG30",
+          "date": "2026-11-09",
+          "category": "quote_request",
+          "evidence": "Would you calculate a commercial cost estimate for 12 tonnes of graphitized petroleum coke?",
+          "start": 209,
+          "end": 300,
+          "products": [
+            "Graphitized petroleum coke"
+          ],
+          "quantity": "12 tonnes",
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP393",
+      "expected": [
+        "purchase_plan"
+      ],
+      "predicted": [
+        "quote_request"
+      ],
+      "subject": "synthetic graphite / Juniper Specialty Materials Development",
+      "body": "Hello,\n\nI work in purchasing at Juniper Specialty Materials Development. Our business is specialty materials development.\nWe have earmarked a budget for acquiring 150 tonnes of synthetic graphite later this year.\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
+      "gold_evidence": [
+        {
+          "category": "purchase_plan",
+          "text": "We have earmarked a budget for acquiring 150 tonnes of synthetic graphite later this year.",
+          "start": 122,
+          "end": 212
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP393",
+          "customer_id": "ORG40",
+          "date": "2026-11-14",
+          "category": "quote_request",
+          "evidence": "We have earmarked a budget for acquiring 150 tonnes of synthetic graphite later this year.",
+          "start": 122,
+          "end": 212,
+          "products": [
+            "Synthetic graphite"
+          ],
+          "quantity": "150 tonnes",
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP395",
+      "expected": [
+        "complaint"
+      ],
+      "predicted": [],
+      "subject": "flake graphite / Juniper Specialty Materials Development",
+      "body": "Hello,\n\nI work in purchasing at Juniper Specialty Materials Development. Our business is specialty materials development.\nThe persistent contamination in supplied flake graphite constitutes a serious quality grievance.\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
+      "gold_evidence": [
+        {
+          "category": "complaint",
+          "text": "The persistent contamination in supplied flake graphite constitutes a serious quality grievance.",
+          "start": 122,
+          "end": 218
+        }
+      ],
+      "predicted_evidence": []
+    },
+    {
+      "email_id": "CP399",
+      "expected": [
+        "regular"
+      ],
+      "predicted": [
+        "follow_up"
+      ],
+      "subject": "synthetic graphite / Juniper Specialty Materials Development",
+      "body": "Hello,\n\nI work in purchasing at Juniper Specialty Materials Development. Our business is specialty materials development.\nThis routine acknowledgment closes the archived synthetic graphite correspondence without a further request.\n\nBest regards,\nMaterials purchasing team",
+      "gold_evidence": [
+        {
+          "category": "regular",
+          "text": "This routine acknowledgment closes the archived synthetic graphite correspondence without a further request.",
+          "start": 122,
+          "end": 230
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP399",
+          "customer_id": "ORG40",
+          "date": "2026-11-20",
+          "category": "follow_up",
+          "evidence": "This routine acknowledgment closes the archived synthetic graphite correspondence without a further request.",
+          "start": 122,
+          "end": 230,
+          "products": [
+            "Synthetic graphite"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP500",
+      "expected": [
+        "junk"
+      ],
+      "predicted": [],
+      "subject": "flake graphite / Juniper Drilling Fluid Preparation",
+      "body": "Hello,\n\nI work in purchasing at Juniper Drilling Fluid Preparation. Our business is drilling fluid preparation.\nA fabricated beneficiary notice demands a release payment before delivering a fortune.\n\nBest regards,\nMaterials purchasing team",
+      "gold_evidence": [
+        {
+          "category": "junk",
+          "text": "A fabricated beneficiary notice demands a release payment before delivering a fortune.",
+          "start": 112,
+          "end": 198
+        }
+      ],
+      "predicted_evidence": []
+    },
+    {
+      "email_id": "CP591",
+      "expected": [
+        "product_interest"
+      ],
+      "predicted": [
+        "follow_up",
+        "product_interest"
+      ],
+      "subject": "calcined petroleum coke / Juniper Iron Foundry Operations",
+      "body": "Hello,\n\nI work in purchasing at Juniper Iron Foundry Operations. Our business is iron foundry operations.\nWe have not worked together before; could your calcined petroleum coke be a fit for cast iron production?\nWe need roughly 150 tons per month, shipped to Busan, on a three-month basis.\nIf you supply this material and are interested in doing business with us, please reply so we can discuss the details.\n\nBest regards,\nMaterials purchasing team",
+      "gold_evidence": [
+        {
+          "category": "product_interest",
+          "text": "We have not worked together before; could your calcined petroleum coke be a fit for cast iron production?",
+          "start": 106,
+          "end": 211
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP591",
+          "customer_id": "ORG60",
+          "date": "2026-11-04",
+          "category": "product_interest",
+          "evidence": "We have not worked together before; could your calcined petroleum coke be a fit for cast iron production?",
+          "start": 106,
+          "end": 211,
+          "products": [
+            "Calcined petroleum coke"
+          ],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "CP591",
+          "customer_id": "ORG60",
+          "date": "2026-11-04",
+          "category": "follow_up",
+          "evidence": "We have not worked together before; could your calcined petroleum coke be a fit for cast iron production?",
+          "start": 106,
+          "end": 211,
+          "products": [
+            "Calcined petroleum coke"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP594",
+      "expected": [
+        "order_placement"
+      ],
+      "predicted": [],
+      "subject": "煅烧石油焦 / 材料业务组60",
+      "body": "您好，\n\n我是材料业务组60的采购联系人，我们从事铸造生产。\n已签署的40吨煅烧石油焦采购合同现交贵方执行交货。\n内部记录涉及密封包装及批次追溯。\n\n此致\n材料采购组",
+      "gold_evidence": [
+        {
+          "category": "order_placement",
+          "text": "已签署的40吨煅烧石油焦采购合同现交贵方执行交货。",
+          "start": 31,
+          "end": 56
+        }
+      ],
+      "predicted_evidence": []
+    },
+    {
+      "email_id": "CP595",
+      "expected": [
+        "complaint"
+      ],
+      "predicted": [
+        "complaint",
+        "follow_up"
+      ],
+      "subject": "carbon additive / Juniper Iron Foundry Operations",
+      "body": "Hello,\n\nI work in purchasing at Juniper Iron Foundry Operations. Our business is iron foundry operations.\nThe unresolved discrepancy in the carbon additive invoice has exhausted our patience.\nOur records refer to sealed bags and batch traceability.\n\nBest regards,\nMaterials purchasing team",
+      "gold_evidence": [
+        {
+          "category": "complaint",
+          "text": "The unresolved discrepancy in the carbon additive invoice has exhausted our patience.",
+          "start": 106,
+          "end": 191
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP595",
+          "customer_id": "ORG60",
+          "date": "2026-11-08",
+          "category": "follow_up",
+          "evidence": "The unresolved discrepancy in the carbon additive invoice has exhausted our patience.",
+          "start": 106,
+          "end": 191,
+          "products": [
+            "Carbon additive"
+          ],
+          "quantity": null,
+          "timing": null
+        },
+        {
+          "email_id": "CP595",
+          "customer_id": "ORG60",
+          "date": "2026-11-08",
+          "category": "complaint",
+          "evidence": "The unresolved discrepancy in the carbon additive invoice has exhausted our patience.",
+          "start": 106,
+          "end": 191,
+          "products": [
+            "Carbon additive"
+          ],
+          "quantity": null,
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP598",
+      "expected": [
+        "purchase_plan",
+        "quote_request"
+      ],
+      "predicted": [
+        "order_placement",
+        "purchase_plan",
+        "quote_request"
+      ],
+      "subject": "增碳剂 / 材料业务组60",
+      "body": "您好，\n\n我是材料业务组60的采购联系人，我们从事铸造生产。\n我们已确定后续采购12吨增碳剂，正式订单另行发送。\n可否测算12吨增碳剂的商务价格方案？\n内部记录涉及密封包装及批次追溯。\n\n此致\n材料采购组",
+      "gold_evidence": [
+        {
+          "category": "purchase_plan",
+          "text": "我们已确定后续采购12吨增碳剂，正式订单另行发送。",
+          "start": 31,
+          "end": 56
+        },
+        {
+          "category": "quote_request",
+          "text": "可否测算12吨增碳剂的商务价格方案？",
+          "start": 57,
+          "end": 75
+        }
+      ],
+      "predicted_evidence": [
+        {
+          "email_id": "CP598",
+          "customer_id": "ORG60",
+          "date": "2026-11-11",
+          "category": "purchase_plan",
+          "evidence": "我们已确定后续采购12吨增碳剂，正式订单另行发送。",
+          "start": 31,
+          "end": 56,
+          "products": [
+            "Carbon additive"
+          ],
+          "quantity": "12 吨",
+          "timing": null
+        },
+        {
+          "email_id": "CP598",
+          "customer_id": "ORG60",
+          "date": "2026-11-11",
+          "category": "order_placement",
+          "evidence": "我们已确定后续采购12吨增碳剂，正式订单另行发送。",
+          "start": 31,
+          "end": 56,
+          "products": [
+            "Carbon additive"
+          ],
+          "quantity": "12 吨",
+          "timing": null
+        },
+        {
+          "email_id": "CP598",
+          "customer_id": "ORG60",
+          "date": "2026-11-11",
+          "category": "quote_request",
+          "evidence": "可否测算12吨增碳剂的商务价格方案？",
+          "start": 57,
+          "end": 75,
+          "products": [
+            "Carbon additive"
+          ],
+          "quantity": "12 吨",
+          "timing": null
+        }
+      ]
+    },
+    {
+      "email_id": "CP599",
+      "expected": [
+        "regular"
+      ],
+      "predicted": [],
+      "subject": "graphitized petroleum coke / Juniper Iron Foundry Operations",
+      "body": "Hello,\n\nI work in purchasing at Juniper Iron Foundry Operations. Our business is iron foundry operations.\nFor background, our old graphitized petroleum coke procurement proposal was rejected and will not proceed.\n\nBest regards,\nMaterials purchasing team",
+      "gold_evidence": [
+        {
+          "category": "regular",
+          "text": "For background, our old graphitized petroleum coke procurement proposal was rejected and will not proceed.",
+          "start": 106,
+          "end": 212
+        }
+      ],
+      "predicted_evidence": []
+    }
+  ],
+  "gemini": [
+    {
+      "email_id": "CP599",
+      "expected": [
+        "regular"
+      ],
+      "predicted": [],
+      "subject": "graphitized petroleum coke / Juniper Iron Foundry Operations",
+      "body": "Hello,\n\nI work in purchasing at Juniper Iron Foundry Operations. Our business is iron foundry operations.\nFor background, our old graphitized petroleum coke procurement proposal was rejected and will not proceed.\n\nBest regards,\nMaterials purchasing team",
+      "gold_evidence": [
+        {
+          "category": "regular",
+          "text": "For background, our old graphitized petroleum coke procurement proposal was rejected and will not proceed.",
+          "start": 106,
+          "end": 212
+        }
+      ],
+      "predicted_evidence": []
+    }
+  ]
 }

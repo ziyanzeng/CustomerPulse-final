@@ -1,0 +1,6 @@
+{
+  "frozen_at": "2026-12-11T00:54:04.098829+00:00",
+  "dataset": "customerpulse-carbon-materials-600",
+  "version": "4.0.1",
+  "selection": "Validation-only model, threshold and prompt selection. No test metrics inspected. Language/category balance corrected from manifest counts before final evaluation."
+}

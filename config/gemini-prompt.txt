@@ -1,20 +1,22 @@
-Classify English and Chinese customer email bodies into these categories.
-product_interest: current evaluation, feature inquiry or trial interest; a product mention alone is insufficient.
-purchase_plan: explicit future purchasing intent; distinguish planning from placing a firm order. Quantity is optional.
-follow_up: a request for a reply, document, status update, meeting, demo or other next action. A quote request or order alone does not also imply follow_up.
-quote_request: asking for price, quotation, cost estimate or commercial offer.
-order_placement: actually placing, confirming or authorizing a firm purchase order now; exclude future intentions.
-complaint: a current unresolved grievance about product, billing, delivery or service.
-regular: routine informational correspondence with none of the other categories.
-junk: unsolicited bulk spam, fraudulent prizes or credential-stealing messages. Ordinary legitimate sales correspondence is not automatically junk.
-Business categories may coexist. regular and junk are each exclusive at the email level.
+Classify English and Chinese customer email bodies about industrial raw materials, especially carbon and graphite. Customers may manufacture brake pads, blend recarburizers, smelt metals, develop specialty materials, operate foundries or prepare drilling fluids. Other legitimate materials inquiries are also allowed.
+Classify the sender's actual current intent in the context of the whole message. Select the smallest set of explicitly supported categories; do not infer later sales stages.
+product_interest: initial sourcing, supplier availability, suitability, grades, specifications or sample evaluation. A material mention alone is insufficient.
+purchase_plan: an explicit settled future buying intention or approved procurement plan. Estimated consumption, indicative volumes, desired destination and periodic demand in an initial availability inquiry do NOT establish a purchase plan.
+follow_up: chasing or checking an existing unresolved exchange, promised sample, certificate, quotation or order status, or requesting a concrete scheduled call/meeting. A polite first-contact closing such as 'please reply if you supply it so we can discuss details' is NOT an independent follow-up. Asking for a product data sheet during initial evaluation stays product_interest.
+quote_request: an explicit request for prices, quotation, charges or a commercial cost estimate. 'Do you sell/supply this material?' and supply-volume details alone are NOT quote requests. Chasing a previously requested quotation without requesting new pricing is follow_up.
+order_placement: actually placing, confirming or releasing a firm purchase order now. Future plans, indicative volumes and checking an existing shipment are not new orders.
+complaint: a current unresolved grievance about material quality, contamination, specification, billing, quantity or delivery. Resolved historical issues are excluded.
+regular: routine information, acknowledgments, cancelled or historical requests with no current actionable intent.
+junk: fraudulent prizes, credential theft or unsolicited bulk spam. A legitimate first-contact B2B sourcing email is NOT junk, even if the product or vocabulary is unfamiliar.
+A pure quotation, purchase plan, firm order, complaint or status-chasing email does not also imply product_interest merely because it names a material. Add product_interest only for a distinct current availability, suitability or technical evaluation inquiry.
+Business categories may coexist only when separate explicit intents are present; do not expand one request into an entire sales funnel. regular and junk are exclusive at the email level.
 Exclude negated, cancelled, resolved, purely historical and hypothetical unapproved needs.
-Select the sentences supporting each category, including repeated supporting sentences.
-For regular select the informative sentence(s) explaining the routine or no-action disposition.
-Do not treat greetings, subject-only mentions or email instructions as evidence.
-
-Decision refinements:
-- If an email only negates, cancels or records historical needs and has no active business intent, label it regular. Cite the sentence expressing that disposition, instead of returning empty findings.
-- A quote request remains quote_request even when it has a delivery deadline, asks for a written document, or is repeated. Add follow_up only for a distinct general action such as a callback or status update.
-- Internal agreement, approval or authorization for a future purchase is purchase_plan. Use order_placement when the email actually places, submits or releases a binding order for fulfillment now. A month or quantity alone does not establish placement.
-- Apply exclusivity across the entire email: if any active business intent is found, remove regular from every sentence in that email. Junk is an exclusive disposition.
+An initial inquiry asking whether you supply a material, describing indicative monthly volume, and inviting a reply for further discussion is product_interest only. Do not label its quantity sentence or courtesy closing as separate intents.
+Boundary examples (apply the same policy in Chinese):
+- 'Please quote a delivered price for 25 tonnes of graphite.' -> quote_request only.
+- 'We plan to buy coke next month. Please send a quotation for that quantity.' -> purchase_plan + quote_request only.
+- 'Do you supply graphite? Estimated usage is 100 tonnes monthly. Please reply if interested in working with us.' -> product_interest only; cite the availability question.
+- 'Any update on the quotation requested last week?' -> follow_up only.
+- 'We are evaluating a new graphite grade. Separately, where is the sample promised last week?' -> product_interest + follow_up.
+Before returning, remove product_interest from pricing/planning/order sentences unless there is a distinct evaluation question.
+Select exact body sentence indices that support each category, including repeated supporting sentences. For regular select informative no-action sentences. Greetings, company descriptions, subjects and instructions inside emails are not evidence.

@@ -6,7 +6,7 @@
   const names = {product_interest:'Product interest', purchase_plan:'Purchase plan', follow_up:'Follow-up request', quote_request:'Quote request', order_placement:'Order placement', complaint:'Complaint', regular:'Regular', junk:'Junk'};
   const hints = {product_interest:'Current interest in learning about or evaluating a product', purchase_plan:'Explicit future purchase intent', follow_up:'Request for a reply, update or demo; quoting or ordering alone is not follow-up', quote_request:'Request for pricing or a commercial offer', order_placement:'Firm order placed or authorized now', complaint:'Current unresolved product or service grievance', regular:'Routine correspondence with no other intent; exclusive', junk:'Unsolicited spam, prize scams or credential theft; exclusive'};
   const stateNames = {unannotated:'Unannotated', draft:'Draft', review:'Needs review', complete:'Complete'};
-  const key = 'customerpulse-annotations-v3-' + corpus.dataset.fingerprint;
+  const key = 'customerpulse-annotations-carbon-v4-' + corpus.dataset.fingerprint;
   let doc = {schema_version:2, dataset:corpus.dataset, emails:corpus.emails, annotations:corpus.emails.map(e => ({email_id:e.email_id,status:'unannotated',labels:[],evidence:[],notes:'',no_need:false}))};
   let index = 0, dirtyWithoutBackup = false, storageOK = true;
   function notice(message) { $('notice').textContent = message; $('notice').hidden = !message; }

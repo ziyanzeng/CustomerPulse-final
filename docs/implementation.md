@@ -20,15 +20,15 @@
 
 ## Bilingual evidence
 
-Sentence segmentation recognizes English and Chinese terminators and newlines without normalizing the source body. Emoji count as one Python character. Repeated sentences have distinct offsets. A finding's evidence is always sliced from its own source body; models never manufacture quotes or offsets.
+Sentence segmentation recognizes English and Chinese terminators and newlines, while keeping decimal numbers such as `2.5` intact without normalizing the source body. Emoji count as one Python character. Repeated sentences have distinct offsets. A finding's evidence is always sliced from its own source body; models never manufacture quotes or offsets.
 
-Products require an explicit configured alias match. Quantities and timing are extracted from the same sentence using shared patterns. Unknown product names and unstated dates are left absent. This is explicit field extraction, not a general product catalog or temporal normalization service.
+Products require an explicit configured alias match. Decimal tonne/ton/MT/kg and Chinese 吨/公吨/公斤 quantities, plus explicit timing, are extracted from the same sentence using shared patterns. Unknown product names and unstated dates are left absent. This is explicit field extraction, not a general product catalog or temporal normalization service.
 
 ## Rules
 
 Each category defines case-insensitive Python regular expressions plus sentence-level negations. All eight categories and product aliases are validated before use. The UI saves one edited category at a time and rejects invalid expressions.
 
-The baseline packaged rules remain available. `config/tuned_rules.json` records the expanded strategy selected using development and validation examples. It adds intent variations and separates quote requests from general follow-up. Sentence-level exclusions can miss mixed clauses; such errors remain inspectable.
+The baseline packaged rules remain available. `config/tuned_rules.json` records the expanded strategy selected using development and validation examples. It adds raw-material supply and specification vocabulary, separates initial sourcing from procurement commitment, and distinguishes new quotes from chasing an existing quotation. Sentence-level exclusions can miss mixed clauses; such errors remain inspectable.
 
 A shared disposition policy gives `junk` priority, then active business categories, then `regular`. Rules use `regular` as a fallback if no intent matches. The fallback source sentence is not itself proof of semantic correctness. Classifier and language-model uncertainty may instead produce an empty label set. An API failure never becomes a regular prediction.
 
@@ -43,12 +43,13 @@ Eight one-vs-rest logistic regressions learn coefficients and intercepts that as
 | `C` | Inverse regularization strength of logistic weights | Yes |
 | Word/character n-gram ranges | Text units in the vocabulary | Yes |
 | `min_df`, maximum features | Vocabulary inclusion and capacity | Yes |
+| `char_weight` | Relative character-feature contribution | Yes |
 | `class_weight` | Relative training penalty for label imbalance | Yes |
 | Per-category thresholds | Score needed to emit a finding | No |
 
 Scores are not calibrated probability guarantees. Lower thresholds can increase recall and false positives; the exclusive junk policy also creates interactions between categories. Threshold selection evaluates the complete normalized email label set.
 
-The workbench fits a single explicit parameter configuration. The reproducible sweep compares four `C` values and four shared thresholds on validation, followed by up to two coordinate passes over category thresholds. Selection uses validation macro-F1, then micro-F1. The test split never participates. Local timing is recorded in each artifact; it depends on hardware, library versions and cache state.
+The workbench fits a single explicit parameter configuration. `tools/search_classifier.py` explores word and character n-gram ranges, document frequency, class weighting and regularization, then character-feature weights and vocabulary capacity. Each model receives a multi-start per-category threshold search; the winner gets 0.01 refinement. It writes candidates and a winner without silently replacing active settings. `tools/tune_classifier.py` retains the smaller interactive C/threshold sweep. Selection uses validation macro-F1, then micro-F1. The test split never participates. Local timing is recorded in each artifact; it depends on hardware, library versions and cache state.
 
 ## Language-model workflow
 
@@ -68,7 +69,7 @@ Credentials come from named environment variables. Error messages omit credentia
 
 Local results and caches live in `outputs/workbench/`. TF-IDF caches contain a fixed sentence score matrix keyed by model checksum and exact input. A threshold edit reuses it without refitting. Gemini caches require matching prompt/configuration, sentence input and product aliases; fresh-request mode bypasses them. Cache counts are visible. Live Run requests fresh provider inference.
 
-Every experiment stores its configuration, dataset/reference identity, predicted evidence, failures, coverage, measured elapsed time and split/language metrics. Historical results are not relabeled as current after settings change. Validation leaderboards exclude incomplete coverage and different dataset/reference identities. Bundled reproducible experiments are read from `artifacts/workbench/runs/`.
+Every experiment stores its configuration, dataset/reference identity, predicted evidence, failures, coverage, measured elapsed time and split/language metrics. Historical results are not relabeled as current after settings change. Independent method buttons invoke only the selected engine. Dashboard comparisons retain each method's source run and signature; Live Run merges only exact unchanged input and marks stale configurations. Runs are ordered by creation timestamp, including multiple runs within one second. Validation leaderboards exclude incomplete coverage and different dataset/reference identities. Bundled reproducible experiments are read from `artifacts/workbench/runs/`.
 
 ## Existing retrieval and insight utilities
 

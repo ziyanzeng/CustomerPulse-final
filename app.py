@@ -10,7 +10,7 @@ import streamlit as st
 
 from customerpulse.annotations import fingerprint
 from customerpulse.schemas import CATEGORIES, Email
-from customerpulse.workbench import Workspace, METHODS
+from customerpulse.workbench import Workspace, METHODS, method_signature, merge_live_results
 from customerpulse.llm import PROMPT
 
 ROOT = Path(__file__).resolve().parent
@@ -32,9 +32,9 @@ def persist(updated):
     st.rerun()
 
 
-def run_benchmark(updated, split, fresh=False):
+def run_benchmark(updated, split, fresh=False, methods=METHODS):
     bar = st.progress(0.0, text='Starting analysis')
-    run = workspace.benchmark(updated,split,fresh=fresh,progress=lambda fraction,text:bar.progress(fraction,text=text))
+    run = workspace.benchmark(updated,split,methods=methods,fresh=fresh,progress=lambda fraction,text:bar.progress(fraction,text=text))
     bar.empty()
     st.session_state['display_run'] = run['run_id']
     return run
@@ -66,22 +66,33 @@ def dashboard():
                            format_func=lambda x:{'validation':'Validation · 180 emails (tuning)','all':'Entire dataset · 600 emails','train':'Training · 360 emails (fit diagnostics)','test':'Test · 60 emails (frozen comparison)'}[x])
     fresh = right.checkbox('Make fresh Gemini API requests',value=False,help='Unchecked reuses previously saved responses only when email text, prompt, provider settings and product aliases match. Cached results are labeled.')
     if split=='test':
-        st.info('Use this split after choosing settings on validation. These messages include previously examined source material; this is a development holdout, not an unseen external benchmark.')
-    if st.button('Run all three methods',type='primary',key='benchmark_run'):
+        st.info('Use this split after choosing settings on validation. These are held-out synthetic scenarios. Keep them out of parameter selection; they do not establish real-enterprise email performance.')
+    buttons=st.columns(4)
+    if buttons[0].button('Run all three methods',type='primary',key='benchmark_run'):
         run_benchmark(settings,split,fresh)
+    for column,method in zip(buttons[1:],METHODS):
+        if column.button('Run '+NAMES[method],key='benchmark_'+method):
+            run_benchmark(settings,split,fresh,methods=(method,))
     history = workspace.history()
     if not history:
         st.info('Run a comparison to create the first reproducible experiment.')
         return
-    ids = [r['run_id'] for r in history]
-    current = st.session_state.get('display_run', ids[0])
-    selected = st.selectbox('Saved experiment',ids,index=ids.index(current) if current in ids else 0,
-                            format_func=lambda key:next(f"{r['run_id']} · {r['split']} · {', '.join(NAMES[m] for m in r['methods'])}" for r in history if r['run_id']==key))
-    run=next(r for r in history if r['run_id']==selected)
-    if run['configuration_digest'] != fingerprint(settings):
-        st.warning('These results use an earlier configuration. Run again to evaluate the saved current settings.')
+    latest=st.checkbox('Compare latest result from each method',value=True,
+                       help='Independent runs are kept side by side for the selected dataset scope. Each card identifies its saved configuration.')
+    if latest:
+        run=workspace.latest_comparison(split,history)
+        st.caption('Comparison of saved method runs. Only the selected button starts analysis; the other cards retain their saved outputs.')
+    else:
+        ids = [r['run_id'] for r in history]
+        current = st.session_state.get('display_run', ids[0])
+        selected = st.selectbox('Saved experiment',ids,index=ids.index(current) if current in ids else 0,
+                                format_func=lambda key:next(f"{r['run_id']} · {r['split']} · {', '.join(NAMES[m] for m in r['methods'])}" for r in history if r['run_id']==key))
+        run=next(r for r in history if r['run_id']==selected)
+        if run['configuration_digest'] != fingerprint(settings):
+            st.warning('These results use an earlier configuration. Run again to evaluate the saved current settings.')
     available = [s for s in ('validation','test','train','all') if any(s in r['metrics'] for r in run['methods'].values())]
     if not available:
+        st.info('No scored result for this scope yet. Run a method to populate the dashboard.')
         for method,result in run['methods'].items():
             for failure in result['failures']:
                 st.error(f"{NAMES[method]}: {failure['message']}")
@@ -94,8 +105,13 @@ def dashboard():
         with col:
             st.markdown('### '+NAMES[method])
             if result is None:
-                st.info('Not included in this experiment.')
+                st.info('No saved result for this scope. Run this method to populate the card.')
                 continue
+            source=run.get('method_sources',{}).get(method)
+            if source:
+                st.caption('Saved run: '+source['run_id'])
+                if source['signature']!=method_signature(settings,method):
+                    st.warning('Settings changed for this method. Run it again to refresh this card.')
             report=result['metrics'].get(metric_split)
             if report and lang!='Overall':
                 report=report['by_language'].get('en' if lang=='English' else 'zh')
@@ -105,7 +121,7 @@ def dashboard():
                 st.metric('Micro F1',f"{report['micro_f1']:.1%}")
                 st.write(f"**Precision** {report['micro_precision']:.1%} · **Recall** {report['micro_recall']:.1%}")
                 st.write(f"**Macro F1** {report['macro_f1']:.1%} · **Exact match** {report['exact_match_accuracy']:.1%}")
-                st.caption(f"{report['email_count']} scored emails in this view. Whole run: {len(run['email_ids'])} emails · {result['elapsed_seconds']:.3f}s · {result['cache_hits']} cached.")
+                st.caption(f"{report['email_count']} scored emails in this view. Whole run: {source['email_count'] if source else len(run['email_ids'])} emails · {result['elapsed_seconds']:.3f}s · {result['cache_hits']} cached.")
                 if result['coverage']<1:
                     st.warning(f"Coverage {result['coverage']:.1%}. Failed requests are unscored, not negative predictions.")
                 evidence=report['evidence']
@@ -204,10 +220,11 @@ def classifier_tuning():
         char_max=b.number_input('Character n-gram maximum',min_value=1,max_value=6,value=cfg['char_max_ngram'])
         min_df=c.number_input('Minimum sentence frequency',min_value=1,max_value=50,value=cfg['min_df'])
         words=a.number_input('Maximum word features',min_value=100,max_value=200000,value=cfg['word_max_features'],step=100)
+        char_weight=c.number_input('Character feature weight',min_value=0.1,max_value=10.0,value=float(cfg.get('char_weight',1.0)),step=0.25,help='Relative strength of character features compared with word features.')
         chars=b.number_input('Maximum character features',min_value=100,max_value=200000,value=cfg['char_max_features'],step=100)
         if st.form_submit_button('Save parameters and retrain',type='primary'):
             updated=deepcopy(settings)
-            updated['tfidf']['training']=dict(C=strength,word_max_ngram=word,char_min_ngram=char_min,char_max_ngram=char_max,min_df=min_df,word_max_features=words,char_max_features=chars,class_weight=None if weight=='none' else weight)
+            updated['tfidf']['training']=dict(C=strength,word_max_ngram=word,char_min_ngram=char_min,char_max_ngram=char_max,min_df=min_df,word_max_features=words,char_max_features=chars,class_weight=None if weight=='none' else weight,char_weight=char_weight)
             try:
                 with st.spinner('Fitting vocabulary, IDF and logistic weights on training data only…'):
                     updated,meta=workspace.train(updated)
@@ -220,19 +237,19 @@ def classifier_tuning():
     with st.form('threshold_parameters'):
         columns=st.columns(2); thresholds={}
         for i,category in enumerate(CATEGORIES):
-            thresholds[category]=columns[i%2].slider(LABELS[category],0.05,0.95,float(settings['tfidf']['thresholds'][category]),0.05,key='threshold_'+category)
+            thresholds[category]=columns[i%2].slider(LABELS[category],0.01,0.99,float(settings['tfidf']['thresholds'][category]),0.01,key='threshold_'+category)
         if st.form_submit_button('Apply thresholds and rescore validation'):
             updated=deepcopy(settings);updated['tfidf']['thresholds']=thresholds
             workspace.save_settings(updated)
-            run=run_benchmark(updated,'validation')
-            st.session_state['notice']='Thresholds saved and validation rescored. No vocabulary or weights were retrained; unchanged Gemini responses were reused when available.'
+            run=run_benchmark(updated,'validation',methods=('tfidf',))
+            st.session_state['notice']='Thresholds saved and validation rescored. Only TF-IDF was rescored. No vocabulary or weights were retrained; other method results were retained.'
             st.rerun()
 
     if st.button('Select per-category thresholds on validation'):
         with st.spinner('Searching validation thresholds with fixed model weights…'):
             updated,report=workspace.tune_thresholds(settings)
             workspace.save_settings(updated)
-            run_benchmark(updated,'validation')
+            run_benchmark(updated,'validation',methods=('tfidf',))
         st.session_state['notice']=f"Threshold search: validation macro-F1 {report['before'][0]:.1%} → {report['after'][0]:.1%}, {report['elapsed_seconds']:.3f}s. No training performed."
         st.rerun()
 
@@ -287,27 +304,39 @@ def live_run():
         customer=a.text_input('Customer ID',value='LIVE-CUSTOMER')
         subject=b.text_input('Subject (optional)',placeholder='For example: Product evaluation and pricing')
         body=st.text_area('Email body',height=200,placeholder='Paste or write an English or Chinese customer email here…')
-        submitted=st.form_submit_button('Run',type='primary')
-    if submitted:
+        buttons=st.columns(4)
+        submitted=buttons[0].form_submit_button('Run',type='primary',help='Run all three methods')
+        chosen=None
+        for column,method in zip(buttons[1:],METHODS):
+            if column.form_submit_button('Run '+NAMES[method]):chosen=method
+    if submitted or chosen:
         if not body.strip() or not customer.strip():
             st.error('Enter a customer ID and email body.')
         else:
-            email=Email('LIVE-'+uuid4().hex[:8],customer,date.today().isoformat(),subject.strip() or 'Live customer email',body)
+            previous=st.session_state.get('live_result')
+            original=previous['email_inputs'][0] if previous else None
+            normalized_subject=subject.strip() or 'Live customer email'
+            unchanged=original and all(original[k]==v for k,v in dict(customer_id=customer,subject=normalized_subject,body=body).items())
+            email=Email(**original) if unchanged else Email('LIVE-'+uuid4().hex[:8],customer,date.today().isoformat(),normalized_subject,body)
             bar=st.progress(0.0,text='Analyzing the email')
-            result=workspace.live([email],settings,progress=lambda f,t:bar.progress(f,text=t))
-            bar.empty();st.session_state['live_result']=result
+            result=workspace.live([email],settings,methods=(chosen,) if chosen else METHODS,progress=lambda f,t:bar.progress(f,text=t))
+            bar.empty();st.session_state['live_result']=merge_live_results(previous,result)
     result=st.session_state.get('live_result')
     if not result:
         st.caption('No reference annotation is available for live input, so this page shows predictions and evidence rather than accuracy scores.')
         return
-    if result['configuration_digest']!=fingerprint(settings):
-        st.warning('Settings changed after this analysis. Press Run to use the current configuration.')
     email=Email(**result['email_inputs'][0])
     st.subheader(email.subject)
     st.code(email.body,language=None,wrap_lines=True)
     for col,method in zip(st.columns(3),METHODS):
         with col:
             st.markdown('### '+NAMES[method])
+            if method not in result['methods']:
+                st.info('Not run for this email yet.')
+                continue
+            source_settings=result.get('method_configurations',{}).get(method,result['configuration'])
+            if method_signature(source_settings,method)!=method_signature(settings,method):
+                st.warning('This result uses earlier settings. Rerun this method to update it.')
             findings_view(result['methods'][method],email)
             st.caption(f"{result['methods'][method]['elapsed_seconds']:.3f}s")
     st.download_button('Export live analysis JSON',json.dumps(result,ensure_ascii=False,indent=2),'customerpulse-live.json','application/json')
@@ -315,8 +344,9 @@ def live_run():
 
 st.sidebar.title('CustomerPulse')
 page=st.sidebar.radio('Workspace',['Run on existing dataset','Live Run'])
-st.sidebar.caption('600 self-authored synthetic emails · 300 English + 300 Chinese · 8 categories')
+st.sidebar.caption('600 carbon-materials emails · 300 English + 300 Chinese · 8 categories')
 st.sidebar.write('**Train / validation / test**\n\n360 / 180 / 60 · 6:3:1')
+st.sidebar.caption('Brake pads · Recarburizers · Metal smelting · Specialty materials · Drilling · Foundry')
 st.sidebar.caption('Customer and scenario groups stay within one split. All active data belongs to this project.')
 if notice:=st.session_state.pop('notice',None):
     st.success(notice)

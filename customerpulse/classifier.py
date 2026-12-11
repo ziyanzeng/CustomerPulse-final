@@ -20,8 +20,11 @@ class TrainingConfig:
     word_max_features: int = 20000
     char_max_features: int = 30000
     class_weight: str | None = 'balanced'
+    char_weight: float = 1.0
 
     def __post_init__(self):
+        if type(self.char_weight) not in (int,float) or not 0.1 <= self.char_weight <= 10:
+            raise ValueError('char_weight must be between 0.1 and 10')
         if type(self.C) not in (int, float) or not 0.001 <= self.C <= 1000:
             raise ValueError('C must be between 0.001 and 1000')
         if self.word_max_ngram not in (1, 2, 3):
@@ -92,7 +95,7 @@ def train_model(train, validation, records, *, manifest=None, rules=None, config
         ('character', TfidfVectorizer(analyzer='char', ngram_range=(cfg.char_min_ngram, cfg.char_max_ngram),
                                      lowercase=True, sublinear_tf=True, min_df=cfg.min_df,
                                      max_features=cfg.char_max_features)),
-    ])
+    ], transformer_weights={'word':1.0,'character':cfg.char_weight})
     x = vectorizer.fit_transform(texts)
     validation_rows = [(e, text, start, end) for e in validation for text, start, end in sentences(e.body)]
     vx = vectorizer.transform([r[1] for r in validation_rows])

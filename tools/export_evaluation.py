@@ -49,9 +49,9 @@ def main():
         output_sha256={name:hashlib.sha256((args.output_dir/name).read_bytes()).hexdigest() for name in files},
         model_metadata=run['methods']['tfidf']['model_metadata'],
         runtime={method:{key:r[key] for key in ('elapsed_seconds','cache_hits','coverage')} for method,r in run['methods'].items()},
-        reproduction=['python tools/tune_classifier.py','customerpulse benchmark --workspace . --split all',
+        reproduction=['python tools/search_classifier.py --output outputs/reproduced-search','customerpulse benchmark --workspace . --split all',
                       'python tools/export_evaluation.py --run outputs/workbench/runs/NEW_RUN.json --output-dir NEW_RESULTS_DIR'],
-        protocol='Settings selected using validation, frozen before the all-split run. Original source examples were examined earlier; this is a development holdout, not a claim of unseen enterprise performance.'))
+        protocol='Settings selected using validation, frozen before the all-split run. Held-out synthetic scenarios were excluded from selection. This is not a claim of real-enterprise performance.'))
     print(args.output_dir)
 
 if __name__=='__main__':main()

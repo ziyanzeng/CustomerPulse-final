@@ -1,8 +1,10 @@
 # Evaluation and reproduction
 
-## Corpus and reference protocol
+Active corpus: `customerpulse-carbon-materials-600`, version `4.0.1`. Previous software-domain data and scores are excluded from the current release.
 
-The single active corpus is version `3.0.0`, `customerpulse-eight-category-600`. It has 600 distinct synthetic message bodies, 300 English and 300 Chinese, across 60 customer/scenario groups. Every group has five emails per language.
+## Dataset and reference protocol
+
+600 fictional emails cover brake pads, recarburizer blending, metal smelting, specialty materials, drilling and foundries. Each industry has 100 emails across ten customer/scenario groups. Every group has five English and five Chinese emails. Materials include flake and synthetic graphite, graphite powder, graphitized and calcined petroleum coke, and carbon additives. Specifications, volumes, companies and transactions are synthetic customer scenarios, not material recommendations.
 
 | Split | Emails | English | Chinese | Groups |
 |---|---:|---:|---:|---:|
@@ -10,114 +12,101 @@ The single active corpus is version `3.0.0`, `customerpulse-eight-category-600`.
 | Validation | 180 | 90 | 90 | 18 |
 | Test | 60 | 30 | 30 | 6 |
 
-The first 300 messages retain their original source text. They are repartitioned 180/90/30, with the added 300 split the same way. Customer IDs, scenario families and bilingual variants stay within one split. The new phrase banks use separate rows across splits. Similar task structure and product names still occur throughout; this is not domain-independent data.
+Each industry contributes 6/3/1 groups. Customer/scenario groups and paired wording variants stay in one split. Wording banks are separated before experimentation. Every category has positive examples in both languages in every split, with equal per-category language support. Automated checks enforce these constraints. Similar task structures and material terms still occur throughout.
 
-The original reference spans were migrated to the eight-category definitions: quote-only requests were separated from general follow-up, and prior explicit no-demand records became regular with source evidence. Added synthetic scenarios have reference categories and evidence assigned alongside their explicit sentences. They include quotes, orders, complaints, spam, routine notices and combined business intents. No evaluated model supplies the reference labels. This is one reference set, without independent adjudication or a claim of independent human verification. Potentially ambiguous distinctions, such as internal future purchase authorization versus a firm order, follow the definitions in the interface reference.
+Exact reference labels and spans are assigned alongside scenarios, independently of evaluated predictions. Independent adjudication and semantic support review remain pending. Complete interchange records mean usable scenario references, not independent human verification. The blank offline editor is available for review. Initial supply inquiries may include indicative tonnage and courtesy closings without acquiring purchase, quote or follow-up labels.
 
-The original 300 messages were examined in earlier development. Repartitioning them does not make them newly unseen. Consequently, the 60-email test split is described as a **development holdout**. Scores do not establish real enterprise email performance. External datasets and earlier three-category metrics are excluded from this release.
+General industry terminology was checked against [Asbury materials](https://www.asbury.com/materials/graphite/), [friction applications](https://www.asbury.com/applications/friction-products/) and [drilling applications](https://www.asbury.com/applications/drilling/). Corpus sentences are fictional, not copied vendor messages.
 
-## Selection and freeze
+## Validation-only selection
 
-TF-IDF vocabulary and IDF values use training sentences only. Logistic weights use those sentences and their evidence labels. Validation is used for regularization/threshold selection, rule edits and prompt edits. No test metrics were consulted during those selections. The settings in `artifacts/workbench/frozen-settings.json` were saved before the full-corpus run, which then scored train, validation and test separately.
+The expanded TF-IDF search evaluated **870 model configurations** and **935,838 threshold combinations** in 165.1 seconds on the recorded local environment. Vocabulary, IDF and logistic weights use training sentences only. Selection maximizes validation email macro-F1, then micro-F1, after the shared disposition policy. No test metrics participate.
 
-The sweep compared `C` in 0.1, 1, 10 and 100 with shared thresholds 0.20, 0.35, 0.50 and 0.65. Selection used validation macro-F1 and then micro-F1. The selected `C=1` model retained word 1–2 and character 2–4 features, balanced class weights and `min_df=1`. A fixed-probability coordinate search then selected the category thresholds below without training again.
-
-| Category | Threshold |
-|---|---:|
-| product_interest | 0.60 |
-| purchase_plan | 0.45 |
-| follow_up | 0.40 |
-| quote_request | 0.35 |
-| order_placement | 0.25 |
-| complaint | 0.15 |
-| regular | 0.20 |
-| junk | 0.15 |
-
-On the development machine, the selected fit took about 0.10 seconds for 360 emails / 1,482 sentences / 12,079 features. Category-threshold search took about 0.68 seconds. These measurements exclude application startup and are not performance guarantees. Full API runtime is separate from the number of emails displayed by a dashboard filter.
-
-## Validation comparisons
-
-| Configuration | Precision (micro) | Recall (micro) | Macro-F1 |
-|---|---:|---:|---:|
-| Initial rules | 0.615 | 0.500 | 0.435 |
-| Expanded rules | 0.898 | 0.806 | 0.887 |
-| TF-IDF C=1, threshold=0.50 | 0.897 | 0.552 | 0.494 |
-| TF-IDF C=1, threshold=0.35 | 0.703 | 0.722 | 0.626 |
-| TF-IDF category thresholds | 0.849 | 0.782 | 0.752 |
-| Initial Gemini instructions | 0.964 | 0.948 | 0.954 |
-| Refined Gemini instructions | 0.992 | 0.976 | 0.987 |
-
-This is a comparison of tried configurations, not proof of a global optimum. Lowering thresholds improves some missed-label cases while adding false positives. Rule revisions add intent variations and exclusions. Prompt revisions clarify regular/negated mail, quote-only follow-up and future approval versus immediate order placement. The same reference set is used throughout. Validation tuning on a small templated corpus can overfit that corpus.
-
-Early API trials had incomplete batches and remain local diagnostic records; they are not treated as successful negative predictions. The reported final runs have full coverage. Successful cached responses may be reused when their complete input/configuration identity matches; cache counts are included in each run.
-
-## Frozen development holdout
-
-All three methods completed the same 60 test emails with the frozen configuration.
-
-| Method | Precision (micro) | Recall (micro) | Micro-F1 | Macro-F1 |
+| TF-IDF configuration | Precision | Recall | Micro F1 | Macro F1 |
 |---|---:|---:|---:|---:|
-| Rules | 0.763 | 0.690 | 0.725 | 0.673 |
-| TF-IDF classifier | 0.872 | 0.810 | 0.840 | 0.743 |
-| Gemini | 1.000 | 1.000 | 1.000 | 1.000 |
+| Default parameters, threshold 0.5 | 98.2% | 49.5% | 65.8% | 60.3% |
+| Selected search result | 91.7% | 92.6% | 92.2% | 92.2% |
 
-The perfect Gemini email-label result is specific to this small synthetic reference set. It does not measure robustness to real correspondence, prompt injection, new products, new domains or alternative reference interpretations. Per-language and per-category results, including counts and error cases, are available in the artifacts; no parameters were revised in response to this test table.
+Selected training parameters:
 
-## Metrics and evidence
+```json
+{
+  "C": 30.0,
+  "word_max_ngram": 3,
+  "char_min_ngram": 1,
+  "char_max_ngram": 3,
+  "min_df": 4,
+  "word_max_features": 500,
+  "char_max_features": 1500,
+  "class_weight": "balanced",
+  "char_weight": 2.0
+}
+```
 
-Email-level predictions are the union of emitted sentence labels after the shared disposition policy. Precision is TP/(TP+FP); recall is TP/(TP+FN); F1 is their harmonic mean. Macro-F1 averages all eight categories, including zero-support categories scored as zero; micro-F1 pools label decisions. Exact match requires the whole email label set to match.
+Selected category thresholds:
 
-Evidence has two separate checks: exact source integrity verifies `body[start:end] == evidence`; category/span agreement compares predictions with selected reference sentences. Exact quotation is not proof that the category is justified. Evidence review entries retain reference/predicted flags with `support_review: null`; they are not independently adjudicated semantic judgments.
+```json
+{
+  "product_interest": 0.15,
+  "purchase_plan": 0.2,
+  "follow_up": 0.1,
+  "quote_request": 0.12,
+  "order_placement": 0.6,
+  "complaint": 0.55,
+  "regular": 0.19,
+  "junk": 0.2
+}
+```
 
-## Artifact map
+All candidates and validation metrics are retained in `artifacts/tuning/search-report.json`. The default-parameter model and a reproducible validation run are retained separately. Searching many configurations on a small synthetic validation set can overfit that set; the winner is the best tried configuration, not a global optimum.
 
-| Path | Contents |
-|---|---|
-| `data/annotations/annotations.json` | Complete versioned reference set and exact email text |
-| `artifacts/model/model.joblib` | Frozen trusted classifier with selected thresholds/rules |
-| `artifacts/model/model.metadata.json` | Training IDs, features, versions, digest and fit timing |
-| `artifacts/evaluation/metrics.json` | Test category metrics and English/Chinese results |
-| `artifacts/evaluation/errors.json` | Reference-versus-predicted error cases |
-| `artifacts/evaluation/evidence-review.json` | Span/category comparison, with review state explicit |
-| `artifacts/evaluation/run-manifest.json` | Configuration, versions, checksums and reproduction commands |
-| `artifacts/workbench/runs/` | Portable before/after validation trials and the full 600-email run |
-| `artifacts/workbench/models/` | Trusted historical models needed to restore saved trials |
+Rules, prompt, aliases, selected model and thresholds were frozen before the final all-split comparison. `artifacts/workbench/freeze.json` records the freeze. The final comparison reuses Gemini responses only for identical inputs and configuration; remote inference is not guaranteed bit-for-bit reproducible.
 
-Bundled historical model paths are relocated for portability; each relocated run retains its original configuration digest and an explicit relocation note. Predictions and model bytes are retained. Local experiments and caches use `outputs/workbench/` and are not part of the committed runtime state.
+## Frozen held-out comparison
+
+Source experiment: `20261211T005404-e2db20ea`. All three methods completed the same 60 test emails. These are synthetic held-out scenarios, not real enterprise messages.
+
+| Method | Precision | Recall | Micro F1 | Macro F1 | Exact match |
+|---|---:|---:|---:|---:|---:|
+| rules | 71.4% | 62.5% | 66.7% | 71.1% | 60.0% |
+| tfidf | 84.7% | 84.7% | 84.7% | 80.9% | 70.0% |
+| gemini | 100.0% | 98.6% | 99.3% | 98.9% | 98.3% |
+
+| Language | Method | Precision | Recall | Micro F1 | Macro F1 |
+|---|---|---:|---:|---:|---:|
+| en | rules | 65.6% | 58.3% | 61.8% | 65.0% |
+| en | tfidf | 80.0% | 77.8% | 78.9% | 73.9% |
+| en | gemini | 100.0% | 97.2% | 98.6% | 97.5% |
+| zh | rules | 77.4% | 66.7% | 71.6% | 75.8% |
+| zh | tfidf | 89.2% | 91.7% | 90.4% | 87.0% |
+| zh | gemini | 100.0% | 100.0% | 100.0% | 100.0% |
+
+Per-category precision/recall/F1, confusion counts, errors and language results are in `artifacts/evaluation/metrics.json` and `errors.json`. Exact evidence-text integrity is checked separately from category-and-span agreement. `evidence-review.json` leaves semantic support review unset; exact quotations do not by themselves prove the interpretation is correct.
+
+Live regression fixtures include the reported initial mineral inquiry and alternative English/Chinese material inquiries. They are development checks outside the 600-email corpus, not another held-out performance score. Classifiers can still miss unfamiliar wording or add a weakly supported label. Further improvement requires more varied reviewed examples rather than assuming synthetic scores guarantee generalization.
 
 ## Reproduce
 
-Install the pinned environment in `requirements-lock.txt`, then validate the data:
+Use `requirements-lock.txt` for the recorded Python environment. Set `GEMINI_API_KEY` only for fresh remote requests. Never put credentials in settings or artifacts.
 
 ```sh
+customerpulse validate-data --input data/research/emails.jsonl
 customerpulse validate-annotations --dataset data/research \
   --annotations data/annotations/annotations.json --require-complete
-```
-
-To reproduce the validation classifier search and score the selected settings:
-
-```sh
-python tools/tune_classifier.py
-customerpulse benchmark --workspace . --split all
-```
-
-The sweep fits only train, selects on validation, and updates the current workspace configuration. Saved rules and Gemini instructions already contain the selected strategy. Gemini requires the configured credential for uncached requests; live service results may vary even at temperature zero. Use `--fresh-gemini` when a new provider call is required.
-
-To run the already-frozen model without changing settings:
-
-```sh
+# Re-evaluate the delivered frozen model locally:
 customerpulse evaluate --dataset data/research \
   --annotations data/annotations/annotations.json \
-  --model artifacts/model/model.joblib --output-dir outputs/reproduced-local-test
-customerpulse benchmark --workspace . --split test
+  --model artifacts/model/model.joblib --output-dir outputs/reproduced-local
+# Re-run all frozen methods, then export the new run:
+customerpulse benchmark --workspace . --split all
+python tools/export_evaluation.py --run outputs/workbench/runs/NEW_RUN.json \
+  --output-dir outputs/reproduced-comparison
+# Start a new validation-only search; does not change active settings:
+python tools/search_classifier.py --output outputs/new-search
+# To explicitly activate a new winner and rescore TF-IDF validation:
+python tools/search_classifier.py --output outputs/new-applied-search --apply
 ```
 
-To export a completed all-split run into separate metrics/error/evidence files, choose a new output directory:
+Use new output paths. Starting a new tuning cycle after seeing test results requires a new unseen holdout before making a fresh performance claim. JSON results retain dataset/reference fingerprints, parameters, source evidence, coverage and timings; the run manifest includes input/output checksums and reproduction commands.
 
-```sh
-python tools/export_evaluation.py \
-  --run outputs/workbench/runs/NEW_RUN.json \
-  --output-dir outputs/reproduced-three-method-test
-```
-
-Rebuilding the corpus with `python tools/prepare_dataset.py` uses the preserved original 300-message source and deterministic added scenarios. It also rebuilds the explicit author references, so do not run it over manual annotation edits without a backup. `python tools/build_annotator.py` regenerates the offline editor from the active corpus with blank annotations.
+`python tools/prepare_dataset.py` deterministically rebuilds the corpus and scenario references and replaces their files. Back up manual review edits before running it. `python tools/build_annotator.py` rebuilds the offline editor with blank labels and a versioned browser storage key. The old-domain annotation identity is rejected.

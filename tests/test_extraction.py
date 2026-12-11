@@ -8,7 +8,7 @@ class ExtractionTests(unittest.TestCase):
         return Email('e', 'c', '2026-10-01', 'Subject', body)
 
     def test_multi_intent_and_exact_evidence(self):
-        email = self.email('  We are interested in Atlas.\nWe plan to buy 20 Atlas seats next month. Please send a quote!')
+        email = self.email('  We are interested in Atlas.\nWe plan to buy 20 Flake graphite seats next month. Please send a quote!')
         findings = analyze([email])
         self.assertEqual({f.category for f in findings}, {'product_interest','purchase_plan','quote_request'})
         for f in findings:

@@ -61,12 +61,12 @@ test('import rejects version, duplicate IDs, changed original, incorrect Unicode
   for(const mutate of [d=>d.dataset.version='old',d=>d.emails[1]=d.emails[0],d=>d.annotations[1]=d.annotations[0],d=>d.emails[0].body+='!',d=>d.annotations[0].status='complete']){
     const d=blank();mutate(d);assert.throws(()=>core.validate(d,corpus));
   }
-  const d=blank(),i=8,s=corpus.segments[corpus.emails[i].email_id].find(s=>s.text.includes('Please'));
+  const d=blank(),i=6,s=corpus.segments[corpus.emails[i].email_id].find(s=>s.text.includes('✅'));
   Object.assign(d.annotations[i],{status:'complete',labels:['follow_up'],evidence:[{category:'follow_up',...s}]});
   core.validate(d,corpus);d.annotations[i].evidence[0].start++;assert.throws(()=>core.validate(d,corpus));
 });
 test('repeated sentences keep distinct offsets after emoji and newline',()=>{
-  const e=corpus.emails[6],s=corpus.segments[e.email_id].filter(s=>s.text.startsWith('Please'));
+  const e=corpus.emails[5],spans=corpus.segments[e.email_id],s=spans.filter(s=>spans.filter(t=>t.text===s.text).length>1);
   assert.equal(s.length,2);assert.equal(s[0].text,s[1].text);assert.notEqual(s[0].start,s[1].start);
   for(const email of corpus.emails)for(const span of corpus.segments[email.email_id])assert.equal(Array.from(email.body).slice(span.start,span.end).join(''),span.text);
 });

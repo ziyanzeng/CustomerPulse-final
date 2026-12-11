@@ -25,6 +25,28 @@ from .schemas import CATEGORIES, Finding
 METHODS = ('rules', 'tfidf', 'gemini')
 
 
+def validate_methods(methods):
+    if isinstance(methods,str) or not methods or any(m not in METHODS for m in methods) or len(set(methods))!=len(methods):
+        raise ValueError('Select one or more distinct methods: rules, tfidf, gemini')
+    return tuple(methods)
+
+
+def method_signature(settings,method):
+    if method=='rules':return fingerprint(settings['rules'])
+    return fingerprint(dict(configuration=settings[method],products=settings['rules']['products']))
+
+
+def merge_live_results(previous, current):
+    """Preserve other method results only for the identical source email batch."""
+    if not previous or previous['email_inputs']!=current['email_inputs']:
+        return current
+    result=deepcopy(current)
+    result['methods']={**previous['methods'],**current['methods']}
+    previous_configs=previous.get('method_configurations',{m:previous['configuration'] for m in previous['methods']})
+    result['method_configurations']={**previous_configs,**current['method_configurations']}
+    return result
+
+
 def defaults():
     return dict(schema_version=1, rules=load_rules(), tfidf=dict(training=asdict(TrainingConfig()),
                 thresholds={c: 0.5 for c in CATEGORIES}, model_path='artifacts/model/model.joblib'),
@@ -107,7 +129,7 @@ class Workspace:
     def model(self, settings):
         model = load_model(self.root / settings['tfidf']['model_path'])
         meta = model['metadata']
-        if meta.get('training_config') != settings['tfidf']['training']:
+        if asdict(TrainingConfig(**meta.get('training_config',{}))) != asdict(TrainingConfig(**settings['tfidf']['training'])):
             raise ValueError('Training parameters changed. Retrain the classifier before running it.')
         if meta.get('dataset_identity') != dataset_identity(self.manifest) or meta.get('split_digest') != fingerprint(self.manifest['entries']):
             raise ValueError('Model belongs to a different dataset or split. Retrain the classifier.')
@@ -244,6 +266,7 @@ class Workspace:
             output['metrics'][split] = report
 
     def benchmark(self, settings, split='validation', *, methods=METHODS, fresh=False, progress=None):
+        methods=validate_methods(methods)
         settings = validate_settings(settings)
         emails = self.select(split)
         run = dict(run_id=new_id(), created_at=datetime.now(timezone.utc).isoformat(), dataset=dataset_identity(self.manifest),
@@ -262,8 +285,30 @@ class Workspace:
     def history(self):
         paths = list((self.root/'artifacts/workbench/runs').glob('*.json')) + list((self.store/'runs').glob('*.json'))
         unique = {p.stem:read_json(p) for p in paths if p.is_file()}
-        runs = sorted(unique.values(),key=lambda r:r['run_id'],reverse=True)
+        runs = sorted(unique.values(),key=lambda r:(r.get('created_at',''),r['run_id']),reverse=True)
         return [r for r in runs if r['dataset'] == dataset_identity(self.manifest) and r['reference_digest'] == self.reference_digest]
+
+    def latest_comparison(self, split='validation', runs=None):
+        """Combine saved outputs for matching input coverage, retaining each run's provenance."""
+        emails=self.select(split);required={e.email_id for e in emails}
+        history=self.history() if runs is None else sorted(runs,key=lambda r:(r.get('created_at',''),r['run_id']),reverse=True)
+        result=dict(kind='comparison',dataset=dataset_identity(self.manifest),reference_digest=self.reference_digest,
+                    split=split,email_ids=[e.email_id for e in emails],methods={},method_sources={})
+        for method in METHODS:
+            source=next((r for r in history if method in r['methods'] and required<=set(r['email_ids'])
+                         and r['dataset']==result['dataset'] and r['reference_digest']==self.reference_digest),None)
+            if source is None:continue
+            output=deepcopy(source['methods'][method])
+            output['findings']=[f for f in output['findings'] if f['email_id'] in required]
+            output['completed_ids']=[i for i in output['completed_ids'] if i in required]
+            output['failures']=[dict(f,email_ids=[i for i in f['email_ids'] if i in required]) for f in output['failures'] if required&set(f['email_ids'])]
+            self.attach_metrics(output,emails)
+            result['methods'][method]=output
+            result['method_sources'][method]=dict(run_id=source['run_id'],created_at=source['created_at'],
+                email_count=len(source['email_ids']),configuration=source['configuration'],
+                signature=method_signature(source['configuration'],method))
+        result['run_id']='comparison-'+fingerprint({m:r['run_id'] for m,r in result['method_sources'].items()})[:12]+'-'+split
+        return result
 
     def leaderboard(self, runs=None):
         rows=[]
@@ -278,9 +323,11 @@ class Workspace:
                                      precision=metric['micro_precision'],recall=metric['micro_recall'],seconds=result['elapsed_seconds']))
         return sorted(rows,key=lambda r:(r['macro_f1'],r['micro_f1']),reverse=True)
 
-    def live(self, emails, settings, *, progress=None):
+    def live(self, emails, settings, *, methods=METHODS, progress=None):
         from .data_io import validate_emails
+        methods=validate_methods(methods)
         emails = validate_emails(emails)
         settings = validate_settings(settings)
         return dict(email_inputs=[asdict(e) for e in emails], configuration=settings, configuration_digest=fingerprint(settings),
-                    methods={method:self.run_method(method,emails,settings, fresh=True,progress=progress) for method in METHODS})
+                    method_configurations={method:deepcopy(settings) for method in methods},
+                    methods={method:self.run_method(method,emails,settings, fresh=True,progress=progress) for method in methods})

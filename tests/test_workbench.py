@@ -121,3 +121,53 @@ class WorkbenchTests(unittest.TestCase):
         self.assertEqual(self.metadata['training_config'],asdict(TrainingConfig()))
         for config in [{'C':0},{'min_df':0},{'char_min_ngram':5,'char_max_ngram':2},{'class_weight':'bad'}]:
             with self.assertRaises(ValueError):TrainingConfig(**config)
+
+    def test_latest_comparison_retains_provenance_and_filters_scope(self):
+        w=self.workspace
+        rules=w.benchmark(self.settings,'all',methods=('rules',))
+        tfidf=w.benchmark(self.settings,'validation',methods=('tfidf',))
+        result=w.latest_comparison('validation')
+        self.assertEqual(set(result['methods']),{'rules','tfidf'})
+        self.assertEqual(result['method_sources']['rules']['run_id'],rules['run_id'])
+        self.assertEqual(result['method_sources']['tfidf']['run_id'],tfidf['run_id'])
+        self.assertEqual(result['methods']['rules']['metrics']['validation']['email_count'],180)
+        self.assertEqual(set(w.latest_comparison('all')['methods']),{'rules'})
+        self.assertEqual(len(rules['methods']['rules']['completed_ids']),600)
+        self.assertEqual(len(result['methods']['rules']['completed_ids']),180)
+
+    def test_methods_validation_and_no_unselected_provider_call(self):
+        w=self.workspace
+        email=Email('NEW','C','2026-12-10','Test','Please call next week.')
+        with patch.object(RemoteProvider,'complete',side_effect=AssertionError('Must not call Gemini')):
+            self.assertEqual(set(w.live([email],self.settings,methods=('rules',))['methods']),{'rules'})
+            self.assertEqual(set(w.benchmark(self.settings,methods=('tfidf',))['methods']),{'tfidf'})
+        for methods in [(),('rules','rules'),('bad',),'rules']:
+            with self.assertRaises(ValueError):w.benchmark(self.settings,methods=methods)
+            with self.assertRaises(ValueError):w.live([email],self.settings,methods=methods)
+
+    def test_fast_threshold_search_matches_real_pipeline_and_ignores_test(self):
+        import numpy as np
+        from customerpulse.tuning import email_probabilities,normalize_predictions,matrix_metrics,run_search
+        from customerpulse.classifier import predict_probabilities,findings_from_probabilities
+        from customerpulse.workbench import metric_report
+        w=self.workspace;emails=w.select('validation');model=w.model(self.settings)
+        rows,probabilities=predict_probabilities(emails,model)
+        pooled=email_probabilities(emails,rows,probabilities)
+        expected=np.array([[c in w.records[e.email_id]['labels'] for c in CATEGORIES] for e in emails])
+        for value in (.1,.35,.5,.9):
+            thresholds={c:value for c in CATEGORIES}
+            fast=matrix_metrics(expected,normalize_predictions(pooled,thresholds))
+            slow=metric_report(emails,w.records,findings_from_probabilities(emails,rows,probabilities,thresholds,self.settings['rules']))
+            for key in fast:self.assertAlmostEqual(fast[key],slow[key])
+        calls=[]
+        original=w.select
+        def restricted(split):
+            calls.append(split)
+            if split=='test':raise AssertionError('Optimizer must not read test examples')
+            return original(split)
+        with patch.object(w,'select',side_effect=restricted):
+            _,report,_=run_search(w,configs=[asdict(TrainingConfig(C=.3,char_weight=2.0))])
+        self.assertNotIn('test',calls)
+        self.assertEqual(report['model_candidates'],1)
+        self.assertGreaterEqual(report['best']['macro_f1'],report['baseline']['macro_f1'])
+        self.assertEqual(w.settings(),self.settings)

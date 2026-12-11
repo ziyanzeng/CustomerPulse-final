@@ -45,8 +45,8 @@ def make_finding(email, category, evidence, start, end, rules=None):
     products = tuple(p for p, aliases in rules["products"].items()
                      if any(re.search(alias_pattern(a), evidence, re.I) for a in aliases))
     product_words = "|".join(re.escape(a) for aliases in rules["products"].values() for a in aliases)
-    quantity = re.search(r"(?<!\d)(\d+)\s*(?:个\s*)?(?:(?:" + product_words + r")\s*)?(units?\b|licenses?\b|seats?\b|个席位|个许可|份许可|套|台|席位|许可证)", evidence, re.I)
-    timing = re.search(r"\b(?:next (?:week|month|quarter)|this (?:week|month|quarter)|Q[1-4](?: \d{4})?)\b|\d{4}-\d{2}-\d{2}|(?:下|本|这)(?:周|个月|月|季度)|明年(?:第?[一二三四1-4]季度)?|\d{4}年(?:第?[一二三四1-4]季度)?|周[一二三四五六日天](?:前)?", evidence, re.I)
+    quantity = re.search(r"(?<!\d)(\d+(?:\.\d+)?)\s*[-–]?\s*(?:个\s*)?(?:(?:" + product_words + r")\s*)?((?:metric\s+)?tonnes?\b|tons?\b|kg\b|kilograms?\b|MT\b|公吨|吨|公斤|千克|units?\b|licenses?\b|seats?\b|个席位|个许可|份许可|套|台|席位|许可证)", evidence, re.I)
+    timing = re.search(r"\b(?:next (?:week|month|quarter)|this (?:week|month|quarter)|Q[1-4](?: \d{4})?)\b|\d{4}-\d{2}-\d{2}|\b(?:per month|monthly|in \d+ (?:days?|weeks?|months?)|\d+-month(?: basis)?)\b|每月|\d+个月|(?:下|本|这)(?:周|个月|月|季度)|明年(?:第?[一二三四1-4]季度)?|\d{4}年(?:第?[一二三四1-4]季度)?|周[一二三四五六日天](?:前)?", evidence, re.I)
     return Finding(email.email_id, email.customer_id, email.date, category, evidence, start, end, products,
                    f"{quantity.group(1)} {quantity.group(2)}" if quantity and category in ("purchase_plan", "order_placement", "quote_request") else None,
                    timing.group() if timing and category in ("purchase_plan", "follow_up", "order_placement", "quote_request") else None)

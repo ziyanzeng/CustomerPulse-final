@@ -32,19 +32,19 @@ class IntegrationTests(unittest.TestCase):
         self.assertNotEqual(values[-1][1], values[-2][1])
 
     def test_chinese_multilabel_and_explicit_fields(self):
-        e = self.email('我们对Atlas很感兴趣。我们计划下个月购买20个Atlas席位。请下周发送报价。')
+        e = self.email('我们对Flake graphite很感兴趣。我们计划下个月购买20个Flake graphite席位。请下周发送报价。')
         result = Analyzer().analyze([e])
         self.assertEqual({f.category for f in result['findings']}, {'product_interest','purchase_plan','quote_request'})
         purchase = next(f for f in result['findings'] if f.category == 'purchase_plan')
-        self.assertEqual((purchase.products, purchase.quantity, purchase.timing), (('Atlas',), '20 席位', '下个月'))
+        self.assertEqual((purchase.products, purchase.quantity, purchase.timing), (('Flake graphite',), '20 席位', '下个月'))
         self.assertTrue(all(e.body[f.start:f.end] == f.evidence for f in result['findings']))
         self.assertEqual(result['summaries'][0].customer_id, e.customer_id)
 
     def test_negative_cancelled_historical_conditional(self):
-        texts = ['我们对Atlas不感兴趣。', '我们不打算采购Atlas。', '采购Atlas的计划已取消。',
-                 '去年计划采购Atlas。', '如果预算批准，我们计划采购Atlas。', '请不要发送报价。',
-                 'We planned to buy Atlas last year.', 'We no longer intend to purchase Atlas.',
-                 'If funding arrives, we will buy Atlas.', 'Our callback request was withdrawn.']
+        texts = ['我们对Flake graphite不感兴趣。', '我们不打算采购Flake graphite。', '采购Flake graphite的计划已取消。',
+                 '去年计划采购Flake graphite。', '如果预算批准，我们计划采购Flake graphite。', '请不要发送报价。',
+                 'We planned to buy Flake graphite last year.', 'We no longer intend to purchase Flake graphite.',
+                 'If funding arrives, we will buy Flake graphite.', 'Our callback request was withdrawn.']
         for text in texts:
             with self.subTest(text=text): self.assertEqual({f.category for f in Analyzer().analyze([self.email(text)])['findings']}, {'regular'})
 
@@ -94,16 +94,32 @@ class IntegrationTests(unittest.TestCase):
             source.write_text('{broken')
             self.assertEqual(self.run_cli(['validate-data','--input',str(source)]),2)
 
-    def test_dataset_language_balance_and_preserved_legacy(self):
+    def test_dataset_language_industry_balance_and_stale_rejection(self):
         emails, manifest=load_dataset()
-        self.assertEqual(manifest['version'],'3.0.0')
+        self.assertEqual(manifest['version'],'4.0.1')
         for split, n in [('train',180),('validation',90),('test',30)]:
             self.assertEqual(Counter(r['language'] for r in manifest['entries'] if r['split']==split),{'en':n,'zh':n})
         for family in {r['scenario_family'] for r in manifest['entries']}:
             self.assertEqual(Counter(r['language'] for r in manifest['entries'] if r['scenario_family']==family),{'en':5,'zh':5})
-        source=json.loads((ROOT/'tools/source/annotated-v2.json').read_text())
-        self.assertEqual([asdict(e) for e in emails[:300]],source['emails'])
-        with self.assertRaises(ValueError): load_annotations(ROOT/'tools/source/annotated-v2.json',emails,manifest)
+        self.assertEqual(manifest['dataset_id'],'customerpulse-carbon-materials-600')
+        self.assertEqual(Counter(r['industry'] for r in manifest['entries']), {k:100 for k in manifest['industries']})
+        self.assertEqual(len({e.body for e in emails}),600)
+        records=load_annotations(ROOT/'data/annotations/annotations.json',emails,manifest)
+        from customerpulse.schemas import CATEGORIES
+        for split in ('train','validation','test'):
+            for category in CATEGORIES:
+                counts=Counter(r['language'] for r in manifest['entries'] if r['split']==split and category in records[r['email_id']]['labels'])
+                self.assertGreater(counts['en'],0)
+                self.assertEqual(counts['en'],counts['zh'])
+        for industry in manifest['industries']:
+            self.assertEqual(Counter(r['split'] for r in manifest['entries'] if r['industry']==industry),dict(train=60,validation=30,test=10))
+        text=' '.join(e.subject+' '+e.body for e in emails).lower()
+        for excluded in ['atlas','beacon','cedar','licenses','software','席位','软件','许可证']:
+            self.assertNotIn(excluded,text)
+        from customerpulse.annotations import make_document, validate_document
+        stale=make_document(emails,manifest)
+        stale['dataset']['version']='3.0.0'
+        with self.assertRaises(ValueError): validate_document(stale,emails,manifest)
 
     def test_threshold_override_does_not_change_saved_model(self):
         emails, manifest, doc=fixture()

@@ -28,7 +28,7 @@ def score(expected, predicted):
             "micro_f1": 2 * tp / (2 * tp + fp + fn) if 2 * tp + fp + fn else 0.0,
             "email_count": len(expected), "errors": errors,
             "exact_match_accuracy": (len(expected)-len(errors))/len(expected) if expected else 0.0,
-            "limitation": "Small synthetic development set; not a held-out generalization estimate."}
+            "limitation": "Synthetic single-reference corpus; interpret scores with the recorded split and review protocol. Not a real-enterprise performance estimate."}
 
 
 def evaluate(emails, annotation_path):

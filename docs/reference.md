@@ -5,7 +5,7 @@
 UTF-8 JSONL: one object per line with the required fields below. Identifiers must be nonempty and unique within a batch; dates use `YYYY-MM-DD`.
 
 ```json
-{"email_id":"EIS-104","customer_id":"CUSTOMER-42","date":"2026-12-10","subject":"Pricing","body":"We are interested in Atlas. Please quote 20 seats."}
+{"email_id":"EIS-104","customer_id":"CUSTOMER-42","date":"2026-12-10","subject":"Pricing","body":"Do you supply flake graphite?"}
 ```
 
 The SDK accepts `Email` instances or mappings with these fields. It accepts an empty batch; file validation expects valid records. Existing JSONL names and `run_pipeline` arguments remain supported.
@@ -14,14 +14,16 @@ The SDK accepts `Email` instances or mappings with these fields. It accepts an e
 
 | Identifier | Positive intent |
 |---|---|
-| `product_interest` | Current inquiry, evaluation, feature question or trial interest |
+| `product_interest` | Initial supply, grade/specification, suitability or evaluation inquiry |
 | `purchase_plan` | Future purchasing intent or an internally approved future plan |
-| `follow_up` | General reply, update, document, callback, meeting or demo request |
+| `follow_up` | Chasing an existing exchange or promised shipment/document; concrete scheduled call/meeting |
 | `quote_request` | Price, quotation, cost estimate or commercial offer request |
 | `order_placement` | Firm order actually placed, submitted or released for fulfillment now |
 | `complaint` | Current unresolved grievance about product, billing, delivery or service |
 | `regular` | Routine information, or only negated/cancelled/historical needs |
 | `junk` | Unsolicited spam, fraudulent prizes or credential-stealing messages |
+
+Indicative consumption, tonnage, destination and polite first-contact requests for a reply do not establish purchase plans, quotes or follow-ups. A pure pricing request does not additionally imply product interest.
 
 Business categories may coexist. Quote requests do not also imply follow-up merely because a written quote or deadline is requested. Internal approval to buy in a future period remains a purchase plan unless the email places a binding order now. These boundaries can be ambiguous in real correspondence; the benchmark is a single reference interpretation.
 
@@ -37,16 +39,12 @@ from customerpulse import Analyzer, AnalysisConfig, Email, export_result
 config = AnalysisConfig(
     method="tfidf",
     model_path="/absolute/path/to/trusted/model.joblib",
-    threshold={
-        "product_interest": .6, "purchase_plan": .45, "follow_up": .4,
-        "quote_request": .35, "order_placement": .25, "complaint": .15,
-        "regular": .2, "junk": .15,
-    },
-    product_aliases={"InventoryPro": ["InventoryPro", "库存通"]},
+    # Omit threshold to use the frozen per-category values stored in the model.
+    product_aliases={"Graphite grade X": ["GX-99", "石墨GX99"]},
 )
 engine = Analyzer(config)
 result = engine.analyze(
-    [Email("CIM-88", "ACCT-7", "2026-12-10", "Inquiry", "请提供库存通的报价。")],
+    [Email("CIM-88", "ACCT-7", "2026-12-10", "Inquiry", "请提供25吨GX-99的报价。")],
     customer_ids=["ACCT-7"], start_date="2026-12-01", end_date="2026-12-31",
 )
 record = export_result(result)
@@ -85,10 +83,10 @@ Annotation schema 2 includes dataset ID/version/fingerprint, exact emails and on
   "email_id":"CP001",
   "status":"complete",
   "labels":["product_interest"],
-  "evidence":[{"category":"product_interest","text":"We are interested in Atlas.","start":0,"end":27}],
+  "evidence":[{"category":"product_interest","text":"Do you supply flake graphite?","start":0,"end":28}],
   "notes":"",
   "no_need":false
 }
 ```
 
-The span above illustrates the structure; actual spans must match an exact segmented sentence in the embedded email. Status is `unannotated`, `draft`, `review` or `complete`. Every completed label requires evidence. Review requires notes. `no_need` is retained for legacy interchange; the eight-category editor uses explicit regular instead. Unfinished rows never become negative training examples. Changed data requires a new identity and browser storage key.
+The span above illustrates the structure; actual spans must match an exact segmented sentence in the embedded email. Status is `unannotated`, `draft`, `review` or `complete`. Every completed label requires evidence. Review requires notes. `no_need` is retained for legacy interchange; the eight-category editor uses explicit regular instead. Unfinished rows never become negative training examples. Changed data requires a new identity and browser storage key. The carbon-material corpus has a new ID, version and fingerprint, so software-domain annotations cannot be imported silently.

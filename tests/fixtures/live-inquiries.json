@@ -1,0 +1,123 @@
+[
+  {
+    "email_id": "reported-first-contact",
+    "customer_id": "PROBE-0",
+    "date": "2026-12-10",
+    "subject": "Looking for Calcium Calcite",
+    "body": "Hello,\n\nI am the purchasing department manager at Atlantics Inc. We are a Chemical Production company and we are finding raw materials to use. I went through your website, and I was wondering do you sell calcium calcite by any chance? We need roughly 100 tons per months, shipped to SF, on a 3-month basis. If you do sell and are interested in doing business with us, please reply to this email, we can have a further discussion on the details.\n\nBest,\nAdams\nPurchasing Department @ Atlantics Inc.",
+    "expected": [
+      "product_interest"
+    ]
+  },
+  {
+    "email_id": "carbon-first-contact",
+    "customer_id": "PROBE-1",
+    "date": "2026-12-10",
+    "subject": "Sourcing graphite",
+    "body": "Hello, we manufacture brake pads and are looking for a supplier of natural flake graphite. Do you sell grades for friction materials? Our estimated use is 80 tonnes per month. If you can supply it, please reply so we can discuss further.",
+    "expected": [
+      "product_interest"
+    ]
+  },
+  {
+    "email_id": "carbon-first-contact-zh",
+    "customer_id": "PROBE-2",
+    "date": "2026-12-10",
+    "subject": "石墨原料了解",
+    "body": "您好，我们做钻井液材料，想了解贵司是否供应石墨粉？预计每月需要60吨，运到青岛。如果可以供货，请回复，我们再谈细节。",
+    "expected": [
+      "product_interest"
+    ]
+  },
+  {
+    "email_id": "explicit-quote",
+    "customer_id": "PROBE-3",
+    "date": "2026-12-10",
+    "subject": "Graphite quotation",
+    "body": "Please quote your delivered price for 25 tonnes of synthetic graphite to Houston.",
+    "expected": [
+      "quote_request"
+    ]
+  },
+  {
+    "email_id": "explicit-quote-zh",
+    "customer_id": "PROBE-4",
+    "date": "2026-12-10",
+    "subject": "增碳剂询价",
+    "body": "请提供25吨增碳剂的到货报价，收货地为青岛。",
+    "expected": [
+      "quote_request"
+    ]
+  },
+  {
+    "email_id": "future-plan",
+    "customer_id": "PROBE-5",
+    "date": "2026-12-10",
+    "subject": "Planned purchase",
+    "body": "We have decided to purchase 50 tonnes of graphitized petroleum coke next quarter.",
+    "expected": [
+      "purchase_plan"
+    ]
+  },
+  {
+    "email_id": "firm-order",
+    "customer_id": "PROBE-6",
+    "date": "2026-12-10",
+    "subject": "Firm purchase",
+    "body": "We hereby place a firm order for 40 tonnes of flake graphite.",
+    "expected": [
+      "order_placement"
+    ]
+  },
+  {
+    "email_id": "chasing-quote",
+    "customer_id": "PROBE-7",
+    "date": "2026-12-10",
+    "subject": "Previous quotation",
+    "body": "Following up on our previous email: can you update us on the graphite quotation requested last week?",
+    "expected": [
+      "follow_up"
+    ]
+  },
+  {
+    "email_id": "unresolved-quality",
+    "customer_id": "PROBE-8",
+    "date": "2026-12-10",
+    "subject": "Quality problem",
+    "body": "The delivered graphite powder is out of specification and the quality issue remains unresolved.",
+    "expected": [
+      "complaint"
+    ]
+  },
+  {
+    "email_id": "closed-quality",
+    "customer_id": "PROBE-9",
+    "date": "2026-12-10",
+    "subject": "Resolved case",
+    "body": "Our former complaint about graphite powder has been fully resolved; this is only an acknowledgment.",
+    "expected": [
+      "regular"
+    ]
+  },
+  {
+    "email_id": "fraudulent-prize",
+    "customer_id": "PROBE-10",
+    "date": "2026-12-10",
+    "subject": "Prize notice",
+    "body": "Congratulations, lottery winner: send your bank password and an advance fee to claim your cash prize.",
+    "expected": [
+      "junk"
+    ]
+  },
+  {
+    "email_id": "real-multi-intent",
+    "customer_id": "PROBE-11",
+    "date": "2026-12-10",
+    "subject": "Plan and pricing",
+    "body": "We plan to buy 25 tonnes of calcined petroleum coke next month. Please send a written quotation for that quantity.",
+    "expected": [
+      "purchase_plan",
+      "quote_request"
+    ]
+  }
+]

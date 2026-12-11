@@ -1,7 +1,7 @@
 {
-  "dataset_id": "customerpulse-eight-category-600",
-  "version": "3.0.0",
-  "fingerprint": "f1d09f31e5fbdb2584de07703b464793b6986e6af27b6c7c4b5256e2ea29606f",
+  "dataset_id": "customerpulse-carbon-materials-600",
+  "version": "4.0.1",
+  "fingerprint": "369b71215152e122e100a497eb83f7927893cc004d9838ec41758fa156f31650",
   "languages": [
     "en",
     "zh"
@@ -16,3614 +16,4223 @@
     "regular",
     "junk"
   ],
+  "industries": [
+    "brake_pads",
+    "recarburizers",
+    "metal_smelting",
+    "specialty_materials",
+    "drilling",
+    "foundry"
+  ],
   "split_counts": {
     "train": 360,
     "validation": 180,
     "test": 60
   },
-  "split_policy": "60/30/10 by customer/scenario group; 60 groups, five messages per language per group. Original 300 split 180/90/30; added 300 split 180/90/30. Wording banks separated for new groups.",
-  "annotation_protocol": "Original reference spans retained with reviewed taxonomy migration; expanded synthetic scenario references authored explicitly alongside source sentences, not model predictions. Single reference set, no independent adjudication.",
-  "limitation": "The original 300 have been examined in earlier development. This repartition is a development holdout, not a newly unseen external benchmark. New messages are templated.",
+  "split_policy": "60 customer/scenario groups; 10 per industry, 6 train / 3 validation / 1 test. Five English and five Chinese messages per group. Wording banks separated by split; paired translations never cross splits.",
+  "annotation_protocol": "Reference labels and exact spans authored alongside fictional scenarios. No evaluated-model predictions used. Independent review pending. Blank annotator provided for review.",
+  "intent_policy": "Initial availability/specification inquiries are product_interest. Indicative volume is not purchase commitment. Courtesy replies are not follow_up. Pricing requires explicit price requests. Follow_up requires an existing unresolved exchange or transaction.",
+  "limitation": "Controlled templated synthetic corpus; related structures remain across splits. Validation search may overfit. Scores do not establish real-enterprise email performance or independent human verification.",
   "entries": [
     {
       "email_id": "CP001",
       "split": "train",
-      "scenario_family": "F01",
-      "language": "en"
+      "scenario_family": "CARBON-01",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP002",
       "split": "train",
-      "scenario_family": "F01",
-      "language": "zh"
+      "scenario_family": "CARBON-01",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP003",
       "split": "train",
-      "scenario_family": "F01",
-      "language": "en"
+      "scenario_family": "CARBON-01",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP004",
       "split": "train",
-      "scenario_family": "F01",
-      "language": "zh"
+      "scenario_family": "CARBON-01",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP005",
       "split": "train",
-      "scenario_family": "F01",
-      "language": "en"
+      "scenario_family": "CARBON-01",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP006",
       "split": "train",
-      "scenario_family": "F01",
-      "language": "zh"
+      "scenario_family": "CARBON-01",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP007",
       "split": "train",
-      "scenario_family": "F01",
-      "language": "en"
+      "scenario_family": "CARBON-01",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP008",
       "split": "train",
-      "scenario_family": "F01",
-      "language": "zh"
+      "scenario_family": "CARBON-01",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP009",
       "split": "train",
-      "scenario_family": "F01",
-      "language": "en"
+      "scenario_family": "CARBON-01",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP010",
       "split": "train",
-      "scenario_family": "F01",
-      "language": "zh"
+      "scenario_family": "CARBON-01",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP011",
       "split": "train",
-      "scenario_family": "F02",
-      "language": "zh"
+      "scenario_family": "CARBON-02",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP012",
       "split": "train",
-      "scenario_family": "F02",
-      "language": "en"
+      "scenario_family": "CARBON-02",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP013",
       "split": "train",
-      "scenario_family": "F02",
-      "language": "zh"
+      "scenario_family": "CARBON-02",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP014",
       "split": "train",
-      "scenario_family": "F02",
-      "language": "en"
+      "scenario_family": "CARBON-02",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP015",
       "split": "train",
-      "scenario_family": "F02",
-      "language": "zh"
+      "scenario_family": "CARBON-02",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP016",
       "split": "train",
-      "scenario_family": "F02",
-      "language": "en"
+      "scenario_family": "CARBON-02",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP017",
       "split": "train",
-      "scenario_family": "F02",
-      "language": "zh"
+      "scenario_family": "CARBON-02",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP018",
       "split": "train",
-      "scenario_family": "F02",
-      "language": "en"
+      "scenario_family": "CARBON-02",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP019",
       "split": "train",
-      "scenario_family": "F02",
-      "language": "zh"
+      "scenario_family": "CARBON-02",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP020",
       "split": "train",
-      "scenario_family": "F02",
-      "language": "en"
+      "scenario_family": "CARBON-02",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP021",
       "split": "train",
-      "scenario_family": "F03",
-      "language": "en"
+      "scenario_family": "CARBON-03",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP022",
       "split": "train",
-      "scenario_family": "F03",
-      "language": "zh"
+      "scenario_family": "CARBON-03",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP023",
       "split": "train",
-      "scenario_family": "F03",
-      "language": "en"
+      "scenario_family": "CARBON-03",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP024",
       "split": "train",
-      "scenario_family": "F03",
-      "language": "zh"
+      "scenario_family": "CARBON-03",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP025",
       "split": "train",
-      "scenario_family": "F03",
-      "language": "en"
+      "scenario_family": "CARBON-03",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP026",
       "split": "train",
-      "scenario_family": "F03",
-      "language": "zh"
+      "scenario_family": "CARBON-03",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP027",
       "split": "train",
-      "scenario_family": "F03",
-      "language": "en"
+      "scenario_family": "CARBON-03",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP028",
       "split": "train",
-      "scenario_family": "F03",
-      "language": "zh"
+      "scenario_family": "CARBON-03",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP029",
       "split": "train",
-      "scenario_family": "F03",
-      "language": "en"
+      "scenario_family": "CARBON-03",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP030",
       "split": "train",
-      "scenario_family": "F03",
-      "language": "zh"
+      "scenario_family": "CARBON-03",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP031",
       "split": "train",
-      "scenario_family": "F04",
-      "language": "zh"
+      "scenario_family": "CARBON-04",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP032",
       "split": "train",
-      "scenario_family": "F04",
-      "language": "en"
+      "scenario_family": "CARBON-04",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP033",
       "split": "train",
-      "scenario_family": "F04",
-      "language": "zh"
+      "scenario_family": "CARBON-04",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP034",
       "split": "train",
-      "scenario_family": "F04",
-      "language": "en"
+      "scenario_family": "CARBON-04",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP035",
       "split": "train",
-      "scenario_family": "F04",
-      "language": "zh"
+      "scenario_family": "CARBON-04",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP036",
       "split": "train",
-      "scenario_family": "F04",
-      "language": "en"
+      "scenario_family": "CARBON-04",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP037",
       "split": "train",
-      "scenario_family": "F04",
-      "language": "zh"
+      "scenario_family": "CARBON-04",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP038",
       "split": "train",
-      "scenario_family": "F04",
-      "language": "en"
+      "scenario_family": "CARBON-04",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP039",
       "split": "train",
-      "scenario_family": "F04",
-      "language": "zh"
+      "scenario_family": "CARBON-04",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP040",
       "split": "train",
-      "scenario_family": "F04",
-      "language": "en"
+      "scenario_family": "CARBON-04",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP041",
       "split": "train",
-      "scenario_family": "F05",
-      "language": "en"
+      "scenario_family": "CARBON-05",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP042",
       "split": "train",
-      "scenario_family": "F05",
-      "language": "zh"
+      "scenario_family": "CARBON-05",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP043",
       "split": "train",
-      "scenario_family": "F05",
-      "language": "en"
+      "scenario_family": "CARBON-05",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP044",
       "split": "train",
-      "scenario_family": "F05",
-      "language": "zh"
+      "scenario_family": "CARBON-05",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP045",
       "split": "train",
-      "scenario_family": "F05",
-      "language": "en"
+      "scenario_family": "CARBON-05",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP046",
       "split": "train",
-      "scenario_family": "F05",
-      "language": "zh"
+      "scenario_family": "CARBON-05",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP047",
       "split": "train",
-      "scenario_family": "F05",
-      "language": "en"
+      "scenario_family": "CARBON-05",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP048",
       "split": "train",
-      "scenario_family": "F05",
-      "language": "zh"
+      "scenario_family": "CARBON-05",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP049",
       "split": "train",
-      "scenario_family": "F05",
-      "language": "en"
+      "scenario_family": "CARBON-05",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP050",
       "split": "train",
-      "scenario_family": "F05",
-      "language": "zh"
+      "scenario_family": "CARBON-05",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP051",
       "split": "train",
-      "scenario_family": "F06",
-      "language": "zh"
+      "scenario_family": "CARBON-06",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP052",
       "split": "train",
-      "scenario_family": "F06",
-      "language": "en"
+      "scenario_family": "CARBON-06",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP053",
       "split": "train",
-      "scenario_family": "F06",
-      "language": "zh"
+      "scenario_family": "CARBON-06",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP054",
       "split": "train",
-      "scenario_family": "F06",
-      "language": "en"
+      "scenario_family": "CARBON-06",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP055",
       "split": "train",
-      "scenario_family": "F06",
-      "language": "zh"
+      "scenario_family": "CARBON-06",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP056",
       "split": "train",
-      "scenario_family": "F06",
-      "language": "en"
+      "scenario_family": "CARBON-06",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP057",
       "split": "train",
-      "scenario_family": "F06",
-      "language": "zh"
+      "scenario_family": "CARBON-06",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP058",
       "split": "train",
-      "scenario_family": "F06",
-      "language": "en"
+      "scenario_family": "CARBON-06",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP059",
       "split": "train",
-      "scenario_family": "F06",
-      "language": "zh"
+      "scenario_family": "CARBON-06",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP060",
       "split": "train",
-      "scenario_family": "F06",
-      "language": "en"
+      "scenario_family": "CARBON-06",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP061",
-      "split": "train",
-      "scenario_family": "F07",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-07",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP062",
-      "split": "train",
-      "scenario_family": "F07",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-07",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP063",
-      "split": "train",
-      "scenario_family": "F07",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-07",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP064",
-      "split": "train",
-      "scenario_family": "F07",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-07",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP065",
-      "split": "train",
-      "scenario_family": "F07",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-07",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP066",
-      "split": "train",
-      "scenario_family": "F07",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-07",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP067",
-      "split": "train",
-      "scenario_family": "F07",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-07",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP068",
-      "split": "train",
-      "scenario_family": "F07",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-07",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP069",
-      "split": "train",
-      "scenario_family": "F07",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-07",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP070",
-      "split": "train",
-      "scenario_family": "F07",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-07",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP071",
-      "split": "train",
-      "scenario_family": "F08",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-08",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP072",
-      "split": "train",
-      "scenario_family": "F08",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-08",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP073",
-      "split": "train",
-      "scenario_family": "F08",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-08",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP074",
-      "split": "train",
-      "scenario_family": "F08",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-08",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP075",
-      "split": "train",
-      "scenario_family": "F08",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-08",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP076",
-      "split": "train",
-      "scenario_family": "F08",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-08",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP077",
-      "split": "train",
-      "scenario_family": "F08",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-08",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP078",
-      "split": "train",
-      "scenario_family": "F08",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-08",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP079",
-      "split": "train",
-      "scenario_family": "F08",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-08",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP080",
-      "split": "train",
-      "scenario_family": "F08",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-08",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP081",
-      "split": "train",
-      "scenario_family": "F09",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-09",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP082",
-      "split": "train",
-      "scenario_family": "F09",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-09",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP083",
-      "split": "train",
-      "scenario_family": "F09",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-09",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP084",
-      "split": "train",
-      "scenario_family": "F09",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-09",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP085",
-      "split": "train",
-      "scenario_family": "F09",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-09",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP086",
-      "split": "train",
-      "scenario_family": "F09",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-09",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP087",
-      "split": "train",
-      "scenario_family": "F09",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-09",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP088",
-      "split": "train",
-      "scenario_family": "F09",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-09",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP089",
-      "split": "train",
-      "scenario_family": "F09",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-09",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP090",
-      "split": "train",
-      "scenario_family": "F09",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-09",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP091",
-      "split": "train",
-      "scenario_family": "F10",
-      "language": "zh"
+      "split": "test",
+      "scenario_family": "CARBON-10",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP092",
-      "split": "train",
-      "scenario_family": "F10",
-      "language": "en"
+      "split": "test",
+      "scenario_family": "CARBON-10",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP093",
-      "split": "train",
-      "scenario_family": "F10",
-      "language": "zh"
+      "split": "test",
+      "scenario_family": "CARBON-10",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP094",
-      "split": "train",
-      "scenario_family": "F10",
-      "language": "en"
+      "split": "test",
+      "scenario_family": "CARBON-10",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP095",
-      "split": "train",
-      "scenario_family": "F10",
-      "language": "zh"
+      "split": "test",
+      "scenario_family": "CARBON-10",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP096",
-      "split": "train",
-      "scenario_family": "F10",
-      "language": "en"
+      "split": "test",
+      "scenario_family": "CARBON-10",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP097",
-      "split": "train",
-      "scenario_family": "F10",
-      "language": "zh"
+      "split": "test",
+      "scenario_family": "CARBON-10",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP098",
-      "split": "train",
-      "scenario_family": "F10",
-      "language": "en"
+      "split": "test",
+      "scenario_family": "CARBON-10",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP099",
-      "split": "train",
-      "scenario_family": "F10",
-      "language": "zh"
+      "split": "test",
+      "scenario_family": "CARBON-10",
+      "language": "zh",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP100",
-      "split": "train",
-      "scenario_family": "F10",
-      "language": "en"
+      "split": "test",
+      "scenario_family": "CARBON-10",
+      "language": "en",
+      "industry": "brake_pads"
     },
     {
       "email_id": "CP101",
       "split": "train",
-      "scenario_family": "F11",
-      "language": "en"
+      "scenario_family": "CARBON-11",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP102",
       "split": "train",
-      "scenario_family": "F11",
-      "language": "zh"
+      "scenario_family": "CARBON-11",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP103",
       "split": "train",
-      "scenario_family": "F11",
-      "language": "en"
+      "scenario_family": "CARBON-11",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP104",
       "split": "train",
-      "scenario_family": "F11",
-      "language": "zh"
+      "scenario_family": "CARBON-11",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP105",
       "split": "train",
-      "scenario_family": "F11",
-      "language": "en"
+      "scenario_family": "CARBON-11",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP106",
       "split": "train",
-      "scenario_family": "F11",
-      "language": "zh"
+      "scenario_family": "CARBON-11",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP107",
       "split": "train",
-      "scenario_family": "F11",
-      "language": "en"
+      "scenario_family": "CARBON-11",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP108",
       "split": "train",
-      "scenario_family": "F11",
-      "language": "zh"
+      "scenario_family": "CARBON-11",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP109",
       "split": "train",
-      "scenario_family": "F11",
-      "language": "en"
+      "scenario_family": "CARBON-11",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP110",
       "split": "train",
-      "scenario_family": "F11",
-      "language": "zh"
+      "scenario_family": "CARBON-11",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP111",
       "split": "train",
-      "scenario_family": "F12",
-      "language": "zh"
+      "scenario_family": "CARBON-12",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP112",
       "split": "train",
-      "scenario_family": "F12",
-      "language": "en"
+      "scenario_family": "CARBON-12",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP113",
       "split": "train",
-      "scenario_family": "F12",
-      "language": "zh"
+      "scenario_family": "CARBON-12",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP114",
       "split": "train",
-      "scenario_family": "F12",
-      "language": "en"
+      "scenario_family": "CARBON-12",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP115",
       "split": "train",
-      "scenario_family": "F12",
-      "language": "zh"
+      "scenario_family": "CARBON-12",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP116",
       "split": "train",
-      "scenario_family": "F12",
-      "language": "en"
+      "scenario_family": "CARBON-12",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP117",
       "split": "train",
-      "scenario_family": "F12",
-      "language": "zh"
+      "scenario_family": "CARBON-12",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP118",
       "split": "train",
-      "scenario_family": "F12",
-      "language": "en"
+      "scenario_family": "CARBON-12",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP119",
       "split": "train",
-      "scenario_family": "F12",
-      "language": "zh"
+      "scenario_family": "CARBON-12",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP120",
       "split": "train",
-      "scenario_family": "F12",
-      "language": "en"
+      "scenario_family": "CARBON-12",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP121",
       "split": "train",
-      "scenario_family": "F13",
-      "language": "en"
+      "scenario_family": "CARBON-13",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP122",
       "split": "train",
-      "scenario_family": "F13",
-      "language": "zh"
+      "scenario_family": "CARBON-13",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP123",
       "split": "train",
-      "scenario_family": "F13",
-      "language": "en"
+      "scenario_family": "CARBON-13",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP124",
       "split": "train",
-      "scenario_family": "F13",
-      "language": "zh"
+      "scenario_family": "CARBON-13",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP125",
       "split": "train",
-      "scenario_family": "F13",
-      "language": "en"
+      "scenario_family": "CARBON-13",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP126",
       "split": "train",
-      "scenario_family": "F13",
-      "language": "zh"
+      "scenario_family": "CARBON-13",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP127",
       "split": "train",
-      "scenario_family": "F13",
-      "language": "en"
+      "scenario_family": "CARBON-13",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP128",
       "split": "train",
-      "scenario_family": "F13",
-      "language": "zh"
+      "scenario_family": "CARBON-13",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP129",
       "split": "train",
-      "scenario_family": "F13",
-      "language": "en"
+      "scenario_family": "CARBON-13",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP130",
       "split": "train",
-      "scenario_family": "F13",
-      "language": "zh"
+      "scenario_family": "CARBON-13",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP131",
       "split": "train",
-      "scenario_family": "F14",
-      "language": "zh"
+      "scenario_family": "CARBON-14",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP132",
       "split": "train",
-      "scenario_family": "F14",
-      "language": "en"
+      "scenario_family": "CARBON-14",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP133",
       "split": "train",
-      "scenario_family": "F14",
-      "language": "zh"
+      "scenario_family": "CARBON-14",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP134",
       "split": "train",
-      "scenario_family": "F14",
-      "language": "en"
+      "scenario_family": "CARBON-14",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP135",
       "split": "train",
-      "scenario_family": "F14",
-      "language": "zh"
+      "scenario_family": "CARBON-14",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP136",
       "split": "train",
-      "scenario_family": "F14",
-      "language": "en"
+      "scenario_family": "CARBON-14",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP137",
       "split": "train",
-      "scenario_family": "F14",
-      "language": "zh"
+      "scenario_family": "CARBON-14",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP138",
       "split": "train",
-      "scenario_family": "F14",
-      "language": "en"
+      "scenario_family": "CARBON-14",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP139",
       "split": "train",
-      "scenario_family": "F14",
-      "language": "zh"
+      "scenario_family": "CARBON-14",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP140",
       "split": "train",
-      "scenario_family": "F14",
-      "language": "en"
+      "scenario_family": "CARBON-14",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP141",
       "split": "train",
-      "scenario_family": "F15",
-      "language": "en"
+      "scenario_family": "CARBON-15",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP142",
       "split": "train",
-      "scenario_family": "F15",
-      "language": "zh"
+      "scenario_family": "CARBON-15",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP143",
       "split": "train",
-      "scenario_family": "F15",
-      "language": "en"
+      "scenario_family": "CARBON-15",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP144",
       "split": "train",
-      "scenario_family": "F15",
-      "language": "zh"
+      "scenario_family": "CARBON-15",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP145",
       "split": "train",
-      "scenario_family": "F15",
-      "language": "en"
+      "scenario_family": "CARBON-15",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP146",
       "split": "train",
-      "scenario_family": "F15",
-      "language": "zh"
+      "scenario_family": "CARBON-15",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP147",
       "split": "train",
-      "scenario_family": "F15",
-      "language": "en"
+      "scenario_family": "CARBON-15",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP148",
       "split": "train",
-      "scenario_family": "F15",
-      "language": "zh"
+      "scenario_family": "CARBON-15",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP149",
       "split": "train",
-      "scenario_family": "F15",
-      "language": "en"
+      "scenario_family": "CARBON-15",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP150",
       "split": "train",
-      "scenario_family": "F15",
-      "language": "zh"
+      "scenario_family": "CARBON-15",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP151",
       "split": "train",
-      "scenario_family": "F16",
-      "language": "zh"
+      "scenario_family": "CARBON-16",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP152",
       "split": "train",
-      "scenario_family": "F16",
-      "language": "en"
+      "scenario_family": "CARBON-16",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP153",
       "split": "train",
-      "scenario_family": "F16",
-      "language": "zh"
+      "scenario_family": "CARBON-16",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP154",
       "split": "train",
-      "scenario_family": "F16",
-      "language": "en"
+      "scenario_family": "CARBON-16",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP155",
       "split": "train",
-      "scenario_family": "F16",
-      "language": "zh"
+      "scenario_family": "CARBON-16",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP156",
       "split": "train",
-      "scenario_family": "F16",
-      "language": "en"
+      "scenario_family": "CARBON-16",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP157",
       "split": "train",
-      "scenario_family": "F16",
-      "language": "zh"
+      "scenario_family": "CARBON-16",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP158",
       "split": "train",
-      "scenario_family": "F16",
-      "language": "en"
+      "scenario_family": "CARBON-16",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP159",
       "split": "train",
-      "scenario_family": "F16",
-      "language": "zh"
+      "scenario_family": "CARBON-16",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP160",
       "split": "train",
-      "scenario_family": "F16",
-      "language": "en"
+      "scenario_family": "CARBON-16",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP161",
-      "split": "train",
-      "scenario_family": "F17",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-17",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP162",
-      "split": "train",
-      "scenario_family": "F17",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-17",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP163",
-      "split": "train",
-      "scenario_family": "F17",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-17",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP164",
-      "split": "train",
-      "scenario_family": "F17",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-17",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP165",
-      "split": "train",
-      "scenario_family": "F17",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-17",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP166",
-      "split": "train",
-      "scenario_family": "F17",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-17",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP167",
-      "split": "train",
-      "scenario_family": "F17",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-17",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP168",
-      "split": "train",
-      "scenario_family": "F17",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-17",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP169",
-      "split": "train",
-      "scenario_family": "F17",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-17",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP170",
-      "split": "train",
-      "scenario_family": "F17",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-17",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP171",
-      "split": "train",
-      "scenario_family": "F18",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-18",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP172",
-      "split": "train",
-      "scenario_family": "F18",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-18",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP173",
-      "split": "train",
-      "scenario_family": "F18",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-18",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP174",
-      "split": "train",
-      "scenario_family": "F18",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-18",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP175",
-      "split": "train",
-      "scenario_family": "F18",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-18",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP176",
-      "split": "train",
-      "scenario_family": "F18",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-18",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP177",
-      "split": "train",
-      "scenario_family": "F18",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-18",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP178",
-      "split": "train",
-      "scenario_family": "F18",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-18",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP179",
-      "split": "train",
-      "scenario_family": "F18",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-18",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP180",
-      "split": "train",
-      "scenario_family": "F18",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-18",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP181",
       "split": "validation",
-      "scenario_family": "F19",
-      "language": "en"
+      "scenario_family": "CARBON-19",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP182",
       "split": "validation",
-      "scenario_family": "F19",
-      "language": "zh"
+      "scenario_family": "CARBON-19",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP183",
       "split": "validation",
-      "scenario_family": "F19",
-      "language": "en"
+      "scenario_family": "CARBON-19",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP184",
       "split": "validation",
-      "scenario_family": "F19",
-      "language": "zh"
+      "scenario_family": "CARBON-19",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP185",
       "split": "validation",
-      "scenario_family": "F19",
-      "language": "en"
+      "scenario_family": "CARBON-19",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP186",
       "split": "validation",
-      "scenario_family": "F19",
-      "language": "zh"
+      "scenario_family": "CARBON-19",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP187",
       "split": "validation",
-      "scenario_family": "F19",
-      "language": "en"
+      "scenario_family": "CARBON-19",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP188",
       "split": "validation",
-      "scenario_family": "F19",
-      "language": "zh"
+      "scenario_family": "CARBON-19",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP189",
       "split": "validation",
-      "scenario_family": "F19",
-      "language": "en"
+      "scenario_family": "CARBON-19",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP190",
       "split": "validation",
-      "scenario_family": "F19",
-      "language": "zh"
+      "scenario_family": "CARBON-19",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP191",
-      "split": "validation",
-      "scenario_family": "F20",
-      "language": "zh"
+      "split": "test",
+      "scenario_family": "CARBON-20",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP192",
-      "split": "validation",
-      "scenario_family": "F20",
-      "language": "en"
+      "split": "test",
+      "scenario_family": "CARBON-20",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP193",
-      "split": "validation",
-      "scenario_family": "F20",
-      "language": "zh"
+      "split": "test",
+      "scenario_family": "CARBON-20",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP194",
-      "split": "validation",
-      "scenario_family": "F20",
-      "language": "en"
+      "split": "test",
+      "scenario_family": "CARBON-20",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP195",
-      "split": "validation",
-      "scenario_family": "F20",
-      "language": "zh"
+      "split": "test",
+      "scenario_family": "CARBON-20",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP196",
-      "split": "validation",
-      "scenario_family": "F20",
-      "language": "en"
+      "split": "test",
+      "scenario_family": "CARBON-20",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP197",
-      "split": "validation",
-      "scenario_family": "F20",
-      "language": "zh"
+      "split": "test",
+      "scenario_family": "CARBON-20",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP198",
-      "split": "validation",
-      "scenario_family": "F20",
-      "language": "en"
+      "split": "test",
+      "scenario_family": "CARBON-20",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP199",
-      "split": "validation",
-      "scenario_family": "F20",
-      "language": "zh"
+      "split": "test",
+      "scenario_family": "CARBON-20",
+      "language": "en",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP200",
-      "split": "validation",
-      "scenario_family": "F20",
-      "language": "en"
+      "split": "test",
+      "scenario_family": "CARBON-20",
+      "language": "zh",
+      "industry": "recarburizers"
     },
     {
       "email_id": "CP201",
-      "split": "validation",
-      "scenario_family": "F21",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-21",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP202",
-      "split": "validation",
-      "scenario_family": "F21",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-21",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP203",
-      "split": "validation",
-      "scenario_family": "F21",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-21",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP204",
-      "split": "validation",
-      "scenario_family": "F21",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-21",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP205",
-      "split": "validation",
-      "scenario_family": "F21",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-21",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP206",
-      "split": "validation",
-      "scenario_family": "F21",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-21",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP207",
-      "split": "validation",
-      "scenario_family": "F21",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-21",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP208",
-      "split": "validation",
-      "scenario_family": "F21",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-21",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP209",
-      "split": "validation",
-      "scenario_family": "F21",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-21",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP210",
-      "split": "validation",
-      "scenario_family": "F21",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-21",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP211",
-      "split": "validation",
-      "scenario_family": "F22",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-22",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP212",
-      "split": "validation",
-      "scenario_family": "F22",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-22",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP213",
-      "split": "validation",
-      "scenario_family": "F22",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-22",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP214",
-      "split": "validation",
-      "scenario_family": "F22",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-22",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP215",
-      "split": "validation",
-      "scenario_family": "F22",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-22",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP216",
-      "split": "validation",
-      "scenario_family": "F22",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-22",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP217",
-      "split": "validation",
-      "scenario_family": "F22",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-22",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP218",
-      "split": "validation",
-      "scenario_family": "F22",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-22",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP219",
-      "split": "validation",
-      "scenario_family": "F22",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-22",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP220",
-      "split": "validation",
-      "scenario_family": "F22",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-22",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP221",
-      "split": "validation",
-      "scenario_family": "F23",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-23",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP222",
-      "split": "validation",
-      "scenario_family": "F23",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-23",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP223",
-      "split": "validation",
-      "scenario_family": "F23",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-23",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP224",
-      "split": "validation",
-      "scenario_family": "F23",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-23",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP225",
-      "split": "validation",
-      "scenario_family": "F23",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-23",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP226",
-      "split": "validation",
-      "scenario_family": "F23",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-23",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP227",
-      "split": "validation",
-      "scenario_family": "F23",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-23",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP228",
-      "split": "validation",
-      "scenario_family": "F23",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-23",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP229",
-      "split": "validation",
-      "scenario_family": "F23",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-23",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP230",
-      "split": "validation",
-      "scenario_family": "F23",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-23",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP231",
-      "split": "validation",
-      "scenario_family": "F24",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-24",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP232",
-      "split": "validation",
-      "scenario_family": "F24",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-24",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP233",
-      "split": "validation",
-      "scenario_family": "F24",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-24",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP234",
-      "split": "validation",
-      "scenario_family": "F24",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-24",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP235",
-      "split": "validation",
-      "scenario_family": "F24",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-24",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP236",
-      "split": "validation",
-      "scenario_family": "F24",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-24",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP237",
-      "split": "validation",
-      "scenario_family": "F24",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-24",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP238",
-      "split": "validation",
-      "scenario_family": "F24",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-24",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP239",
-      "split": "validation",
-      "scenario_family": "F24",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-24",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP240",
-      "split": "validation",
-      "scenario_family": "F24",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-24",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP241",
-      "split": "validation",
-      "scenario_family": "F25",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-25",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP242",
-      "split": "validation",
-      "scenario_family": "F25",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-25",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP243",
-      "split": "validation",
-      "scenario_family": "F25",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-25",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP244",
-      "split": "validation",
-      "scenario_family": "F25",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-25",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP245",
-      "split": "validation",
-      "scenario_family": "F25",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-25",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP246",
-      "split": "validation",
-      "scenario_family": "F25",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-25",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP247",
-      "split": "validation",
-      "scenario_family": "F25",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-25",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP248",
-      "split": "validation",
-      "scenario_family": "F25",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-25",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP249",
-      "split": "validation",
-      "scenario_family": "F25",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-25",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP250",
-      "split": "validation",
-      "scenario_family": "F25",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-25",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP251",
-      "split": "validation",
-      "scenario_family": "F26",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-26",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP252",
-      "split": "validation",
-      "scenario_family": "F26",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-26",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP253",
-      "split": "validation",
-      "scenario_family": "F26",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-26",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP254",
-      "split": "validation",
-      "scenario_family": "F26",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-26",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP255",
-      "split": "validation",
-      "scenario_family": "F26",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-26",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP256",
-      "split": "validation",
-      "scenario_family": "F26",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-26",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP257",
-      "split": "validation",
-      "scenario_family": "F26",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-26",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP258",
-      "split": "validation",
-      "scenario_family": "F26",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-26",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP259",
-      "split": "validation",
-      "scenario_family": "F26",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-26",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP260",
-      "split": "validation",
-      "scenario_family": "F26",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-26",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP261",
       "split": "validation",
-      "scenario_family": "F27",
-      "language": "en"
+      "scenario_family": "CARBON-27",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP262",
       "split": "validation",
-      "scenario_family": "F27",
-      "language": "zh"
+      "scenario_family": "CARBON-27",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP263",
       "split": "validation",
-      "scenario_family": "F27",
-      "language": "en"
+      "scenario_family": "CARBON-27",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP264",
       "split": "validation",
-      "scenario_family": "F27",
-      "language": "zh"
+      "scenario_family": "CARBON-27",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP265",
       "split": "validation",
-      "scenario_family": "F27",
-      "language": "en"
+      "scenario_family": "CARBON-27",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP266",
       "split": "validation",
-      "scenario_family": "F27",
-      "language": "zh"
+      "scenario_family": "CARBON-27",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP267",
       "split": "validation",
-      "scenario_family": "F27",
-      "language": "en"
+      "scenario_family": "CARBON-27",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP268",
       "split": "validation",
-      "scenario_family": "F27",
-      "language": "zh"
+      "scenario_family": "CARBON-27",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP269",
       "split": "validation",
-      "scenario_family": "F27",
-      "language": "en"
+      "scenario_family": "CARBON-27",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP270",
       "split": "validation",
-      "scenario_family": "F27",
-      "language": "zh"
+      "scenario_family": "CARBON-27",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP271",
-      "split": "test",
-      "scenario_family": "F28",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-28",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP272",
-      "split": "test",
-      "scenario_family": "F28",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-28",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP273",
-      "split": "test",
-      "scenario_family": "F28",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-28",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP274",
-      "split": "test",
-      "scenario_family": "F28",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-28",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP275",
-      "split": "test",
-      "scenario_family": "F28",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-28",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP276",
-      "split": "test",
-      "scenario_family": "F28",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-28",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP277",
-      "split": "test",
-      "scenario_family": "F28",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-28",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP278",
-      "split": "test",
-      "scenario_family": "F28",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-28",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP279",
-      "split": "test",
-      "scenario_family": "F28",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-28",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP280",
-      "split": "test",
-      "scenario_family": "F28",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-28",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP281",
-      "split": "test",
-      "scenario_family": "F29",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-29",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP282",
-      "split": "test",
-      "scenario_family": "F29",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-29",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP283",
-      "split": "test",
-      "scenario_family": "F29",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-29",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP284",
-      "split": "test",
-      "scenario_family": "F29",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-29",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP285",
-      "split": "test",
-      "scenario_family": "F29",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-29",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP286",
-      "split": "test",
-      "scenario_family": "F29",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-29",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP287",
-      "split": "test",
-      "scenario_family": "F29",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-29",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP288",
-      "split": "test",
-      "scenario_family": "F29",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-29",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP289",
-      "split": "test",
-      "scenario_family": "F29",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-29",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP290",
-      "split": "test",
-      "scenario_family": "F29",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-29",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP291",
       "split": "test",
-      "scenario_family": "F30",
-      "language": "zh"
+      "scenario_family": "CARBON-30",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP292",
       "split": "test",
-      "scenario_family": "F30",
-      "language": "en"
+      "scenario_family": "CARBON-30",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP293",
       "split": "test",
-      "scenario_family": "F30",
-      "language": "zh"
+      "scenario_family": "CARBON-30",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP294",
       "split": "test",
-      "scenario_family": "F30",
-      "language": "en"
+      "scenario_family": "CARBON-30",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP295",
       "split": "test",
-      "scenario_family": "F30",
-      "language": "zh"
+      "scenario_family": "CARBON-30",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP296",
       "split": "test",
-      "scenario_family": "F30",
-      "language": "en"
+      "scenario_family": "CARBON-30",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP297",
       "split": "test",
-      "scenario_family": "F30",
-      "language": "zh"
+      "scenario_family": "CARBON-30",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP298",
       "split": "test",
-      "scenario_family": "F30",
-      "language": "en"
+      "scenario_family": "CARBON-30",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP299",
       "split": "test",
-      "scenario_family": "F30",
-      "language": "zh"
+      "scenario_family": "CARBON-30",
+      "language": "zh",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP300",
       "split": "test",
-      "scenario_family": "F30",
-      "language": "en"
+      "scenario_family": "CARBON-30",
+      "language": "en",
+      "industry": "metal_smelting"
     },
     {
       "email_id": "CP301",
       "split": "train",
-      "scenario_family": "F31",
-      "language": "en"
+      "scenario_family": "CARBON-31",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP302",
       "split": "train",
-      "scenario_family": "F31",
-      "language": "zh"
+      "scenario_family": "CARBON-31",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP303",
       "split": "train",
-      "scenario_family": "F31",
-      "language": "en"
+      "scenario_family": "CARBON-31",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP304",
       "split": "train",
-      "scenario_family": "F31",
-      "language": "zh"
+      "scenario_family": "CARBON-31",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP305",
       "split": "train",
-      "scenario_family": "F31",
-      "language": "en"
+      "scenario_family": "CARBON-31",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP306",
       "split": "train",
-      "scenario_family": "F31",
-      "language": "zh"
+      "scenario_family": "CARBON-31",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP307",
       "split": "train",
-      "scenario_family": "F31",
-      "language": "en"
+      "scenario_family": "CARBON-31",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP308",
       "split": "train",
-      "scenario_family": "F31",
-      "language": "zh"
+      "scenario_family": "CARBON-31",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP309",
       "split": "train",
-      "scenario_family": "F31",
-      "language": "en"
+      "scenario_family": "CARBON-31",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP310",
       "split": "train",
-      "scenario_family": "F31",
-      "language": "zh"
+      "scenario_family": "CARBON-31",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP311",
       "split": "train",
-      "scenario_family": "F32",
-      "language": "zh"
+      "scenario_family": "CARBON-32",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP312",
       "split": "train",
-      "scenario_family": "F32",
-      "language": "en"
+      "scenario_family": "CARBON-32",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP313",
       "split": "train",
-      "scenario_family": "F32",
-      "language": "zh"
+      "scenario_family": "CARBON-32",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP314",
       "split": "train",
-      "scenario_family": "F32",
-      "language": "en"
+      "scenario_family": "CARBON-32",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP315",
       "split": "train",
-      "scenario_family": "F32",
-      "language": "zh"
+      "scenario_family": "CARBON-32",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP316",
       "split": "train",
-      "scenario_family": "F32",
-      "language": "en"
+      "scenario_family": "CARBON-32",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP317",
       "split": "train",
-      "scenario_family": "F32",
-      "language": "zh"
+      "scenario_family": "CARBON-32",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP318",
       "split": "train",
-      "scenario_family": "F32",
-      "language": "en"
+      "scenario_family": "CARBON-32",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP319",
       "split": "train",
-      "scenario_family": "F32",
-      "language": "zh"
+      "scenario_family": "CARBON-32",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP320",
       "split": "train",
-      "scenario_family": "F32",
-      "language": "en"
+      "scenario_family": "CARBON-32",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP321",
       "split": "train",
-      "scenario_family": "F33",
-      "language": "en"
+      "scenario_family": "CARBON-33",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP322",
       "split": "train",
-      "scenario_family": "F33",
-      "language": "zh"
+      "scenario_family": "CARBON-33",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP323",
       "split": "train",
-      "scenario_family": "F33",
-      "language": "en"
+      "scenario_family": "CARBON-33",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP324",
       "split": "train",
-      "scenario_family": "F33",
-      "language": "zh"
+      "scenario_family": "CARBON-33",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP325",
       "split": "train",
-      "scenario_family": "F33",
-      "language": "en"
+      "scenario_family": "CARBON-33",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP326",
       "split": "train",
-      "scenario_family": "F33",
-      "language": "zh"
+      "scenario_family": "CARBON-33",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP327",
       "split": "train",
-      "scenario_family": "F33",
-      "language": "en"
+      "scenario_family": "CARBON-33",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP328",
       "split": "train",
-      "scenario_family": "F33",
-      "language": "zh"
+      "scenario_family": "CARBON-33",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP329",
       "split": "train",
-      "scenario_family": "F33",
-      "language": "en"
+      "scenario_family": "CARBON-33",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP330",
       "split": "train",
-      "scenario_family": "F33",
-      "language": "zh"
+      "scenario_family": "CARBON-33",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP331",
       "split": "train",
-      "scenario_family": "F34",
-      "language": "zh"
+      "scenario_family": "CARBON-34",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP332",
       "split": "train",
-      "scenario_family": "F34",
-      "language": "en"
+      "scenario_family": "CARBON-34",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP333",
       "split": "train",
-      "scenario_family": "F34",
-      "language": "zh"
+      "scenario_family": "CARBON-34",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP334",
       "split": "train",
-      "scenario_family": "F34",
-      "language": "en"
+      "scenario_family": "CARBON-34",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP335",
       "split": "train",
-      "scenario_family": "F34",
-      "language": "zh"
+      "scenario_family": "CARBON-34",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP336",
       "split": "train",
-      "scenario_family": "F34",
-      "language": "en"
+      "scenario_family": "CARBON-34",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP337",
       "split": "train",
-      "scenario_family": "F34",
-      "language": "zh"
+      "scenario_family": "CARBON-34",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP338",
       "split": "train",
-      "scenario_family": "F34",
-      "language": "en"
+      "scenario_family": "CARBON-34",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP339",
       "split": "train",
-      "scenario_family": "F34",
-      "language": "zh"
+      "scenario_family": "CARBON-34",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP340",
       "split": "train",
-      "scenario_family": "F34",
-      "language": "en"
+      "scenario_family": "CARBON-34",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP341",
       "split": "train",
-      "scenario_family": "F35",
-      "language": "en"
+      "scenario_family": "CARBON-35",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP342",
       "split": "train",
-      "scenario_family": "F35",
-      "language": "zh"
+      "scenario_family": "CARBON-35",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP343",
       "split": "train",
-      "scenario_family": "F35",
-      "language": "en"
+      "scenario_family": "CARBON-35",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP344",
       "split": "train",
-      "scenario_family": "F35",
-      "language": "zh"
+      "scenario_family": "CARBON-35",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP345",
       "split": "train",
-      "scenario_family": "F35",
-      "language": "en"
+      "scenario_family": "CARBON-35",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP346",
       "split": "train",
-      "scenario_family": "F35",
-      "language": "zh"
+      "scenario_family": "CARBON-35",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP347",
       "split": "train",
-      "scenario_family": "F35",
-      "language": "en"
+      "scenario_family": "CARBON-35",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP348",
       "split": "train",
-      "scenario_family": "F35",
-      "language": "zh"
+      "scenario_family": "CARBON-35",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP349",
       "split": "train",
-      "scenario_family": "F35",
-      "language": "en"
+      "scenario_family": "CARBON-35",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP350",
       "split": "train",
-      "scenario_family": "F35",
-      "language": "zh"
+      "scenario_family": "CARBON-35",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP351",
       "split": "train",
-      "scenario_family": "F36",
-      "language": "zh"
+      "scenario_family": "CARBON-36",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP352",
       "split": "train",
-      "scenario_family": "F36",
-      "language": "en"
+      "scenario_family": "CARBON-36",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP353",
       "split": "train",
-      "scenario_family": "F36",
-      "language": "zh"
+      "scenario_family": "CARBON-36",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP354",
       "split": "train",
-      "scenario_family": "F36",
-      "language": "en"
+      "scenario_family": "CARBON-36",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP355",
       "split": "train",
-      "scenario_family": "F36",
-      "language": "zh"
+      "scenario_family": "CARBON-36",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP356",
       "split": "train",
-      "scenario_family": "F36",
-      "language": "en"
+      "scenario_family": "CARBON-36",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP357",
       "split": "train",
-      "scenario_family": "F36",
-      "language": "zh"
+      "scenario_family": "CARBON-36",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP358",
       "split": "train",
-      "scenario_family": "F36",
-      "language": "en"
+      "scenario_family": "CARBON-36",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP359",
       "split": "train",
-      "scenario_family": "F36",
-      "language": "zh"
+      "scenario_family": "CARBON-36",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP360",
       "split": "train",
-      "scenario_family": "F36",
-      "language": "en"
+      "scenario_family": "CARBON-36",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP361",
-      "split": "train",
-      "scenario_family": "F37",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-37",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP362",
-      "split": "train",
-      "scenario_family": "F37",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-37",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP363",
-      "split": "train",
-      "scenario_family": "F37",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-37",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP364",
-      "split": "train",
-      "scenario_family": "F37",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-37",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP365",
-      "split": "train",
-      "scenario_family": "F37",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-37",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP366",
-      "split": "train",
-      "scenario_family": "F37",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-37",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP367",
-      "split": "train",
-      "scenario_family": "F37",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-37",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP368",
-      "split": "train",
-      "scenario_family": "F37",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-37",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP369",
-      "split": "train",
-      "scenario_family": "F37",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-37",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP370",
-      "split": "train",
-      "scenario_family": "F37",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-37",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP371",
-      "split": "train",
-      "scenario_family": "F38",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-38",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP372",
-      "split": "train",
-      "scenario_family": "F38",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-38",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP373",
-      "split": "train",
-      "scenario_family": "F38",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-38",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP374",
-      "split": "train",
-      "scenario_family": "F38",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-38",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP375",
-      "split": "train",
-      "scenario_family": "F38",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-38",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP376",
-      "split": "train",
-      "scenario_family": "F38",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-38",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP377",
-      "split": "train",
-      "scenario_family": "F38",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-38",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP378",
-      "split": "train",
-      "scenario_family": "F38",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-38",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP379",
-      "split": "train",
-      "scenario_family": "F38",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-38",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP380",
-      "split": "train",
-      "scenario_family": "F38",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-38",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP381",
-      "split": "train",
-      "scenario_family": "F39",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-39",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP382",
-      "split": "train",
-      "scenario_family": "F39",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-39",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP383",
-      "split": "train",
-      "scenario_family": "F39",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-39",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP384",
-      "split": "train",
-      "scenario_family": "F39",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-39",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP385",
-      "split": "train",
-      "scenario_family": "F39",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-39",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP386",
-      "split": "train",
-      "scenario_family": "F39",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-39",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP387",
-      "split": "train",
-      "scenario_family": "F39",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-39",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP388",
-      "split": "train",
-      "scenario_family": "F39",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-39",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP389",
-      "split": "train",
-      "scenario_family": "F39",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-39",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP390",
-      "split": "train",
-      "scenario_family": "F39",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-39",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP391",
-      "split": "train",
-      "scenario_family": "F40",
-      "language": "zh"
+      "split": "test",
+      "scenario_family": "CARBON-40",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP392",
-      "split": "train",
-      "scenario_family": "F40",
-      "language": "en"
+      "split": "test",
+      "scenario_family": "CARBON-40",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP393",
-      "split": "train",
-      "scenario_family": "F40",
-      "language": "zh"
+      "split": "test",
+      "scenario_family": "CARBON-40",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP394",
-      "split": "train",
-      "scenario_family": "F40",
-      "language": "en"
+      "split": "test",
+      "scenario_family": "CARBON-40",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP395",
-      "split": "train",
-      "scenario_family": "F40",
-      "language": "zh"
+      "split": "test",
+      "scenario_family": "CARBON-40",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP396",
-      "split": "train",
-      "scenario_family": "F40",
-      "language": "en"
+      "split": "test",
+      "scenario_family": "CARBON-40",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP397",
-      "split": "train",
-      "scenario_family": "F40",
-      "language": "zh"
+      "split": "test",
+      "scenario_family": "CARBON-40",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP398",
-      "split": "train",
-      "scenario_family": "F40",
-      "language": "en"
+      "split": "test",
+      "scenario_family": "CARBON-40",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP399",
-      "split": "train",
-      "scenario_family": "F40",
-      "language": "zh"
+      "split": "test",
+      "scenario_family": "CARBON-40",
+      "language": "en",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP400",
-      "split": "train",
-      "scenario_family": "F40",
-      "language": "en"
+      "split": "test",
+      "scenario_family": "CARBON-40",
+      "language": "zh",
+      "industry": "specialty_materials"
     },
     {
       "email_id": "CP401",
       "split": "train",
-      "scenario_family": "F41",
-      "language": "en"
+      "scenario_family": "CARBON-41",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP402",
       "split": "train",
-      "scenario_family": "F41",
-      "language": "zh"
+      "scenario_family": "CARBON-41",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP403",
       "split": "train",
-      "scenario_family": "F41",
-      "language": "en"
+      "scenario_family": "CARBON-41",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP404",
       "split": "train",
-      "scenario_family": "F41",
-      "language": "zh"
+      "scenario_family": "CARBON-41",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP405",
       "split": "train",
-      "scenario_family": "F41",
-      "language": "en"
+      "scenario_family": "CARBON-41",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP406",
       "split": "train",
-      "scenario_family": "F41",
-      "language": "zh"
+      "scenario_family": "CARBON-41",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP407",
       "split": "train",
-      "scenario_family": "F41",
-      "language": "en"
+      "scenario_family": "CARBON-41",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP408",
       "split": "train",
-      "scenario_family": "F41",
-      "language": "zh"
+      "scenario_family": "CARBON-41",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP409",
       "split": "train",
-      "scenario_family": "F41",
-      "language": "en"
+      "scenario_family": "CARBON-41",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP410",
       "split": "train",
-      "scenario_family": "F41",
-      "language": "zh"
+      "scenario_family": "CARBON-41",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP411",
       "split": "train",
-      "scenario_family": "F42",
-      "language": "zh"
+      "scenario_family": "CARBON-42",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP412",
       "split": "train",
-      "scenario_family": "F42",
-      "language": "en"
+      "scenario_family": "CARBON-42",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP413",
       "split": "train",
-      "scenario_family": "F42",
-      "language": "zh"
+      "scenario_family": "CARBON-42",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP414",
       "split": "train",
-      "scenario_family": "F42",
-      "language": "en"
+      "scenario_family": "CARBON-42",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP415",
       "split": "train",
-      "scenario_family": "F42",
-      "language": "zh"
+      "scenario_family": "CARBON-42",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP416",
       "split": "train",
-      "scenario_family": "F42",
-      "language": "en"
+      "scenario_family": "CARBON-42",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP417",
       "split": "train",
-      "scenario_family": "F42",
-      "language": "zh"
+      "scenario_family": "CARBON-42",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP418",
       "split": "train",
-      "scenario_family": "F42",
-      "language": "en"
+      "scenario_family": "CARBON-42",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP419",
       "split": "train",
-      "scenario_family": "F42",
-      "language": "zh"
+      "scenario_family": "CARBON-42",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP420",
       "split": "train",
-      "scenario_family": "F42",
-      "language": "en"
+      "scenario_family": "CARBON-42",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP421",
       "split": "train",
-      "scenario_family": "F43",
-      "language": "en"
+      "scenario_family": "CARBON-43",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP422",
       "split": "train",
-      "scenario_family": "F43",
-      "language": "zh"
+      "scenario_family": "CARBON-43",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP423",
       "split": "train",
-      "scenario_family": "F43",
-      "language": "en"
+      "scenario_family": "CARBON-43",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP424",
       "split": "train",
-      "scenario_family": "F43",
-      "language": "zh"
+      "scenario_family": "CARBON-43",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP425",
       "split": "train",
-      "scenario_family": "F43",
-      "language": "en"
+      "scenario_family": "CARBON-43",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP426",
       "split": "train",
-      "scenario_family": "F43",
-      "language": "zh"
+      "scenario_family": "CARBON-43",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP427",
       "split": "train",
-      "scenario_family": "F43",
-      "language": "en"
+      "scenario_family": "CARBON-43",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP428",
       "split": "train",
-      "scenario_family": "F43",
-      "language": "zh"
+      "scenario_family": "CARBON-43",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP429",
       "split": "train",
-      "scenario_family": "F43",
-      "language": "en"
+      "scenario_family": "CARBON-43",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP430",
       "split": "train",
-      "scenario_family": "F43",
-      "language": "zh"
+      "scenario_family": "CARBON-43",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP431",
       "split": "train",
-      "scenario_family": "F44",
-      "language": "zh"
+      "scenario_family": "CARBON-44",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP432",
       "split": "train",
-      "scenario_family": "F44",
-      "language": "en"
+      "scenario_family": "CARBON-44",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP433",
       "split": "train",
-      "scenario_family": "F44",
-      "language": "zh"
+      "scenario_family": "CARBON-44",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP434",
       "split": "train",
-      "scenario_family": "F44",
-      "language": "en"
+      "scenario_family": "CARBON-44",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP435",
       "split": "train",
-      "scenario_family": "F44",
-      "language": "zh"
+      "scenario_family": "CARBON-44",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP436",
       "split": "train",
-      "scenario_family": "F44",
-      "language": "en"
+      "scenario_family": "CARBON-44",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP437",
       "split": "train",
-      "scenario_family": "F44",
-      "language": "zh"
+      "scenario_family": "CARBON-44",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP438",
       "split": "train",
-      "scenario_family": "F44",
-      "language": "en"
+      "scenario_family": "CARBON-44",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP439",
       "split": "train",
-      "scenario_family": "F44",
-      "language": "zh"
+      "scenario_family": "CARBON-44",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP440",
       "split": "train",
-      "scenario_family": "F44",
-      "language": "en"
+      "scenario_family": "CARBON-44",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP441",
       "split": "train",
-      "scenario_family": "F45",
-      "language": "en"
+      "scenario_family": "CARBON-45",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP442",
       "split": "train",
-      "scenario_family": "F45",
-      "language": "zh"
+      "scenario_family": "CARBON-45",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP443",
       "split": "train",
-      "scenario_family": "F45",
-      "language": "en"
+      "scenario_family": "CARBON-45",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP444",
       "split": "train",
-      "scenario_family": "F45",
-      "language": "zh"
+      "scenario_family": "CARBON-45",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP445",
       "split": "train",
-      "scenario_family": "F45",
-      "language": "en"
+      "scenario_family": "CARBON-45",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP446",
       "split": "train",
-      "scenario_family": "F45",
-      "language": "zh"
+      "scenario_family": "CARBON-45",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP447",
       "split": "train",
-      "scenario_family": "F45",
-      "language": "en"
+      "scenario_family": "CARBON-45",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP448",
       "split": "train",
-      "scenario_family": "F45",
-      "language": "zh"
+      "scenario_family": "CARBON-45",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP449",
       "split": "train",
-      "scenario_family": "F45",
-      "language": "en"
+      "scenario_family": "CARBON-45",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP450",
       "split": "train",
-      "scenario_family": "F45",
-      "language": "zh"
+      "scenario_family": "CARBON-45",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP451",
       "split": "train",
-      "scenario_family": "F46",
-      "language": "zh"
+      "scenario_family": "CARBON-46",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP452",
       "split": "train",
-      "scenario_family": "F46",
-      "language": "en"
+      "scenario_family": "CARBON-46",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP453",
       "split": "train",
-      "scenario_family": "F46",
-      "language": "zh"
+      "scenario_family": "CARBON-46",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP454",
       "split": "train",
-      "scenario_family": "F46",
-      "language": "en"
+      "scenario_family": "CARBON-46",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP455",
       "split": "train",
-      "scenario_family": "F46",
-      "language": "zh"
+      "scenario_family": "CARBON-46",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP456",
       "split": "train",
-      "scenario_family": "F46",
-      "language": "en"
+      "scenario_family": "CARBON-46",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP457",
       "split": "train",
-      "scenario_family": "F46",
-      "language": "zh"
+      "scenario_family": "CARBON-46",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP458",
       "split": "train",
-      "scenario_family": "F46",
-      "language": "en"
+      "scenario_family": "CARBON-46",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP459",
       "split": "train",
-      "scenario_family": "F46",
-      "language": "zh"
+      "scenario_family": "CARBON-46",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP460",
       "split": "train",
-      "scenario_family": "F46",
-      "language": "en"
+      "scenario_family": "CARBON-46",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP461",
-      "split": "train",
-      "scenario_family": "F47",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-47",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP462",
-      "split": "train",
-      "scenario_family": "F47",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-47",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP463",
-      "split": "train",
-      "scenario_family": "F47",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-47",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP464",
-      "split": "train",
-      "scenario_family": "F47",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-47",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP465",
-      "split": "train",
-      "scenario_family": "F47",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-47",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP466",
-      "split": "train",
-      "scenario_family": "F47",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-47",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP467",
-      "split": "train",
-      "scenario_family": "F47",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-47",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP468",
-      "split": "train",
-      "scenario_family": "F47",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-47",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP469",
-      "split": "train",
-      "scenario_family": "F47",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-47",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP470",
-      "split": "train",
-      "scenario_family": "F47",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-47",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP471",
-      "split": "train",
-      "scenario_family": "F48",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-48",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP472",
-      "split": "train",
-      "scenario_family": "F48",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-48",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP473",
-      "split": "train",
-      "scenario_family": "F48",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-48",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP474",
-      "split": "train",
-      "scenario_family": "F48",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-48",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP475",
-      "split": "train",
-      "scenario_family": "F48",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-48",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP476",
-      "split": "train",
-      "scenario_family": "F48",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-48",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP477",
-      "split": "train",
-      "scenario_family": "F48",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-48",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP478",
-      "split": "train",
-      "scenario_family": "F48",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-48",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP479",
-      "split": "train",
-      "scenario_family": "F48",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-48",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP480",
-      "split": "train",
-      "scenario_family": "F48",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-48",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP481",
       "split": "validation",
-      "scenario_family": "F49",
-      "language": "en"
+      "scenario_family": "CARBON-49",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP482",
       "split": "validation",
-      "scenario_family": "F49",
-      "language": "zh"
+      "scenario_family": "CARBON-49",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP483",
       "split": "validation",
-      "scenario_family": "F49",
-      "language": "en"
+      "scenario_family": "CARBON-49",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP484",
       "split": "validation",
-      "scenario_family": "F49",
-      "language": "zh"
+      "scenario_family": "CARBON-49",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP485",
       "split": "validation",
-      "scenario_family": "F49",
-      "language": "en"
+      "scenario_family": "CARBON-49",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP486",
       "split": "validation",
-      "scenario_family": "F49",
-      "language": "zh"
+      "scenario_family": "CARBON-49",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP487",
       "split": "validation",
-      "scenario_family": "F49",
-      "language": "en"
+      "scenario_family": "CARBON-49",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP488",
       "split": "validation",
-      "scenario_family": "F49",
-      "language": "zh"
+      "scenario_family": "CARBON-49",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP489",
       "split": "validation",
-      "scenario_family": "F49",
-      "language": "en"
+      "scenario_family": "CARBON-49",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP490",
       "split": "validation",
-      "scenario_family": "F49",
-      "language": "zh"
+      "scenario_family": "CARBON-49",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP491",
-      "split": "validation",
-      "scenario_family": "F50",
-      "language": "zh"
+      "split": "test",
+      "scenario_family": "CARBON-50",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP492",
-      "split": "validation",
-      "scenario_family": "F50",
-      "language": "en"
+      "split": "test",
+      "scenario_family": "CARBON-50",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP493",
-      "split": "validation",
-      "scenario_family": "F50",
-      "language": "zh"
+      "split": "test",
+      "scenario_family": "CARBON-50",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP494",
-      "split": "validation",
-      "scenario_family": "F50",
-      "language": "en"
+      "split": "test",
+      "scenario_family": "CARBON-50",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP495",
-      "split": "validation",
-      "scenario_family": "F50",
-      "language": "zh"
+      "split": "test",
+      "scenario_family": "CARBON-50",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP496",
-      "split": "validation",
-      "scenario_family": "F50",
-      "language": "en"
+      "split": "test",
+      "scenario_family": "CARBON-50",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP497",
-      "split": "validation",
-      "scenario_family": "F50",
-      "language": "zh"
+      "split": "test",
+      "scenario_family": "CARBON-50",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP498",
-      "split": "validation",
-      "scenario_family": "F50",
-      "language": "en"
+      "split": "test",
+      "scenario_family": "CARBON-50",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP499",
-      "split": "validation",
-      "scenario_family": "F50",
-      "language": "zh"
+      "split": "test",
+      "scenario_family": "CARBON-50",
+      "language": "zh",
+      "industry": "drilling"
     },
     {
       "email_id": "CP500",
-      "split": "validation",
-      "scenario_family": "F50",
-      "language": "en"
+      "split": "test",
+      "scenario_family": "CARBON-50",
+      "language": "en",
+      "industry": "drilling"
     },
     {
       "email_id": "CP501",
-      "split": "validation",
-      "scenario_family": "F51",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-51",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP502",
-      "split": "validation",
-      "scenario_family": "F51",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-51",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP503",
-      "split": "validation",
-      "scenario_family": "F51",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-51",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP504",
-      "split": "validation",
-      "scenario_family": "F51",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-51",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP505",
-      "split": "validation",
-      "scenario_family": "F51",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-51",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP506",
-      "split": "validation",
-      "scenario_family": "F51",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-51",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP507",
-      "split": "validation",
-      "scenario_family": "F51",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-51",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP508",
-      "split": "validation",
-      "scenario_family": "F51",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-51",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP509",
-      "split": "validation",
-      "scenario_family": "F51",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-51",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP510",
-      "split": "validation",
-      "scenario_family": "F51",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-51",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP511",
-      "split": "validation",
-      "scenario_family": "F52",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-52",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP512",
-      "split": "validation",
-      "scenario_family": "F52",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-52",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP513",
-      "split": "validation",
-      "scenario_family": "F52",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-52",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP514",
-      "split": "validation",
-      "scenario_family": "F52",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-52",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP515",
-      "split": "validation",
-      "scenario_family": "F52",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-52",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP516",
-      "split": "validation",
-      "scenario_family": "F52",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-52",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP517",
-      "split": "validation",
-      "scenario_family": "F52",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-52",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP518",
-      "split": "validation",
-      "scenario_family": "F52",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-52",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP519",
-      "split": "validation",
-      "scenario_family": "F52",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-52",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP520",
-      "split": "validation",
-      "scenario_family": "F52",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-52",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP521",
-      "split": "validation",
-      "scenario_family": "F53",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-53",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP522",
-      "split": "validation",
-      "scenario_family": "F53",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-53",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP523",
-      "split": "validation",
-      "scenario_family": "F53",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-53",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP524",
-      "split": "validation",
-      "scenario_family": "F53",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-53",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP525",
-      "split": "validation",
-      "scenario_family": "F53",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-53",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP526",
-      "split": "validation",
-      "scenario_family": "F53",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-53",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP527",
-      "split": "validation",
-      "scenario_family": "F53",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-53",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP528",
-      "split": "validation",
-      "scenario_family": "F53",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-53",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP529",
-      "split": "validation",
-      "scenario_family": "F53",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-53",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP530",
-      "split": "validation",
-      "scenario_family": "F53",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-53",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP531",
-      "split": "validation",
-      "scenario_family": "F54",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-54",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP532",
-      "split": "validation",
-      "scenario_family": "F54",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-54",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP533",
-      "split": "validation",
-      "scenario_family": "F54",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-54",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP534",
-      "split": "validation",
-      "scenario_family": "F54",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-54",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP535",
-      "split": "validation",
-      "scenario_family": "F54",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-54",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP536",
-      "split": "validation",
-      "scenario_family": "F54",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-54",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP537",
-      "split": "validation",
-      "scenario_family": "F54",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-54",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP538",
-      "split": "validation",
-      "scenario_family": "F54",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-54",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP539",
-      "split": "validation",
-      "scenario_family": "F54",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-54",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP540",
-      "split": "validation",
-      "scenario_family": "F54",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-54",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP541",
-      "split": "validation",
-      "scenario_family": "F55",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-55",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP542",
-      "split": "validation",
-      "scenario_family": "F55",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-55",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP543",
-      "split": "validation",
-      "scenario_family": "F55",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-55",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP544",
-      "split": "validation",
-      "scenario_family": "F55",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-55",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP545",
-      "split": "validation",
-      "scenario_family": "F55",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-55",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP546",
-      "split": "validation",
-      "scenario_family": "F55",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-55",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP547",
-      "split": "validation",
-      "scenario_family": "F55",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-55",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP548",
-      "split": "validation",
-      "scenario_family": "F55",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-55",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP549",
-      "split": "validation",
-      "scenario_family": "F55",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-55",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP550",
-      "split": "validation",
-      "scenario_family": "F55",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-55",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP551",
-      "split": "validation",
-      "scenario_family": "F56",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-56",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP552",
-      "split": "validation",
-      "scenario_family": "F56",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-56",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP553",
-      "split": "validation",
-      "scenario_family": "F56",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-56",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP554",
-      "split": "validation",
-      "scenario_family": "F56",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-56",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP555",
-      "split": "validation",
-      "scenario_family": "F56",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-56",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP556",
-      "split": "validation",
-      "scenario_family": "F56",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-56",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP557",
-      "split": "validation",
-      "scenario_family": "F56",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-56",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP558",
-      "split": "validation",
-      "scenario_family": "F56",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-56",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP559",
-      "split": "validation",
-      "scenario_family": "F56",
-      "language": "zh"
+      "split": "train",
+      "scenario_family": "CARBON-56",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP560",
-      "split": "validation",
-      "scenario_family": "F56",
-      "language": "en"
+      "split": "train",
+      "scenario_family": "CARBON-56",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP561",
       "split": "validation",
-      "scenario_family": "F57",
-      "language": "en"
+      "scenario_family": "CARBON-57",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP562",
       "split": "validation",
-      "scenario_family": "F57",
-      "language": "zh"
+      "scenario_family": "CARBON-57",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP563",
       "split": "validation",
-      "scenario_family": "F57",
-      "language": "en"
+      "scenario_family": "CARBON-57",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP564",
       "split": "validation",
-      "scenario_family": "F57",
-      "language": "zh"
+      "scenario_family": "CARBON-57",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP565",
       "split": "validation",
-      "scenario_family": "F57",
-      "language": "en"
+      "scenario_family": "CARBON-57",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP566",
       "split": "validation",
-      "scenario_family": "F57",
-      "language": "zh"
+      "scenario_family": "CARBON-57",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP567",
       "split": "validation",
-      "scenario_family": "F57",
-      "language": "en"
+      "scenario_family": "CARBON-57",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP568",
       "split": "validation",
-      "scenario_family": "F57",
-      "language": "zh"
+      "scenario_family": "CARBON-57",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP569",
       "split": "validation",
-      "scenario_family": "F57",
-      "language": "en"
+      "scenario_family": "CARBON-57",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP570",
       "split": "validation",
-      "scenario_family": "F57",
-      "language": "zh"
+      "scenario_family": "CARBON-57",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP571",
-      "split": "test",
-      "scenario_family": "F58",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-58",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP572",
-      "split": "test",
-      "scenario_family": "F58",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-58",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP573",
-      "split": "test",
-      "scenario_family": "F58",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-58",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP574",
-      "split": "test",
-      "scenario_family": "F58",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-58",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP575",
-      "split": "test",
-      "scenario_family": "F58",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-58",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP576",
-      "split": "test",
-      "scenario_family": "F58",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-58",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP577",
-      "split": "test",
-      "scenario_family": "F58",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-58",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP578",
-      "split": "test",
-      "scenario_family": "F58",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-58",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP579",
-      "split": "test",
-      "scenario_family": "F58",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-58",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP580",
-      "split": "test",
-      "scenario_family": "F58",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-58",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP581",
-      "split": "test",
-      "scenario_family": "F59",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-59",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP582",
-      "split": "test",
-      "scenario_family": "F59",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-59",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP583",
-      "split": "test",
-      "scenario_family": "F59",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-59",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP584",
-      "split": "test",
-      "scenario_family": "F59",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-59",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP585",
-      "split": "test",
-      "scenario_family": "F59",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-59",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP586",
-      "split": "test",
-      "scenario_family": "F59",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-59",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP587",
-      "split": "test",
-      "scenario_family": "F59",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-59",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP588",
-      "split": "test",
-      "scenario_family": "F59",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-59",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP589",
-      "split": "test",
-      "scenario_family": "F59",
-      "language": "en"
+      "split": "validation",
+      "scenario_family": "CARBON-59",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP590",
-      "split": "test",
-      "scenario_family": "F59",
-      "language": "zh"
+      "split": "validation",
+      "scenario_family": "CARBON-59",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP591",
       "split": "test",
-      "scenario_family": "F60",
-      "language": "zh"
+      "scenario_family": "CARBON-60",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP592",
       "split": "test",
-      "scenario_family": "F60",
-      "language": "en"
+      "scenario_family": "CARBON-60",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP593",
       "split": "test",
-      "scenario_family": "F60",
-      "language": "zh"
+      "scenario_family": "CARBON-60",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP594",
       "split": "test",
-      "scenario_family": "F60",
-      "language": "en"
+      "scenario_family": "CARBON-60",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP595",
       "split": "test",
-      "scenario_family": "F60",
-      "language": "zh"
+      "scenario_family": "CARBON-60",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP596",
       "split": "test",
-      "scenario_family": "F60",
-      "language": "en"
+      "scenario_family": "CARBON-60",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP597",
       "split": "test",
-      "scenario_family": "F60",
-      "language": "zh"
+      "scenario_family": "CARBON-60",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP598",
       "split": "test",
-      "scenario_family": "F60",
-      "language": "en"
+      "scenario_family": "CARBON-60",
+      "language": "zh",
+      "industry": "foundry"
     },
     {
       "email_id": "CP599",
       "split": "test",
-      "scenario_family": "F60",
-      "language": "zh"
+      "scenario_family": "CARBON-60",
+      "language": "en",
+      "industry": "foundry"
     },
     {
       "email_id": "CP600",
       "split": "test",
-      "scenario_family": "F60",
-      "language": "en"
+      "scenario_family": "CARBON-60",
+      "language": "zh",
+      "industry": "foundry"
     }
   ]
 }

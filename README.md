@@ -1,9 +1,9 @@
 # CustomerPulse
 
-CustomerPulse accepts English or Chinese customer emails and returns eight intent categories with exact source evidence. Use the installable Python SDK or CLI in another system, or demonstrate the same engine in the two-page Streamlit workbench.
+CustomerPulse accepts English or Chinese carbon-material and graphite customer emails and returns eight intent categories with exact source evidence. Use the installable Python SDK or CLI in another system, or demonstrate the same engine in the two-page Streamlit workbench.
 
 - **Run on existing dataset:** compare Rules, TF-IDF and Gemini against reference annotations; inspect errors; tune each method; retain reproducible experiment history.
-- **Live Run:** enter an unseen email and run all three methods with the saved configuration. Results show labels, evidence, explicit products, quantities and timing.
+- **Live Run:** enter an unseen email and run one method or all three methods with the saved configuration. Results show labels, evidence, explicit products, quantities and timing.
 
 The categories are `product_interest`, `purchase_plan`, `follow_up`, `quote_request`, `order_placement`, `complaint`, `regular` and `junk`. Business intents may coexist; `regular` and `junk` are exclusive dispositions. Customer and email IDs pass through unchanged. There are no automatic updates to business systems.
 
@@ -25,13 +25,13 @@ A minimal rules-only installation is `pip install .`. Optional extras are `[ml]`
 
 ## Demonstrate the workflow
 
-1. Open **Run on existing dataset**. The bundled experiments are available immediately. Choose **Entire dataset** and **Run all three methods** to rerun all 600 emails. Saved matching Gemini responses may be reused; check **Make fresh Gemini API requests** to call the provider again.
+1. Open **Run on existing dataset**. The bundled experiments are available immediately. Choose **Entire dataset** and **Run all three methods** to rerun all 600 emails. The separate **Run Rules**, **Run TF-IDF classifier** and **Run Gemini** buttons execute just that method; the other result cards retain their saved outputs with configuration provenance. Saved matching Gemini responses may be reused; check **Make fresh Gemini API requests** to call the provider again.
 2. Compare precision, recall, micro/macro-F1, exact match and evidence agreement. Switch between English and Chinese, and inspect individual mistakes against the reference sentences.
 3. Open **Rules tuning** to edit intent/negation regular expressions and product aliases.
 4. Open **TF-IDF tuning** to change regularization or text features and retrain. Changing only thresholds reuses model scores. Inspect learned feature weights, or select category-specific thresholds on validation.
 5. Open **Gemini tuning** to edit classification instructions, model name, temperature or batch size.
 6. Use **Experiment history** to compare validation trials or apply the best recorded validation configuration for each method.
-7. Switch to **Live Run**, enter an email and press **Run**. All three methods use the saved settings. There is no accuracy score for unlabeled live input.
+7. Switch to **Live Run**, enter an email and press **Run** for all methods or a method-specific button. Each uses its own saved settings. Independent results accumulate for identical input; editing the email clears the previous comparison when rerun. There is no accuracy score for unlabeled live input.
 
 ## CLI
 
@@ -50,7 +50,7 @@ customerpulse benchmark --workspace . --split validation
 customerpulse benchmark --workspace . --split all --fresh-gemini
 ```
 
-Use a new output path for each CLI export. Benchmark runs automatically receive unique IDs. To reproduce local classifier selection, run `python tools/tune_classifier.py`; it uses training and validation only and saves each trial. See [evaluation and reproduction](docs/evaluation.md) for the frozen comparison.
+Use a new output path for each CLI export. Benchmark runs automatically receive unique IDs. To reproduce local classifier selection, run `python tools/search_classifier.py --output outputs/new-search`; it searches training features, regularization, class weights and validation thresholds without changing active settings. Every trial is retained. Add `--apply` to explicitly activate the winner and rescore TF-IDF validation. See [evaluation and reproduction](docs/evaluation.md) for the frozen comparison.
 
 ## SDK
 
@@ -60,7 +60,7 @@ from customerpulse import Analyzer, AnalysisConfig, Email, export_result
 engine = Analyzer(AnalysisConfig(method="rules"))
 result = engine.analyze([
     Email("EIS-104", "CUSTOMER-42", "2026-12-10", "Pricing",
-          "我们对Atlas感兴趣。请提供20套Atlas的报价。")
+          "我们正在评估鳞片石墨。请提供20吨鳞片石墨的报价。")
 ])
 structured_output = export_result(result)
 ```
@@ -69,9 +69,11 @@ Every finding identifies its source email/customer and stores `body[start:end] =
 
 ## Data and scope
 
-One active corpus contains **600 synthetic emails: 300 English and 300 Chinese**, grouped by customer/scenario into **360 train / 180 validation / 60 test**. The original 300 messages are preserved verbatim; 300 additional messages cover the expanded taxonomy. Their original-only split is 180/90/30. Translations and scenario groups do not cross splits.
+The active corpus is **carbon-materials v4.0.1**: **600 synthetic emails, 300 English and 300 Chinese**, split into **360 train / 180 validation / 60 test**. Each of six industries has ten customer/scenario groups: six train, three validation and one test. Every group has five emails in each language. Customer groups and paired translations stay within one split.
 
-References use a single annotation set. The added scenario references were assigned alongside their source sentences; there is no independent adjudication. The original corpus was examined in earlier development, and the expanded examples are templated. This is a controlled development benchmark, not a claim of real enterprise email performance. The earlier three-category metrics are not comparable to this release.
+Industries: brake pads, recarburizer blending, metal smelting, specialty materials, drilling and foundries. Materials include flake graphite, synthetic graphite, graphite powder, graphitized petroleum coke, calcined petroleum coke and carbon additives. The active corpus contains no software-procurement messages. Previous-domain models and results are excluded from the current dashboard.
+
+Reference categories and exact evidence spans are assigned alongside the fictional scenarios; independent review is pending. The corpus is templated, so scores are controlled development evidence rather than demonstrated performance on real enterprise email. Earlier-domain scores are not comparable. Initial supplier inquiries remain product interest even when they state indicative volume and invite a reply; only explicit pricing, purchase commitment or an existing follow-up creates those additional categories.
 
 `tools/annotator.html` is a standalone offline editor containing the full corpus with blank labels. It supports exact evidence selection, browser autosave and validated JSON import/export. Historical 30-message mechanics fixtures remain only under `tests/fixtures`; other datasets are absent from the active product.
 

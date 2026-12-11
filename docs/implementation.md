@@ -75,7 +75,7 @@ Every experiment stores its configuration, dataset/reference identity, predicted
 
 ## Existing retrieval and insight utilities
 
-BM25 tokenization supports English terms, Chinese tokens and product alias expansion. It can rank emails or aggregate customer relevance; related-email lookup excludes the source email. These utilities are retained through SDK/CLI and tested independently of the two-page demo.
+BM25 tokenization supports English terms, Chinese tokens and product alias expansion. It can rank emails or aggregate customer relevance; related-email lookup excludes the source email. These utilities are retained through SDK/CLI and tested independently of the demo.
 
 Customer insights group findings by customer, derive time buckets, recurring product interest and pending follow-up requests. They summarize extraction results rather than establishing a new reference truth. No downstream CRM action is automatic.
 

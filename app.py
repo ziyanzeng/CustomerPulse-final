@@ -1,8 +1,9 @@
-"""Two-page demonstration of the reusable CustomerPulse analysis engine."""
+"""Analysis workbench and reference dataset browser for CustomerPulse."""
 from copy import deepcopy
 from datetime import date
 import json
 from pathlib import Path
+import re
 from uuid import uuid4
 
 import pandas as pd
@@ -28,7 +29,7 @@ except (ValueError, OSError) as exc:
 
 def persist(updated):
     workspace.save_settings(updated)
-    st.session_state['notice'] = 'Configuration saved. Both pages use these settings.'
+    st.session_state['notice'] = 'Configuration saved. Both analysis pages use these settings.'
     st.rerun()
 
 
@@ -169,6 +170,55 @@ def dashboard():
         st.write(workspace.manifest['annotation_protocol'])
         st.write(workspace.manifest['limitation'])
         st.write('Evidence source integrity checks exact quotation. Reference span agreement measures agreement with one reference set, not independent semantic verification. Models receive the email text only; annotations are used for training or scoring as appropriate.')
+
+
+def dataset_view():
+    st.title('Dataset')
+    st.write('Browse the reference annotations. Expand a row to see the full email, labels and supporting evidence.')
+    st.caption('These are scenario reference labels, not model predictions. Independent semantic review remains pending.')
+    emails=workspace.emails
+    if not emails:
+        st.info('No annotated emails are available.')
+        return
+    page_size=20
+    page_count=(len(emails)+page_size-1)//page_size
+    page_key='dataset_page'
+    st.session_state[page_key]=max(1,min(int(st.session_state.get(page_key,1)),page_count))
+
+    def move_page(change):
+        st.session_state[page_key]=max(1,min(st.session_state[page_key]+change,page_count))
+
+    previous,jump,next_page=st.columns([1,2,1],vertical_alignment='bottom')
+    previous.button('Previous',key='dataset_previous',on_click=move_page,args=(-1,),disabled=st.session_state[page_key]==1,width='stretch')
+    page=jump.number_input('Page',min_value=1,max_value=page_count,step=1,key=page_key)
+    next_page.button('Next',key='dataset_next',on_click=move_page,args=(1,),disabled=page==page_count,width='stretch')
+    start=(page-1)*page_size
+    st.caption(f'Showing {start+1:,}–{min(start+page_size,len(emails)):,} of {len(emails):,} emails · Page {page} of {page_count} · 20 per page')
+    st.markdown('''<style>
+    .st-key-dataset_records [data-testid="stExpander"] summary [data-testid="stMarkdownContainer"] {min-width:0;overflow:hidden;flex:1}
+    .st-key-dataset_records [data-testid="stExpander"] summary p {white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    </style>''',unsafe_allow_html=True)
+    with st.container(key='dataset_records'):
+        for email in emails[start:start+page_size]:
+            record=workspace.records[email.email_id]
+            entry=workspace.entries[email.email_id]
+            tags=' · '.join(LABELS[c] for c in record['labels']) or 'No demand'
+            summary=f"{email.email_id} · {entry['language'].upper()} · {entry['split'].title()} · {tags} · {' '.join(email.subject.split())}"
+            summary=re.sub(r'([\\`*_{}\[\]()#+.!|>~-])',r'\\\1',summary)
+            with st.expander(summary,expanded=False):
+                st.text(email.subject)
+                st.caption(f"Email: {email.email_id} · Customer: {email.customer_id} · Date: {email.date} · Language: {entry['language'].upper()} · Split: {entry['split']} · Status: {record['status']}")
+                st.write('**Reference labels:** '+tags)
+                st.code(email.body,language=None,wrap_lines=True)
+                st.markdown('**Reference evidence**')
+                for evidence in record['evidence']:
+                    st.caption(f"{LABELS[evidence['category']]} · characters {evidence['start']}–{evidence['end']}")
+                    st.code(evidence['text'],language=None,wrap_lines=True)
+                if not record['evidence']:
+                    st.caption('No reference evidence recorded.')
+                if record.get('notes'):
+                    st.markdown('**Annotation notes**')
+                    st.text(record['notes'])
 
 
 def rule_tuning():
@@ -352,7 +402,7 @@ def live_run():
     st.caption('Disagreement highlights cases to inspect. It does not establish which method is correct without a reference label.')
 
 st.sidebar.title('CustomerPulse')
-page=st.sidebar.radio('Workspace',['Run on existing dataset','Live Run'])
+page=st.sidebar.radio('Workspace',['Run on existing dataset','Live Run','Dataset'])
 st.sidebar.caption(f'{len(workspace.emails):,} carbon-materials emails · English + Chinese · {len(CATEGORIES)} categories')
 st.sidebar.write('**Train / validation / test**\n\n' + ' / '.join(str(len(workspace.select(s))) for s in ('train','validation','test')) + ' · 6:3:1')
 st.sidebar.caption('Brake pads · Recarburizers · Metal smelting · Specialty materials · Drilling · Foundry')
@@ -362,6 +412,8 @@ if notice:=st.session_state.pop('notice',None):
 try:
     if page=='Live Run':
         live_run()
+    elif page=='Dataset':
+        dataset_view()
     else:
         st.title('Run on existing dataset')
         section=st.radio('Section',['Dashboard','Rules tuning','TF-IDF tuning','Gemini tuning','Experiment history'],horizontal=True,label_visibility='collapsed')

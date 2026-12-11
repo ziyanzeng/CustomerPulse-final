@@ -1,9 +1,10 @@
 # CustomerPulse
 
-CustomerPulse accepts English or Chinese carbon-material and graphite customer emails and returns ten intent categories with exact source evidence. Use the installable Python SDK or CLI in another system, or demonstrate the same engine in the two-page Streamlit workbench.
+CustomerPulse accepts English or Chinese carbon-material and graphite customer emails and returns ten intent categories with exact source evidence. Use the installable Python SDK or CLI in another system, or demonstrate the same engine in the Streamlit workbench.
 
 - **Run on existing dataset:** compare Rules, TF-IDF and Gemini against reference annotations; inspect errors; tune each method; retain reproducible experiment history.
 - **Live Run:** enter an unseen email and run one method or all three methods with the saved configuration. Results show labels, evidence, explicit products, material/sample quantities, product codes, literal prices, trade terms and timing.
+- **Dataset:** browse all reference-annotated emails, 20 per page. Each row starts collapsed; expand it to read the full email, labels, evidence spans and annotation notes. Use Previous, Next or the page number to navigate.
 
 The categories are `product_interest`, `purchase_plan`, `follow_up`, `quote_request`, `order_placement`, `complaint`, `pricing_discussion`, `sample_request`, `regular` and `junk`. Business intents may coexist; `regular` and `junk` are exclusive dispositions. Customer and email IDs pass through unchanged. There are no automatic updates to business systems.
 

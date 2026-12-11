@@ -22,11 +22,11 @@ class AppTests(unittest.TestCase):
     def section(self,app,name):
         return next(r for r in app.radio if r.label=='Section').set_value(name).run(timeout=30)
 
-    def test_two_entry_pages_and_full_benchmark(self):
+    def test_entry_pages_and_full_benchmark(self):
         app=self.app()
         self.assertFalse(app.exception)
         pages=next(r for r in app.radio if r.label=='Workspace')
-        self.assertEqual(pages.options,['Run on existing dataset','Live Run'])
+        self.assertEqual(pages.options,['Run on existing dataset','Live Run','Dataset'])
         next(b for b in app.button if b.key=='benchmark_run').click().run(timeout=30)
         self.assertFalse(app.exception)
         self.assertEqual(len(app.metric),3)
